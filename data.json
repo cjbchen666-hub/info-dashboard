@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 18:27",
+  "generated_at": "2026-12-06 04:16",
   "update_note": "每 2 小时由云端定时自动更新",
   "ashare": {
     "indices": [
@@ -131,7 +131,7 @@
     "status": {
       "state": "休市",
       "label": "周末休市",
-      "date": "2026-12-05"
+      "date": "2026-12-06"
     },
     "watch": [
       {
@@ -233,21 +233,21 @@
     ],
     "news": [
       {
+        "title": "韩国年度出口额首破万亿美元，三星、SK 海力士高管获最高产业界勋章",
+        "link": "https://www.ithome.com/1/037/548.htm",
+        "time": "12-05 21:40",
+        "src": "IT之家"
+      },
+      {
+        "title": "消息称阶跃星辰与多名前员工对簿公堂，涉期权回购纠纷",
+        "link": "https://www.ithome.com/1/037/537.htm",
+        "time": "12-05 20:35",
+        "src": "IT之家"
+      },
+      {
         "title": "我国首台自研 4500 米级深海遥控潜水器：“海马”号水下机器人完成 1000 潜次作业任务",
         "link": "https://www.ithome.com/1/037/491.htm",
         "time": "12-05 17:03",
-        "src": "IT之家"
-      },
-      {
-        "title": "鸿海精密 11 月销售额达 1.26 万亿新台币创新高，同比增长 49%",
-        "link": "https://www.ithome.com/1/037/484.htm",
-        "time": "12-05 16:15",
-        "src": "IT之家"
-      },
-      {
-        "title": "Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖于算法改进",
-        "link": "https://www.ithome.com/1/037/448.htm",
-        "time": "12-05 15:16",
         "src": "IT之家"
       },
       {
@@ -255,6 +255,12 @@
         "link": "https://www.cnbeta.com.tw/articles/tech/1589462.htm",
         "time": "12-05 18:08",
         "src": "cnBeta.COM"
+      },
+      {
+        "title": "马斯克称大规模高互联GPU租金走高，SpaceX拟外租算力腾出Colossus 2用于训练",
+        "link": "https://finance.sina.com.cn/7x24/2026-12-05/doc-inkcccxc8100260.shtml",
+        "time": "12-05 23:36",
+        "src": "环球市场播报"
       },
       {
         "title": "菲律宾央行称12月仍有可能加息",
@@ -272,12 +278,6 @@
         "title": "美国股市：标普500指数下跌 科技股担忧及非农就业数据疲软拖累市场",
         "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmph5179527.shtml",
         "time": "12-05 06:14",
-        "src": "环球市场播报"
-      },
-      {
-        "title": "12月5日收盘：道指跌近400点 纳指重挫逾2% 英伟达跌超7% Anthropic逆势走强",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazmnz4904633.shtml",
-        "time": "12-05 05:30",
         "src": "环球市场播报"
       }
     ]
@@ -317,205 +317,205 @@
     }
   ],
   "anime": {
-    "date": "12-05",
-    "weekday": "土",
+    "date": "12-06",
+    "weekday": "日",
     "items": [
       {
-        "id": 567896,
-        "name": "ブラッククローバー 2nd Season",
-        "name_cn": "黑色五叶草 第二季",
-        "score": 7.9,
-        "img": "http://lain.bgm.tv/pic/cover/c/be/e7/567896_RWffW.jpg",
-        "air_date": "2026-10-03",
-        "rank": 467
+        "id": 555605,
+        "name": "アオアシ Season 2",
+        "name_cn": "青之芦苇 第二季",
+        "score": 7.4,
+        "img": "http://lain.bgm.tv/pic/cover/c/67/5a/555605_cLCw5.jpg",
+        "air_date": "2026-10-04",
+        "rank": 1446
       },
       {
-        "id": 554779,
-        "name": "生徒会にも穴はある！",
-        "name_cn": "学生会也有洞！",
-        "score": 7.8,
-        "img": "http://lain.bgm.tv/pic/cover/c/17/c7/554779_oPitO.jpg",
-        "air_date": "2026-10-03",
-        "rank": 402
-      },
-      {
-        "id": 899,
-        "name": "名探偵コナン",
-        "name_cn": "名侦探柯南",
-        "score": 7.5,
-        "img": "http://lain.bgm.tv/pic/cover/c/01/88/899_REwVW.jpg",
-        "air_date": "1996-01-08",
-        "rank": 914
-      },
-      {
-        "id": 637802,
-        "name": "らんま1/2 第3期",
-        "name_cn": "乱马1/2 第三季",
-        "score": 7.5,
-        "img": "http://lain.bgm.tv/pic/cover/c/7a/49/637802_YVTam.jpg",
-        "air_date": "2026-10-03",
-        "rank": 1000
-      },
-      {
-        "id": 507820,
-        "name": "大王饶命 第三季",
-        "name_cn": "大王饶命 第三季",
+        "id": 635258,
+        "name": "ポップパップポルターズ",
+        "name_cn": "啵普与帕噗与珀尔嗒",
         "score": 7.0,
-        "img": "http://lain.bgm.tv/pic/cover/c/32/ed/507820_nLOH8.jpg",
-        "air_date": "2026-10-03",
-        "rank": 2441
-      },
-      {
-        "id": 665014,
-        "name": "Le Collège Noir Season 2",
-        "name_cn": "黑暗学院 第二季",
-        "score": 7.0,
-        "img": "http://lain.bgm.tv/pic/cover/c/74/5e/665014_YbeJ2.jpg",
-        "air_date": "2026-10-31",
+        "img": "http://lain.bgm.tv/pic/cover/c/df/29/635258_JqFf3.jpg",
+        "air_date": "2026-10-04",
         "rank": null
       },
       {
-        "id": 616808,
-        "name": "野生のラスボスが現れた！第2期",
-        "name_cn": "野生的大魔王出现了！第二季",
+        "id": 623249,
+        "name": "ドラゴンボール超 ビルス",
+        "name_cn": "龙珠超 比鲁斯",
+        "score": 6.9,
+        "img": "http://lain.bgm.tv/pic/cover/c/0f/0f/623249_zCdly.jpg",
+        "air_date": "2026-10-11",
+        "rank": 3048
+      },
+      {
+        "id": 715907,
+        "name": "罗德岛学院",
+        "name_cn": "",
+        "score": 6.7,
+        "img": "http://lain.bgm.tv/pic/cover/c/b4/fc/715907_1Llil.jpg",
+        "air_date": "2026-10-25",
+        "rank": null
+      },
+      {
+        "id": 634210,
+        "name": "魔法の姉妹ルルットリリィ 第2クール",
+        "name_cn": "魔法姐妹露露特莉莉 第2部分",
         "score": 6.5,
-        "img": "http://lain.bgm.tv/pic/cover/c/f9/ae/616808_F80Sl.jpg",
-        "air_date": "2026-10-03",
-        "rank": 5164
+        "img": "http://lain.bgm.tv/pic/cover/c/44/ed/634210_O7aNK.jpg",
+        "air_date": "2026-10-04",
+        "rank": 4370
       },
       {
-        "id": 702192,
-        "name": "Get Jiro!",
-        "name_cn": "极道寿司次郎！",
+        "id": 688797,
+        "name": "僕らが選んだベストアドベンチャー",
+        "name_cn": "数码宝贝30周年纪念：我们选出的最佳冒险",
+        "score": 6.4,
+        "img": "http://lain.bgm.tv/pic/cover/c/14/2d/688797_z3waa.jpg",
+        "air_date": "2026-10-04",
+        "rank": null
+      },
+      {
+        "id": 548156,
+        "name": "アオのハコ Season 2",
+        "name_cn": "青之箱 第二季",
         "score": 6.3,
-        "img": "http://lain.bgm.tv/pic/cover/c/27/2f/702192_BB616.jpg",
-        "air_date": "2026-10-03",
+        "img": "http://lain.bgm.tv/pic/cover/c/f1/6c/548156_L3fC6.jpg",
+        "air_date": "2026-10-04",
+        "rank": 6164
+      },
+      {
+        "id": 630160,
+        "name": "ダークサモナーとデキている",
+        "name_cn": "黑暗召唤师在地下恋爱中",
+        "score": 6.3,
+        "img": "http://lain.bgm.tv/pic/cover/c/9e/b5/630160_tL25y.jpg",
+        "air_date": "2026-10-04",
+        "rank": 6399
+      },
+      {
+        "id": 664395,
+        "name": "ダイヤのA actⅡ Second Season 第2クール",
+        "name_cn": "钻石王牌 act2 第二季 第2部分",
+        "score": 6.2,
+        "img": "http://lain.bgm.tv/pic/cover/c/61/d5/664395_diPLi.jpg",
+        "air_date": "2026-10-11",
         "rank": null
       },
       {
-        "id": 456078,
-        "name": "マジカル★エクスプローラー",
-        "name_cn": "魔法★探险家",
-        "score": 6.2,
-        "img": "http://lain.bgm.tv/pic/cover/c/f5/6b/456078_jtjPi.jpg",
-        "air_date": "2026-10-03",
-        "rank": 6506
-      },
-      {
-        "id": 559080,
-        "name": "Dreamland",
-        "name_cn": "梦境世界",
-        "score": 6.2,
-        "img": "http://lain.bgm.tv/pic/cover/c/0b/dc/559080_4QJvx.jpg",
-        "air_date": "2026-10-17",
+        "id": 712000,
+        "name": "牧神记 伍",
+        "name_cn": "牧神记5",
+        "score": 6.1,
+        "img": "http://lain.bgm.tv/pic/cover/c/da/c8/712000_U6uYG.jpg",
+        "air_date": "2026-10-18",
         "rank": null
       },
       {
-        "id": 617273,
-        "name": "ケロロ軍曹☆",
-        "name_cn": "Keroro军曹☆",
-        "score": 5.7,
-        "img": "http://lain.bgm.tv/pic/cover/c/60/14/617273_dhFwZ.jpg",
-        "air_date": "2026-10-03",
-        "rank": 6784
+        "id": 632817,
+        "name": "肥志百科 第15季",
+        "name_cn": "肥志百科 第15季",
+        "score": 6.0,
+        "img": "http://lain.bgm.tv/pic/cover/c/3e/4b/632817_iiHlp.jpg",
+        "air_date": "2026-10-04",
+        "rank": null
       },
       {
-        "id": 657084,
-        "name": "マロニエ王国の七人の騎士",
-        "name_cn": "七叶树王国的七名骑士",
-        "score": 5.7,
-        "img": "http://lain.bgm.tv/pic/cover/c/ed/4a/657084_PZj4J.jpg",
-        "air_date": "2026-10-03",
-        "rank": 6845
+        "id": 664389,
+        "name": "夜桜さんちの大作戦 第2期 第2クール",
+        "name_cn": "夜樱家的大作战 第二季 第2部分",
+        "score": 6.0,
+        "img": "http://lain.bgm.tv/pic/cover/c/95/5d/664389_zP36V.jpg",
+        "air_date": "2026-10-11",
+        "rank": 5914
       },
       {
-        "id": 542007,
-        "name": "転生した大聖女は、聖女であることをひた隠す",
-        "name_cn": "转生后的大圣女，极力隐瞒圣女的身份",
+        "id": 536270,
+        "name": "目覚めたら最強装備と宇宙船持ちだったので 、一戸建て目指して傭兵として自由に生きたい",
+        "name_cn": "一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活",
+        "score": 5.8,
+        "img": "http://lain.bgm.tv/pic/cover/c/3e/fc/536270_51P45.jpg",
+        "air_date": "2026-10-04",
+        "rank": 8094
+      },
+      {
+        "id": 551304,
+        "name": "わたしの幸せな結婚 特別篇",
+        "name_cn": "我的幸福婚姻 特别篇",
+        "score": 5.8,
+        "img": "http://lain.bgm.tv/pic/cover/c/ac/40/551304_FbmZ9.jpg",
+        "air_date": "2026-10-25",
+        "rank": 7154
+      },
+      {
+        "id": 636023,
+        "name": "TANK CHAIR-戦車椅子-",
+        "name_cn": "战车椅子",
+        "score": 5.8,
+        "img": "http://lain.bgm.tv/pic/cover/c/94/c9/636023_iF8j7.jpg",
+        "air_date": "2026-10-04",
+        "rank": 7945
+      },
+      {
+        "id": 589775,
+        "name": "ホテル・インヒューマンズ 第2期",
+        "name_cn": "杀手旅店 第二季",
         "score": 5.6,
-        "img": "http://lain.bgm.tv/pic/cover/c/61/81/542007_A8488.jpg",
-        "air_date": "2026-10-03",
-        "rank": 8372
+        "img": "http://lain.bgm.tv/pic/cover/c/5d/8c/589775_QZq4Z.jpg",
+        "air_date": "2026-10-04",
+        "rank": null
       },
       {
-        "id": 586255,
-        "name": "#ゾンビさがしてます",
-        "name_cn": "僵尸搜寻中",
+        "id": 605533,
+        "name": "おじさんはカワイイものがお好き。",
+        "name_cn": "大叔喜欢可爱小玩意",
+        "score": 5.6,
+        "img": "http://lain.bgm.tv/pic/cover/c/d1/e7/605533_97NSn.jpg",
+        "air_date": "2026-10-04",
+        "rank": 7075
+      },
+      {
+        "id": 621073,
+        "name": "信者ゼロの女神サマと始める異世界攻略",
+        "name_cn": "和没有信徒的女神大人一起攻略异世界",
         "score": 5.5,
-        "img": "http://lain.bgm.tv/pic/cover/c/9e/00/586255_FcfsN.jpg",
-        "air_date": "2026-10-03",
-        "rank": 8980
+        "img": "http://lain.bgm.tv/pic/cover/c/ec/f9/621073_oFcZ3.jpg",
+        "air_date": "2026-10-11",
+        "rank": 8747
       },
       {
-        "id": 712500,
-        "name": "万圣街 特别篇 古堡的秘密",
-        "name_cn": "万圣街 特别篇 古堡的秘密",
-        "score": 5.5,
-        "img": "http://lain.bgm.tv/pic/cover/c/bb/77/712500_Ene6m.jpg",
-        "air_date": "2026-10-31",
-        "rank": null
-      },
-      {
-        "id": 568525,
-        "name": "朱色の仮面",
-        "name_cn": "朱色假面",
+        "id": 656083,
+        "name": "人付き合いが苦手な未亡人の雪女さんと呪いの指輪",
+        "name_cn": "不擅交际的未亡人雪女与诅咒戒指",
         "score": 5.3,
-        "img": "http://lain.bgm.tv/pic/cover/c/3a/11/568525_ovn2M.jpg",
-        "air_date": "2026-10-10",
-        "rank": 8143
+        "img": "http://lain.bgm.tv/pic/cover/c/af/7e/656083_B22Yt.jpg",
+        "air_date": "2026-10-04",
+        "rank": 9418
       },
       {
-        "id": 636512,
-        "name": "バーテックスフォース",
-        "name_cn": "至高之力",
-        "score": 5.3,
-        "img": "http://lain.bgm.tv/pic/cover/c/42/ae/636512_oOtDt.jpg",
-        "air_date": "2026-10-03",
-        "rank": 9471
+        "id": 636058,
+        "name": "彼方から",
+        "name_cn": "来自远方",
+        "score": 5.2,
+        "img": "http://lain.bgm.tv/pic/cover/c/58/0c/636058_bDwNj.jpg",
+        "air_date": "2026-10-04",
+        "rank": 7538
       },
       {
-        "id": 717907,
-        "name": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク 6周年アニバーサリーソング『エメラルド』2DMV",
-        "name_cn": "世界计划 缤纷舞台！ feat. 初音未来 6周年纪念曲『Emerald』2DMV",
-        "score": 4.8,
-        "img": "http://lain.bgm.tv/pic/cover/c/ac/b8/717907_zIFiJ.jpg",
-        "air_date": "2026-10-31",
+        "id": 708612,
+        "name": "ダークサモナーとデキている  ミニアニメ劇場",
+        "name_cn": "黑暗召唤师在地下恋爱中 迷你动画剧场",
+        "score": 5.0,
+        "img": "http://lain.bgm.tv/pic/cover/c/9c/1d/708612_jks1j.jpg",
+        "air_date": "2026-10-04",
         "rank": null
       },
       {
-        "id": 613256,
-        "name": "恐怖コレクター",
-        "name_cn": "恐怖收集者",
-        "score": 4.3,
-        "img": "http://lain.bgm.tv/pic/cover/c/7b/a7/613256_fxVvG.jpg",
-        "air_date": "2026-10-10",
-        "rank": 9808
-      },
-      {
-        "id": 733809,
-        "name": "Vikings Versus Cannibals",
+        "id": 716251,
+        "name": "【活動記録】間章 Dream Interlude「陽ノ下に咲く蓮」（蓮ノ空女学院スクールアイドルクラブ）",
         "name_cn": "",
-        "score": 4.0,
-        "img": "",
-        "air_date": "2026-10-31",
-        "rank": null
-      },
-      {
-        "id": 606716,
-        "name": "貸した魔力は【リボ払い】で強制徴収",
-        "name_cn": "用【循环利息】强制收回借出的魔力",
-        "score": 3.7,
-        "img": "http://lain.bgm.tv/pic/cover/c/15/11/606716_Om183.jpg",
-        "air_date": "2026-10-03",
-        "rank": 10360
-      },
-      {
-        "id": 637206,
-        "name": "しろたん",
-        "name_cn": "",
-        "score": 3.0,
-        "img": "http://lain.bgm.tv/pic/cover/c/62/0c/637206_BoQXi.jpg",
-        "air_date": "2026-10-03",
+        "score": 5.0,
+        "img": "http://lain.bgm.tv/pic/cover/c/39/20/716251_y0b05.jpg",
+        "air_date": "2026-10-04",
         "rank": null
       }
     ]
@@ -585,6 +585,36 @@
   "ai": {
     "news_zh": [
       {
+        "title": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民",
+        "link": "https://www.ithome.com/1/037/556.htm",
+        "time": "12-05 23:15",
+        "src": "IT之家"
+      },
+      {
+        "title": "业界唯一：英特尔宣布 9 倍光罩尺寸 AI 芯片封装启动生产，120×120 毫米",
+        "link": "https://www.ithome.com/1/037/539.htm",
+        "time": "12-05 20:39",
+        "src": "IT之家"
+      },
+      {
+        "title": "Epic CEO 斯威尼盛赞谷歌 Gemini 4 Neon：自己需要反过来追赶 AI",
+        "link": "https://www.ithome.com/1/037/535.htm",
+        "time": "12-05 20:18",
+        "src": "IT之家"
+      },
+      {
+        "title": "首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾断言“智能体不会编程”，称 DeepSeek 梁文锋将成为这个时代的英雄",
+        "link": "https://www.ithome.com/1/037/528.htm",
+        "time": "12-05 19:46",
+        "src": "IT之家"
+      },
+      {
+        "title": "抖音生活服务发布 AIGC 创作新规：严禁利用 AI 虚构门店排队、拥挤、抢购等火爆假象",
+        "link": "https://www.ithome.com/1/037/527.htm",
+        "time": "12-05 19:28",
+        "src": "IT之家"
+      },
+      {
         "title": "阿里千问 AI 眼镜 N1 系列 OTA 1.8.0 版本推送，新增通话 / 媒体录音等",
         "link": "https://www.ithome.com/1/037/503.htm",
         "time": "12-05 17:51",
@@ -601,73 +631,43 @@
         "link": "https://www.ithome.com/1/037/499.htm",
         "time": "12-05 17:32",
         "src": "IT之家"
-      },
-      {
-        "title": "我国首台自研 4500 米级深海遥控潜水器：“海马”号水下机器人完成 1000 潜次作业任务",
-        "link": "https://www.ithome.com/1/037/491.htm",
-        "time": "12-05 17:03",
-        "src": "IT之家"
-      },
-      {
-        "title": "比尔盖茨炮轰马斯克：警告 AI 巨头掌握“前所未有权力”并呼吁政府加强监管，马斯克回应称盖茨怎么看都不是个好人",
-        "link": "https://www.ithome.com/1/037/485.htm",
-        "time": "12-05 16:23",
-        "src": "IT之家"
-      },
-      {
-        "title": "中国电信高管回应大模型生成“鹈鹕骑车”视频翻车：生成 3D 动画的稳定性确实存在一定问题，非常重视用户意见",
-        "link": "https://www.ithome.com/1/037/475.htm",
-        "time": "12-05 16:09",
-        "src": "IT之家"
-      },
-      {
-        "title": "日本开发者向数据黑市投放 6 亿条 AI 假信息，故意建漏洞网站诱捕黑客",
-        "link": "https://www.ithome.com/1/037/468.htm",
-        "time": "12-05 16:07",
-        "src": "IT之家"
-      },
-      {
-        "title": "荣耀 X10 Note 更多规格曝光：7.5 英寸 LCD 屏、骁龙入门级 5G 芯片，本月发布",
-        "link": "https://www.ithome.com/1/037/459.htm",
-        "time": "12-05 15:57",
-        "src": "IT之家"
       }
     ],
     "hf": [
       {
         "id": "Qwen/Qwen4-35B-A3B",
-        "likes": 4657,
-        "downloads": 33535,
+        "likes": 5066,
+        "downloads": 63617,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "Amazon-FMR/Ergo",
-        "likes": 2284,
-        "downloads": 17772,
+        "likes": 2339,
+        "downloads": 20274,
         "pipeline": "text-generation"
       },
       {
-        "id": "baidu/Unlimited-SVG",
-        "likes": 1851,
-        "downloads": 23118,
+        "id": "unsloth/Qwen4-35B-A3B-GGUF",
+        "likes": 1755,
+        "downloads": 7423061,
         "pipeline": "image-text-to-text"
       },
       {
-        "id": "unsloth/Qwen4-35B-A3B-GGUF",
-        "likes": 1560,
-        "downloads": 3578373,
+        "id": "baidu/Unlimited-SVG",
+        "likes": 1904,
+        "downloads": 24016,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "thinkingmachines/Inkling-2-Mini",
-        "likes": 3955,
-        "downloads": 326255,
+        "likes": 3988,
+        "downloads": 335645,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-        "likes": 1251,
-        "downloads": 1053547,
+        "likes": 1271,
+        "downloads": 1100607,
         "pipeline": "text-generation"
       }
     ],
@@ -840,6 +840,36 @@
   ],
   "hw_news": [
     {
+      "title": "业界唯一：英特尔宣布 9 倍光罩尺寸 AI 芯片封装启动生产，120×120 毫米",
+      "link": "https://www.ithome.com/1/037/539.htm",
+      "time": "12-05 20:39",
+      "src": "IT之家"
+    },
+    {
+      "title": "迈从 K99 V3 旗舰客制化键盘“桃啵啵”“芋啵啵”开售，首发 359 元",
+      "link": "https://www.ithome.com/1/037/530.htm",
+      "time": "12-05 19:53",
+      "src": "IT之家"
+    },
+    {
+      "title": "歌手贾斯汀・比伯推出 Skylrk 首批音频产品，USB-C 有线耳机售 25 美元",
+      "link": "https://www.ithome.com/1/037/525.htm",
+      "time": "12-05 19:18",
+      "src": "IT之家"
+    },
+    {
+      "title": "泰坦军团推出 27 英寸双模显示器 P278 PLUS：2K 180Hz，到手价 699 元",
+      "link": "https://www.ithome.com/1/037/520.htm",
+      "time": "12-05 18:37",
+      "src": "IT之家"
+    },
+    {
+      "title": "NOTHING CMF Buds 2a 耳机国行发售：42dB 主动降噪，299 元",
+      "link": "https://www.ithome.com/1/037/519.htm",
+      "time": "12-05 18:30",
+      "src": "IT之家"
+    },
+    {
       "title": "英特尔确认多代 CPU 存在超线程硬件缺陷：涉及第 12~14 代及部分酷睿 Ultra，同一核心两个线程可能相互拖慢",
       "link": "https://www.ithome.com/1/037/489.htm",
       "time": "12-05 16:49",
@@ -852,64 +882,34 @@
       "src": "IT之家"
     },
     {
-      "title": "米哈游推出《崩坏：星穹铁道》昔涟往昔的涟漪头戴式耳机，688 元",
-      "link": "https://www.ithome.com/1/037/455.htm",
-      "time": "12-05 15:43",
-      "src": "IT之家"
-    },
-    {
-      "title": "熊猫推出“P24Q4”23.8 英寸显示器：2K 75Hz，529 元",
-      "link": "https://www.ithome.com/1/037/443.htm",
-      "time": "12-05 15:05",
-      "src": "IT之家"
-    },
-    {
-      "title": "明基“MA320UG”31.5 英寸镜面显示器上架：专为 Mac 影像创作者打造，4K 120Hz + 双雷电 4，6999 元",
-      "link": "https://www.ithome.com/1/037/403.htm",
-      "time": "12-05 14:49",
-      "src": "IT之家"
-    },
-    {
-      "title": "9 天帧率提升 30%：民间移植 PC 版《GTA6》进展神速，RTX 5080 上 1440P 可达 40FPS",
-      "link": "https://www.ithome.com/1/037/393.htm",
-      "time": "12-05 14:24",
-      "src": "IT之家"
-    },
-    {
-      "title": "长鑫HBM3e内存终于量产 明年还有大惊喜",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1589452.htm",
-      "time": "12-05 16:58",
+      "title": "GeForce RTX 5090显卡在美国亚马逊平台出现明显降价 部分型号降14.9%",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1589496.htm",
+      "time": "12-06 03:37",
       "src": "cnBeta.COM"
     },
     {
-      "title": "830元拿下14核处理器 英特尔神U低价性能不输i7",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1589450.htm",
-      "time": "12-05 16:57",
+      "title": "英特尔下一代Core Ultra Series 4“Nova Lake”处理器徽标曝光",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1589484.htm",
+      "time": "12-05 23:56",
       "src": "cnBeta.COM"
     },
     {
-      "title": "儿子在东南亚搞电诈 让住在杭州的父亲在家代收上百张高端显卡",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1589432.htm",
-      "time": "12-05 15:06",
+      "title": "英特尔确认其超线程技术在多代处理器中存在缺陷 且没有计划修复",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1589482.htm",
+      "time": "12-05 23:55",
       "src": "cnBeta.COM"
     },
     {
-      "title": "2026年第三季度显卡出货量下降9.9% AMD市场份额有所提升",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1589400.htm",
-      "time": "12-05 14:33",
+      "title": "英特尔2027年双路线CPU曝光：Nova Lake-S与Raptor Lake Next同日上市",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1589478.htm",
+      "time": "12-05 22:11",
       "src": "cnBeta.COM"
     },
     {
-      "title": "亚马逊下一代AI芯片将采用三星与SK海力士HBM内存",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1589386.htm",
-      "time": "12-05 05:02",
+      "title": "开源显卡驱动NVDRIVER启动Windows版开发 拟覆盖GTX 750至RTX 50系列",
+      "link": "https://www.cnbeta.com.tw/articles/game/1589476.htm",
+      "time": "12-05 22:10",
       "src": "cnBeta.COM"
-    },
-    {
-      "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
-      "link": "https://sspai.com/post/119145",
-      "time": "12-04 14:48",
-      "src": "少数派"
     }
   ],
   "kojima": {
@@ -1083,9 +1083,15 @@
   "anime_industry": {
     "news": [
       {
-        "title": "中国电信高管回应大模型生成“鹈鹕骑车”视频翻车：生成 3D 动画的稳定性确实存在一定问题，非常重视用户意见",
-        "link": "https://www.ithome.com/1/037/475.htm",
-        "time": "12-05 16:09",
+        "title": "国产科幻动画《灵笼：落子无悔》前瞻 PV 发布：承接第二季剧情，2027 年 B 站独播",
+        "link": "https://www.ithome.com/1/037/553.htm",
+        "time": "12-05 22:58",
+        "src": "IT之家"
+      },
+      {
+        "title": "协和式客机退役后最快民用飞机纪录：庞巴迪环球 8000 试飞超音速，最高达 1.031 马赫",
+        "link": "https://www.ithome.com/1/037/524.htm",
+        "time": "12-05 19:00",
         "src": "IT之家"
       },
       {
@@ -1116,33 +1122,45 @@
   },
   "intl_news": [
     {
-      "title": "影响全球约 400 万辆特斯拉汽车，马斯克承认 HW3 硬件有缺陷",
-      "link": "https://www.ithome.com/1/037/450.htm",
-      "time": "12-05 15:26",
+      "title": "全球陆上单体最大风电项目第二批首台风机在乌兰察布并网",
+      "link": "https://www.ithome.com/1/037/533.htm",
+      "time": "12-05 20:14",
       "src": "IT之家"
     },
     {
-      "title": "英国国王查尔斯三世会见谷歌、英伟达、OpenAI 等科技企业，推动建立 AI 监管框架",
-      "link": "https://www.ithome.com/1/037/449.htm",
-      "time": "12-05 15:16",
+      "title": "协和式客机退役后最快民用飞机纪录：庞巴迪环球 8000 试飞超音速，最高达 1.031 马赫",
+      "link": "https://www.ithome.com/1/037/524.htm",
+      "time": "12-05 19:00",
       "src": "IT之家"
     },
     {
-      "title": "2026西安国际创业大赛举办 搭建创业者与城市共生舞台",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743375.shtml",
-      "time": "12-05 18:02",
+      "title": "国际首次：我国全无线脑机接口随“小鼠航天员”奔赴太空",
+      "link": "https://www.ithome.com/1/037/521.htm",
+      "time": "12-05 18:43",
+      "src": "IT之家"
+    },
+    {
+      "title": "全球首款：巴航工业 EATS 自动起飞系统获巴西民航局适航认证",
+      "link": "https://www.ithome.com/1/037/517.htm",
+      "time": "12-05 18:13",
+      "src": "IT之家"
+    },
+    {
+      "title": "特朗普宣布迈克尔·华尔兹出任白宫新闻秘书",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743544.shtml",
+      "time": "12-05 23:17",
       "src": "中新网"
     },
     {
-      "title": "第十四届全球视频媒体论坛开幕 全球媒体“湘”约长沙",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743370.shtml",
-      "time": "12-05 17:30",
+      "title": "泰国总理提出拓展泰丝和泰服国际市场",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743523.shtml",
+      "time": "12-05 22:02",
       "src": "中新网"
     },
     {
-      "title": "2026年郑州—卢森堡“空中丝绸之路” 国际合作论坛在郑州举办",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743355.shtml",
-      "time": "12-05 17:14",
+      "title": "第八届海南岛国际电影节将展映108部中外影片",
+      "link": "https://www.chinanews.com.cn/cul/2026/12-05/10743500.shtml",
+      "time": "12-05 20:51",
       "src": "中新网"
     },
     {
@@ -1150,44 +1168,32 @@
       "link": "https://www.cnbeta.com.tw/articles/tech/1589456.htm",
       "time": "12-05 17:54",
       "src": "cnBeta.COM"
-    },
-    {
-      "title": "儿子在东南亚搞电诈 让住在杭州的父亲在家代收上百张高端显卡",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1589432.htm",
-      "time": "12-05 15:06",
-      "src": "cnBeta.COM"
-    },
-    {
-      "title": "特朗普称台积电将对美投资承诺增至3650亿美元",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1589422.htm",
-      "time": "12-05 14:57",
-      "src": "cnBeta.COM"
     }
   ],
   "econ_news": [
     {
-      "title": "高市576.7万日元形象费，加剧日本政治信任危机",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743384.shtml",
-      "time": "12-05 18:12",
-      "src": "中新网"
+      "title": "韩国年度出口额首破万亿美元，三星、SK 海力士高管获最高产业界勋章",
+      "link": "https://www.ithome.com/1/037/548.htm",
+      "time": "12-05 21:40",
+      "src": "IT之家"
     },
     {
-      "title": "【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743286.shtml",
-      "time": "12-05 17:24",
-      "src": "中新网"
+      "title": "歌手贾斯汀・比伯推出 Skylrk 首批音频产品，USB-C 有线耳机售 25 美元",
+      "link": "https://www.ithome.com/1/037/525.htm",
+      "time": "12-05 19:18",
+      "src": "IT之家"
     },
     {
-      "title": "菲律宾10月制造业产出增长加快 同比增长10.3%",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743353.shtml",
-      "time": "12-05 17:13",
-      "src": "中新网"
+      "title": "全球首款：巴航工业 EATS 自动起飞系统获巴西民航局适航认证",
+      "link": "https://www.ithome.com/1/037/517.htm",
+      "time": "12-05 18:13",
+      "src": "IT之家"
     },
     {
-      "title": "菲律宾11月通胀率回落至7.4% 燃油及食品价格涨幅放缓",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743348.shtml",
-      "time": "12-05 17:12",
-      "src": "中新网"
+      "title": "加州将要求大型企业为消费者提供“人工客服权”",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1589490.htm",
+      "time": "12-06 03:30",
+      "src": "cnBeta.COM"
     },
     {
       "title": "台积电否认对美追加1000亿美元投资至3650亿美元",
@@ -1202,19 +1208,55 @@
       "src": "cnBeta.COM"
     },
     {
-      "title": "英伟达推迟提交季度财报 并调查前销售高管与客户关系",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1589408.htm",
-      "time": "12-05 14:43",
-      "src": "cnBeta.COM"
+      "title": "欧委会将推出限制含关键原材料废金属出口等措施 减少对华依赖",
+      "link": "https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261205-%E6%AC%A7%E7%9B%9F%E5%B0%86%E6%8E%A8%E5%87%BA%E9%99%90%E5%88%B6%E5%90%AB%E5%85%B3%E9%94%AE%E5%8E%9F%E6%9D%90%E6%96%99%E5%BA%9F%E9%87%91%E5%B1%9E%E5%87%BA%E5%8F%A3%E7%AD%89%E6%8E%AA%E6%96%BD-%E5%87%8F%E5%B0%91%E5%AF%B9%E5%8D%8E%E4%BE%9D%E8%B5%96",
+      "time": "12-06 01:54",
+      "src": "© 路透社图片"
     },
     {
-      "title": "台积电CEO魏哲家笑称每次会见美国总统都要追加1000亿美元投资",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1589404.htm",
-      "time": "12-05 14:38",
-      "src": "cnBeta.COM"
+      "title": "在中国，智能手机已成消费者购买美妆产品的第一家“商店”",
+      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261205-%E5%9C%A8%E4%B8%AD%E5%9B%BD%EF%BC%8C%E6%99%BA%E8%83%BD%E6%89%8B%E6%9C%BA%E5%B7%B2%E6%88%90%E6%B6%88%E8%B4%B9%E8%80%85%E8%B4%AD%E4%B9%B0%E7%BE%8E%E5%A6%86%E4%BA%A7%E5%93%81%E7%9A%84%E7%AC%AC%E4%B8%80%E5%AE%B6-%E5%95%86%E5%BA%97",
+      "time": "12-05 08:00",
+      "src": "法广RFI"
     }
   ],
   "game_news": [
+    {
+      "title": "62 台燃气发电机昼夜轰鸣如“喷气发动机”：美国新泽西州居民起诉微软等公司，指控 AI 数据中心严重扰民",
+      "link": "https://www.ithome.com/1/037/556.htm",
+      "time": "12-05 23:15",
+      "src": "IT之家"
+    },
+    {
+      "title": "微软 Windows XP 经典壁纸《Bliss》摄影师查尔斯 · 奥里尔去世：享年 84 岁，作品摄于 1996 年",
+      "link": "https://www.ithome.com/1/037/555.htm",
+      "time": "12-05 23:11",
+      "src": "IT之家"
+    },
+    {
+      "title": "Take-Two 扩大《GTA 6》维权行动：九天内封禁近 1.39 万个 GitHub 仓库，连 Xbox 兼容层也不放过",
+      "link": "https://www.ithome.com/1/037/543.htm",
+      "time": "12-05 21:08",
+      "src": "IT之家"
+    },
+    {
+      "title": "Epic CEO 斯威尼盛赞谷歌 Gemini 4 Neon：自己需要反过来追赶 AI",
+      "link": "https://www.ithome.com/1/037/535.htm",
+      "time": "12-05 20:18",
+      "src": "IT之家"
+    },
+    {
+      "title": "NOTHING CMF Buds 2a 耳机国行发售：42dB 主动降噪，299 元",
+      "link": "https://www.ithome.com/1/037/519.htm",
+      "time": "12-05 18:30",
+      "src": "IT之家"
+    },
+    {
+      "title": "《仙剑奇侠传三：重制》游戏官宣正式立项",
+      "link": "https://www.ithome.com/1/037/518.htm",
+      "time": "12-05 18:24",
+      "src": "IT之家"
+    },
     {
       "title": "十九年之约如期而至：198 元《仙剑奇侠传四：重制》定档 2027 年 5 月 28 日发售，虚幻引擎 5 完全重制",
       "link": "https://www.ithome.com/1/037/502.htm",
@@ -1222,45 +1264,9 @@
       "src": "IT之家"
     },
     {
-      "title": "米哈游推出《崩坏：星穹铁道》昔涟往昔的涟漪头戴式耳机，688 元",
-      "link": "https://www.ithome.com/1/037/455.htm",
-      "time": "12-05 15:43",
-      "src": "IT之家"
-    },
-    {
-      "title": "微软 Edge 浏览器计划下月上线“AI 维修师”",
-      "link": "https://www.ithome.com/1/037/445.htm",
-      "time": "12-05 15:11",
-      "src": "IT之家"
-    },
-    {
-      "title": "微软 Win11 预览新功能：USB4 串连多台 PC，组团本地跑 AI",
-      "link": "https://www.ithome.com/1/037/420.htm",
-      "time": "12-05 14:55",
-      "src": "IT之家"
-    },
-    {
-      "title": "安克 160W 六合一胶囊桌面充电站发售：4C + 2A、屏幕提供时钟功能，534 元",
-      "link": "https://www.ithome.com/1/037/388.htm",
-      "time": "12-05 13:58",
-      "src": "IT之家"
-    },
-    {
-      "title": "《怪物猎人 荒野》NS2版评测：迟到一年多的掌机狩猎",
-      "link": "https://www.gcores.com/articles/222977",
-      "time": "12-05 09:00",
-      "src": "机核"
-    },
-    {
-      "title": "【会员抽奖】《怪物猎人 荒野》现已在 NS2 平台发售",
-      "link": "https://www.gcores.com/articles/223130",
-      "time": "12-04 18:15",
-      "src": "机核"
-    },
-    {
-      "title": "《掘地求财：铲友齐上阵》12月4日发售，支持四人跨平台联机",
-      "link": "https://www.gcores.com/articles/223166",
-      "time": "12-04 18:12",
+      "title": "《仙剑奇侠传四》重制版定于27年5月28日发售",
+      "link": "https://www.gcores.com/articles/223186",
+      "time": "12-05 21:05",
       "src": "机核"
     }
   ],
@@ -1330,21 +1336,9 @@
       "src": "ISW"
     },
     {
-      "title": "小鹏汇天载人救援型“陆地航母”飞行汽车亮相，采用陆空分体式设计",
-      "link": "https://www.ithome.com/1/037/456.htm",
-      "time": "12-05 15:49",
-      "src": "IT之家"
-    },
-    {
-      "title": "海军 183 舰亮相中国航展，055 型导弹驱逐舰首次向公众开放",
-      "link": "https://www.ithome.com/1/037/447.htm",
-      "time": "12-05 15:13",
-      "src": "IT之家"
-    },
-    {
-      "title": "海军舰艇驻泊高栏港  第十六届中国航展海上装备展示区投用",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743369.shtml",
-      "time": "12-05 17:23",
+      "title": "沙特主导联军宣布对胡塞武装展开“坚决的军事行动”",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743553.shtml",
+      "time": "12-05 23:41",
       "src": "中新网"
     },
     {
@@ -1360,16 +1354,28 @@
       "src": "REUTERS - Kevi"
     },
     {
+      "title": "中国据报10月曾测试用在轨卫星发射物体拦截地面发射导弹",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261204-%E4%B8%AD%E5%9B%BD%E6%8D%AE%E6%8A%A510%E6%9C%88%E6%9B%BE%E6%B5%8B%E8%AF%95%E7%94%A8%E5%9C%A8%E8%BD%A8%E5%8D%AB%E6%98%9F%E5%8F%91%E5%B0%84%E7%89%A9%E4%BD%93%E6%8B%A6%E6%88%AA%E5%9C%B0%E9%9D%A2%E5%8F%91%E5%B0%84%E5%AF%BC%E5%BC%B9",
+      "time": "12-05 01:51",
+      "src": "© 美联社图片"
+    },
+    {
       "title": "中国：从工业霸主到军事霸主",
       "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261204-%E4%B8%AD%E5%9B%BD-%E4%BB%8E%E5%B7%A5%E4%B8%9A%E9%9C%B8%E4%B8%BB%E5%88%B0%E5%86%9B%E4%BA%8B%E9%9C%B8%E4%B8%BB",
       "time": "12-05 04:38",
       "src": "© chinedirect"
     },
     {
-      "title": "中国据报10月曾测试用在轨卫星发射物体拦截地面发射导弹",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261204-%E4%B8%AD%E5%9B%BD%E6%8D%AE%E6%8A%A510%E6%9C%88%E6%9B%BE%E6%B5%8B%E8%AF%95%E7%94%A8%E5%9C%A8%E8%BD%A8%E5%8D%AB%E6%98%9F%E5%8F%91%E5%B0%84%E7%89%A9%E4%BD%93%E6%8B%A6%E6%88%AA%E5%9C%B0%E9%9D%A2%E5%8F%91%E5%B0%84%E5%AF%BC%E5%BC%B9",
-      "time": "12-05 01:51",
-      "src": "© 美联社图片"
+      "title": "美國國防部稱中國測試新型太空武器，可擊中衛星",
+      "link": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss",
+      "time": "12-03 20:28",
+      "src": "BBC中文"
+    },
+    {
+      "title": "武装分子袭击巴基斯坦Barrick Mining铜金矿项目并劫持人质",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkcahsr4731333.shtml",
+      "time": "12-05 14:48",
+      "src": "环球市场播报"
     }
   ]
 }
