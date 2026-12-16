@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 00:58",
+  "generated_at": "2026-12-17 07:55",
   "update_note": "每 2 小时由云端定时自动更新",
   "ashare": {
     "indices": [
@@ -233,6 +233,12 @@
     ],
     "news": [
       {
+        "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件，冲刺春季上市",
+        "link": "https://www.ithome.com/1/043/194.htm",
+        "time": "12-17 07:21",
+        "src": "IT之家"
+      },
+      {
         "title": "山东大学成立全国首个工程机器人系，首届新工科实验班已招收 30 人",
         "link": "https://www.ithome.com/1/043/145.htm",
         "time": "12-16 21:25",
@@ -245,9 +251,9 @@
         "src": "IT之家"
       },
       {
-        "title": "浙江杭州：中国机器人“圈粉”外国人",
-        "link": "https://www.chinanews.com.cn/tp/2026/12-16/10750011.shtml",
-        "time": "12-16 21:53",
+        "title": "英国11月CPI同比涨幅3.6% 央行加息预期仍存",
+        "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750072.shtml",
+        "time": "12-17 06:16",
         "src": "中新网"
       },
       {
@@ -257,28 +263,22 @@
         "src": "ASSOCIATED PRE"
       },
       {
-        "title": "意法半导体扩大与亚马逊云科技合作 再签数十亿美元供应协议",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaec1796914.shtml",
-        "time": "12-16 23:55",
+        "title": "中创智领拟发行40.52亿元A股可转换公司债券",
+        "link": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-17/doc-inkekxiy0945971.shtml",
+        "time": "12-17 07:54",
+        "src": "新浪港股"
+      },
+      {
+        "title": "12月17日隔夜要闻：美股三大指数收涨 油价上涨 铜价反弹 德科斯正式获任欧洲央行新任行长",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkektaa1050010.shtml",
+        "time": "12-17 07:18",
         "src": "环球市场播报"
       },
       {
-        "title": "美联储鲍曼称遏制通胀仍是首要任务 警告就业市场比数据所示疲弱",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaee6800827.shtml",
-        "time": "12-16 22:42",
+        "title": "12月17日外盘头条：苹果缩减Vision Pro头显销售 美财长暗示美联储政策令市场承压 鲍曼称降通胀仍是首要任务",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekszv1625323.shtml",
+        "time": "12-17 06:53",
         "src": "环球市场播报"
-      },
-      {
-        "title": "美联储理事鲍曼警告：若AI不及预期，市场或将出现大幅回调",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkekaeq1009784.shtml",
-        "time": "12-16 22:40",
-        "src": "环球市场播报"
-      },
-      {
-        "title": "4连跌停！002630拉响退市警报",
-        "link": "https://finance.sina.com.cn/stock/s/2026-12-16/doc-inkekaek1164148.shtml",
-        "time": "12-16 22:38",
-        "src": "21世纪经济报道"
       }
     ]
   },
@@ -294,26 +294,26 @@
     {
       "name": "道琼斯",
       "code": ".DJI",
-      "price": 47783.89,
-      "pct": 0.15,
-      "chg": 70.38,
-      "amount": "1348835606亿"
+      "price": 47916.42,
+      "pct": 0.43,
+      "chg": 202.91,
+      "amount": "3521859199亿"
     },
     {
       "name": "纳斯达克",
       "code": ".IXIC",
-      "price": 23232.01,
-      "pct": 0.54,
-      "chg": 125.58,
-      "amount": "9208933047亿"
+      "price": 23448.5,
+      "pct": 1.48,
+      "chg": 342.07,
+      "amount": "20140696982亿"
     },
     {
       "name": "标普500",
       "code": ".INX",
-      "price": 6929.76,
-      "pct": 0.53,
-      "chg": 36.3,
-      "amount": "862770955亿"
+      "price": 6974.08,
+      "pct": 1.17,
+      "chg": 80.62,
+      "amount": "2726960083亿"
     }
   ],
   "anime": {
@@ -324,10 +324,10 @@
         "id": 665390,
         "name": "氷の城壁 第2期",
         "name_cn": "冰之城墙 第二季",
-        "score": 7.4,
+        "score": 7.5,
         "img": "http://lain.bgm.tv/pic/cover/c/e4/41/665390_UCHPM.jpg",
         "air_date": "2026-10-01",
-        "rank": 1073
+        "rank": 1075
       },
       {
         "id": 705980,
@@ -354,7 +354,7 @@
         "score": 6.7,
         "img": "http://lain.bgm.tv/pic/cover/c/d3/99/622288_nmbC3.jpg",
         "air_date": "2026-10-01",
-        "rank": 3901
+        "rank": 3911
       },
       {
         "id": 449346,
@@ -372,7 +372,7 @@
         "score": 6.0,
         "img": "http://lain.bgm.tv/pic/cover/c/33/a4/577237_F15fl.jpg",
         "air_date": "2026-10-01",
-        "rank": 5779
+        "rank": 5782
       },
       {
         "id": 590553,
@@ -381,16 +381,16 @@
         "score": 5.6,
         "img": "http://lain.bgm.tv/pic/cover/c/b6/e8/590553_Xz5PO.jpg",
         "air_date": "2026-10-08",
-        "rank": 8886
+        "rank": 8893
       },
       {
         "id": 654294,
         "name": "冰剣の魔術師が世界を統べるⅡ",
         "name_cn": "冰剑的魔术师将要统一世界 第二季",
-        "score": 5.4,
+        "score": 5.3,
         "img": "http://lain.bgm.tv/pic/cover/c/ec/2f/654294_ckrD9.jpg",
         "air_date": "2026-10-08",
-        "rank": 8599
+        "rank": 8696
       },
       {
         "id": 704737,
@@ -495,6 +495,42 @@
   "ai": {
     "news_zh": [
       {
+        "title": "英伟达股价承压导致黄仁勋身家几近腰斩，全球富豪第 18 位排在字节张一鸣之后",
+        "link": "https://www.ithome.com/1/043/196.htm",
+        "time": "12-17 07:29",
+        "src": "IT之家"
+      },
+      {
+        "title": "IT早报 1217：特朗普称美愿对华出口更多芯片；GPT-6.3 Astra 20 分钟还原碎纸；比亚迪第三代秦 PLUS EV 9.69 万起上市...",
+        "link": "https://www.ithome.com/1/043/195.htm",
+        "time": "12-17 07:24",
+        "src": "IT之家"
+      },
+      {
+        "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件，冲刺春季上市",
+        "link": "https://www.ithome.com/1/043/194.htm",
+        "time": "12-17 07:21",
+        "src": "IT之家"
+      },
+      {
+        "title": "谷歌接受 10 亿美元 FTC 重罚，面向中小学生的搜索服务将不再强制绑定 AI",
+        "link": "https://www.ithome.com/1/043/192.htm",
+        "time": "12-17 07:17",
+        "src": "IT之家"
+      },
+      {
+        "title": "消息称 SpaceX 正与博通自研 AI 芯片，以降低对英伟达依赖",
+        "link": "https://www.ithome.com/1/043/190.htm",
+        "time": "12-17 07:09",
+        "src": "IT之家"
+      },
+      {
+        "title": "谷歌发布 Gemini Live Duplex 1，其首款能同时看、听、说的全双工模型",
+        "link": "https://www.ithome.com/1/043/187.htm",
+        "time": "12-17 06:51",
+        "src": "IT之家"
+      },
+      {
         "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
         "link": "https://www.ithome.com/1/043/183.htm",
         "time": "12-17 00:16",
@@ -505,80 +541,44 @@
         "link": "https://www.ithome.com/1/043/180.htm",
         "time": "12-16 23:32",
         "src": "IT之家"
-      },
-      {
-        "title": "谷歌 Android 18 系统有望向第三方 AI 助手开放“圈选搜索”、应用控制等功能",
-        "link": "https://www.ithome.com/1/043/166.htm",
-        "time": "12-16 23:16",
-        "src": "IT之家"
-      },
-      {
-        "title": "Adobe 推出“一键关闭生成式 AI”功能，支持 Lightroom、Photoshop",
-        "link": "https://www.ithome.com/1/043/160.htm",
-        "time": "12-16 22:45",
-        "src": "IT之家"
-      },
-      {
-        "title": "地平线发布具身智能体框架 HoloAgent-1，支持 Harness 递归自改进与多机协作",
-        "link": "https://www.ithome.com/1/043/158.htm",
-        "time": "12-16 22:26",
-        "src": "IT之家"
-      },
-      {
-        "title": "山东大学成立全国首个工程机器人系，首届新工科实验班已招收 30 人",
-        "link": "https://www.ithome.com/1/043/145.htm",
-        "time": "12-16 21:25",
-        "src": "IT之家"
-      },
-      {
-        "title": "消息称三星暂缓推出 Galaxy AI Premium 订阅服务，原计划收费 4.99 美元 / 月",
-        "link": "https://www.ithome.com/1/043/144.htm",
-        "time": "12-16 21:24",
-        "src": "IT之家"
-      },
-      {
-        "title": "光听也能识字：李楠曝 GPT-6.3 Astra 可通过键盘打字音来猜测输入内容，直呼“太可怕了”",
-        "link": "https://www.ithome.com/1/043/143.htm",
-        "time": "12-16 21:17",
-        "src": "IT之家"
       }
     ],
     "hf": [
       {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "likes": 3137,
+        "likes": 3252,
         "downloads": 44508,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "Qwen/Qwen4-35B-A3B",
-        "likes": 10085,
+        "likes": 10162,
         "downloads": 355962,
         "pipeline": "image-text-to-text"
       },
       {
-        "id": "ideogram-ai/Ideogram-4.6-dev",
-        "likes": 1264,
-        "downloads": 8624,
-        "pipeline": "image-to-image"
-      },
-      {
         "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-        "likes": 3954,
+        "likes": 4022,
         "downloads": 13017502,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "likes": 2323,
+        "likes": 2358,
         "downloads": 5044120,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "ACE-Music/ACE-Music-V1-Flash",
-        "likes": 935,
+        "likes": 977,
         "downloads": 7849,
         "pipeline": "text-to-audio"
+      },
+      {
+        "id": "ideogram-ai/Ideogram-4.6-dev",
+        "likes": 1303,
+        "downloads": 8624,
+        "pipeline": "image-to-image"
       }
     ],
     "models": [
@@ -750,6 +750,18 @@
   ],
   "hw_news": [
     {
+      "title": "联想首款 RTX Spark 游戏本：Legion 7n 渲染图曝光，1440p 超百帧畅玩 3A 游戏",
+      "link": "https://www.ithome.com/1/043/189.htm",
+      "time": "12-17 07:06",
+      "src": "IT之家"
+    },
+    {
+      "title": "AMD 发布 26.12.1 肾上腺素驱动：新增微软 DXCGC 支持，修复使命召唤等游戏崩溃问题",
+      "link": "https://www.ithome.com/1/043/182.htm",
+      "time": "12-17 00:01",
+      "src": "IT之家"
+    },
+    {
       "title": "飞牛推出 EVO6 PRO 六盘位 NAS：AMD R7 H255、英特尔 i5-13500H 双平台可选，285W 内置电源 + 万兆网口",
       "link": "https://www.ithome.com/1/043/167.htm",
       "time": "12-16 23:16",
@@ -792,12 +804,6 @@
       "src": "IT之家"
     },
     {
-      "title": "英特尔酷睿 Ultra 9 4970K BFC 搭载 Xe3 核显，频率相比 Arrow Lake 提升 55%",
-      "link": "https://www.ithome.com/1/043/086.htm",
-      "time": "12-16 19:37",
-      "src": "IT之家"
-    },
-    {
       "title": "苹果扩大与美光合作 将在美国本土生产内存芯片",
       "link": "https://www.cnbeta.com.tw/articles/tech/1591088.htm",
       "time": "12-16 23:14",
@@ -813,12 +819,6 @@
       "title": "酷睿Ultra 9 4970K BFC的Xe3核显OpenCL性能被曝比Arrow Lake低约32%",
       "link": "https://www.cnbeta.com.tw/articles/tech/1591076.htm",
       "time": "12-16 19:38",
-      "src": "cnBeta.COM"
-    },
-    {
-      "title": "美国新一代游戏显卡报价平均超建议价两倍 RTX 5090报7100美元",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1591066.htm",
-      "time": "12-16 17:24",
       "src": "cnBeta.COM"
     }
   ],
@@ -1026,6 +1026,30 @@
   },
   "intl_news": [
     {
+      "title": "英伟达股价承压导致黄仁勋身家几近腰斩，全球富豪第 18 位排在字节张一鸣之后",
+      "link": "https://www.ithome.com/1/043/196.htm",
+      "time": "12-17 07:29",
+      "src": "IT之家"
+    },
+    {
+      "title": "IT早报 1217：特朗普称美愿对华出口更多芯片；GPT-6.3 Astra 20 分钟还原碎纸；比亚迪第三代秦 PLUS EV 9.69 万起上市...",
+      "link": "https://www.ithome.com/1/043/195.htm",
+      "time": "12-17 07:24",
+      "src": "IT之家"
+    },
+    {
+      "title": "以军承认“意外”击中联合国哨所致人员伤亡 古特雷斯发声",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750075.shtml",
+      "time": "12-17 06:55",
+      "src": "中新网"
+    },
+    {
+      "title": "英国11月CPI同比涨幅3.6% 央行加息预期仍存",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750072.shtml",
+      "time": "12-17 06:16",
+      "src": "中新网"
+    },
+    {
       "title": "国际足联维持2030年世界杯48支参赛队规模",
       "link": "https://www.chinanews.com.cn/ty/2026/12-17/10750069.shtml",
       "time": "12-17 00:54",
@@ -1048,33 +1072,21 @@
       "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750064.shtml",
       "time": "12-17 00:22",
       "src": "中新网"
-    },
-    {
-      "title": "学者：特朗普不支持民进党当局及其“台独”冒险 信号更加明确",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-16/10750059.shtml",
-      "time": "12-16 23:09",
-      "src": "中新网"
-    },
-    {
-      "title": "根特大学汉学家：中国传统智慧为国际协作提供启示",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10750026.shtml",
-      "time": "12-16 22:05",
-      "src": "中新网"
-    },
-    {
-      "title": "海南洋浦国际集装箱枢纽港扩建工程一阶段交工",
-      "link": "https://www.chinanews.com.cn/tp/2026/12-16/10750020.shtml",
-      "time": "12-16 21:56",
-      "src": "中新网"
-    },
-    {
-      "title": "国际组织加速集聚北京朝阳 第四使馆区建设高标准推进",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-16/10750041.shtml",
-      "time": "12-16 21:47",
-      "src": "中新网"
     }
   ],
   "econ_news": [
+    {
+      "title": "IT早报 1217：特朗普称美愿对华出口更多芯片；GPT-6.3 Astra 20 分钟还原碎纸；比亚迪第三代秦 PLUS EV 9.69 万起上市...",
+      "link": "https://www.ithome.com/1/043/195.htm",
+      "time": "12-17 07:24",
+      "src": "IT之家"
+    },
+    {
+      "title": "谷歌接受 10 亿美元 FTC 重罚，面向中小学生的搜索服务将不再强制绑定 AI",
+      "link": "https://www.ithome.com/1/043/192.htm",
+      "time": "12-17 07:17",
+      "src": "IT之家"
+    },
     {
       "title": "Superheat 推出月租 799 美元的“热水器”：内置两块 RTX 4090",
       "link": "https://www.ithome.com/1/043/164.htm",
@@ -1106,25 +1118,37 @@
       "src": "机核"
     },
     {
-      "title": "习言道｜中美元首一年四会，一条主线贯穿始终",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-16/10750055.shtml",
-      "time": "12-16 22:17",
-      "src": "中新网"
-    },
-    {
-      "title": "解读中央经济工作会议：新动能“新”在哪",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-16/10750028.shtml",
-      "time": "12-16 22:05",
-      "src": "中新网"
-    },
-    {
-      "title": "第三期经济、社会及文化权利人才研修班活动走进杭州",
-      "link": "https://www.chinanews.com.cn/tp/2026/12-16/10750010.shtml",
-      "time": "12-16 21:52",
+      "title": "英国11月CPI同比涨幅3.6% 央行加息预期仍存",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750072.shtml",
+      "time": "12-17 06:16",
       "src": "中新网"
     }
   ],
   "game_news": [
+    {
+      "title": "联想首款 RTX Spark 游戏本：Legion 7n 渲染图曝光，1440p 超百帧畅玩 3A 游戏",
+      "link": "https://www.ithome.com/1/043/189.htm",
+      "time": "12-17 07:06",
+      "src": "IT之家"
+    },
+    {
+      "title": "Steam 客户端 12-16 更新发布：告别启动卡死，断网离线体验史诗级进化",
+      "link": "https://www.ithome.com/1/043/185.htm",
+      "time": "12-17 06:46",
+      "src": "IT之家"
+    },
+    {
+      "title": "AMD 发布 26.12.1 肾上腺素驱动：新增微软 DXCGC 支持，修复使命召唤等游戏崩溃问题",
+      "link": "https://www.ithome.com/1/043/182.htm",
+      "time": "12-17 00:01",
+      "src": "IT之家"
+    },
+    {
+      "title": "微软发布 Win11 Experimental 频道 Build 26340.10280 预览版：Windows 搜索新增内联计算、单位换算等能力",
+      "link": "https://www.ithome.com/1/043/186.htm",
+      "time": "12-17 06:34",
+      "src": "IT之家"
+    },
     {
       "title": "微软停用 Microsoft 365 三款伴侣应用：Calendar、People、Files",
       "link": "https://www.ithome.com/1/043/161.htm",
@@ -1148,31 +1172,6 @@
       "link": "https://www.gcores.com/radios/221876",
       "time": "12-16 21:00",
       "src": "机核"
-    },
-    {
-      "title": "史上最萌像素塔防游戏《遗物守护者》DLC「至高天余烬」今日上线",
-      "link": "https://www.gcores.com/articles/223582",
-      "time": "12-16 14:29",
-      "src": "机核"
-    },
-    {
-      "title": "在东京，我看到了苹果在游戏领域的“野心”",
-      "link": "https://www.gcores.com/articles/223528",
-      "time": "12-16 13:10",
-      "src": "机核"
-    },
-    {
-      "title": "好评肉鸽战棋游戏《尼罗河勇士2》现已在Xbox及微软PC商城发售",
-      "link": "https://www.gcores.com/articles/223546",
-      "time": "12-16 08:45",
-      "src": "机核"
-    },
-    {
-      "title": "驶入凛冬：《BeamNG.drive》现已实装0.41版本更新，现已登陆 Steam 与 PS5",
-      "link": "https://www.gcores.com/articles/223551",
-      "time": "12-15 18:16",
-      "src": "机核",
-      "type": "不停机更新"
     }
   ],
   "game_update": [
@@ -1241,21 +1240,21 @@
       "src": "ISW"
     },
     {
-      "title": "胡塞武装称也门一营地遭袭致13人死亡",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-16/10750048.shtml",
-      "time": "12-16 21:54",
+      "title": "以军承认“意外”击中联合国哨所致人员伤亡 古特雷斯发声",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750075.shtml",
+      "time": "12-17 06:55",
+      "src": "中新网"
+    },
+    {
+      "title": "“反弹道导弹联盟”会议在巴黎举行",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750073.shtml",
+      "time": "12-17 06:17",
       "src": "中新网"
     },
     {
       "title": "特朗普提出的“超级智能”表述写入G20宣言 未提及乌克兰战争、气候变化",
       "link": "https://www.cnbeta.com.tw/articles/tech/1591078.htm",
       "time": "12-16 19:44",
-      "src": "cnBeta.COM"
-    },
-    {
-      "title": "天然气资源丰富却面临电力短缺 伊朗陷入冬季危机",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1591044.htm",
-      "time": "12-16 17:06",
       "src": "cnBeta.COM"
     },
     {
@@ -1271,16 +1270,16 @@
       "src": "BBC中文"
     },
     {
+      "title": "塔斯尼姆：伊朗革命卫队宣布霍尔木兹海峡新管理方案 称四艘油轮起火",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkeknty6692045.shtml",
+      "time": "12-17 04:37",
+      "src": "环球市场播报"
+    },
+    {
       "title": "集体拒签“最后通牒”，大批媒体撤离五角大楼",
       "link": "https://news.sina.com.cn/w/2025-10-18/doc-infuhrzs7824610.shtml",
       "time": "10-18 11:10",
       "src": ""
-    },
-    {
-      "title": "伊朗代理总统同俄罗斯总统通电话 讨论合作问题",
-      "link": "https://news.sina.com.cn/w/2024-06-27/doc-incaceev5723822.shtml",
-      "time": "06-27 03:10",
-      "src": "央视"
     }
   ]
 }
