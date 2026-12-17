@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 20:46",
+  "generated_at": "2026-12-18 02:54",
   "update_note": "每 2 小时由云端定时自动更新",
   "ashare": {
     "indices": [
@@ -129,9 +129,9 @@
       }
     ],
     "status": {
-      "state": "已收盘",
-      "label": "今日已收盘",
-      "date": "2026-12-17"
+      "state": "未开盘",
+      "label": "今日尚未开盘",
+      "date": "2026-12-18"
     },
     "watch": [
       {
@@ -233,51 +233,51 @@
     ],
     "news": [
       {
+        "title": "先进芯片没电也得歇菜：国家能源局预计 2030 年全国算力或将“吃”掉 8 个三峡大坝",
+        "link": "https://www.ithome.com/1/043/771.htm",
+        "time": "12-17 22:48",
+        "src": "IT之家"
+      },
+      {
+        "title": "波士顿动力 Atlas 机器人在现代汽车工厂打工一周：零部件排序完成率 98%，但还是干得太慢",
+        "link": "https://www.ithome.com/1/043/732.htm",
+        "time": "12-17 20:35",
+        "src": "IT之家"
+      },
+      {
+        "title": "机器人打工遇到现实难题：活基本都能干但老板嫌做太慢",
+        "link": "https://www.cnbeta.com.tw/articles/tech/1591244.htm",
+        "time": "12-17 20:48",
+        "src": "cnBeta.COM"
+      },
+      {
         "title": "卷入黄仁勋风波、资本退潮，英伟达还能当“AI界央行”吗？",
         "link": "https://www.cnbeta.com.tw/articles/tech/1591216.htm",
         "time": "12-17 16:49",
         "src": "cnBeta.COM"
       },
       {
-        "title": "英国央行维持利率不变",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemyvy6905942.shtml",
-        "time": "12-17 20:18",
+        "title": "欧洲股市在科技股大涨带动下走高 英国央行意外维持利率不变提振英股",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenrtu3311220.shtml",
+        "time": "12-18 02:33",
         "src": "环球市场播报"
       },
       {
-        "title": "2026年全球并购交易额飙升至5.6万亿美元，AI巨型交易是主要驱动力",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemyvn0941189.shtml",
-        "time": "12-17 20:00",
+        "title": "受伊朗战争能源冲击拖累，欧洲央行上调明年通胀预期并实施年内第三次加息",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmkz1478802.shtml",
+        "time": "12-18 01:13",
         "src": "环球市场播报"
       },
       {
-        "title": "巴西央行腰斩2027年经济增长预期至0.7%，全线上调远期通胀展望",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemyvx0314704.shtml",
-        "time": "12-17 19:28",
+        "title": "欧洲债市：德国和英国国债双双下跌 欧洲央行加息而英国央行按兵不动",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmma6334894.shtml",
+        "time": "12-18 01:04",
         "src": "环球市场播报"
       },
       {
-        "title": "瑞银2027年股市展望：看好欧元区胜过美股，标普500年底基准目标8200点",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemyvn0910328.shtml",
-        "time": "12-17 19:16",
-        "src": "环球市场播报"
-      },
-      {
-        "title": "大妖股8天6板逼近翻倍，知名牛散入局，网友直呼卖飞了！10只网络安全概念股集体涨停",
-        "link": "https://finance.sina.com.cn/stock/s/2026-12-17/doc-inkemyvf1508532.shtml",
-        "time": "12-17 19:08",
-        "src": "21世纪经济报道"
-      },
-      {
-        "title": "汇舸环保遭证监会暂停交易：发行端多重预警信号早已显现 单一可以基石认购或承担补齐上市门槛的关键角色",
-        "link": "https://finance.sina.com.cn/stock/observe/2026-12-17/doc-inkemupi1607270.shtml",
-        "time": "12-17 18:32",
-        "src": "新浪证券"
-      },
-      {
-        "title": "盘前聚焦：AI产业链重磅交易提振美股期指，美光财报与英欧央行决议接踵而至",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemupz0392862.shtml",
-        "time": "12-17 18:09",
+        "title": "彼得森：金融体系最大风险是美联储“强化版 Venmo”，日均交易5万亿美元",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmmh0850918.shtml",
+        "time": "12-18 00:13",
         "src": "环球市场播报"
       }
     ]
@@ -294,139 +294,157 @@
     {
       "name": "道琼斯",
       "code": ".DJI",
-      "price": 47916.42,
-      "pct": 0.43,
-      "chg": 202.91,
-      "amount": "3521859199亿"
+      "price": 48861.0,
+      "pct": 1.97,
+      "chg": 944.58,
+      "amount": "2122323585亿"
     },
     {
       "name": "纳斯达克",
       "code": ".IXIC",
-      "price": 23448.5,
-      "pct": 1.48,
-      "chg": 342.07,
-      "amount": "20140696982亿"
+      "price": 24374.87,
+      "pct": 3.95,
+      "chg": 926.37,
+      "amount": "12590221192亿"
     },
     {
       "name": "标普500",
       "code": ".INX",
-      "price": 6974.08,
-      "pct": 1.17,
-      "chg": 80.62,
-      "amount": "2726960083亿"
+      "price": 7179.23,
+      "pct": 2.94,
+      "chg": 205.15,
+      "amount": "1289635531亿"
     }
   ],
   "anime": {
-    "date": "12-17",
-    "weekday": "木",
+    "date": "12-18",
+    "weekday": "金",
     "items": [
       {
-        "id": 665390,
-        "name": "氷の城壁 第2期",
-        "name_cn": "冰之城墙 第二季",
-        "score": 7.4,
-        "img": "http://lain.bgm.tv/pic/cover/c/e4/41/665390_UCHPM.jpg",
-        "air_date": "2026-10-01",
-        "rank": 1075
+        "id": 593863,
+        "name": "罗小黑战记 学前篇",
+        "name_cn": "",
+        "score": 7.7,
+        "img": "http://lain.bgm.tv/pic/cover/c/86/cd/593863_7u0XX.jpg",
+        "air_date": "2026-10-30",
+        "rank": 636
       },
       {
-        "id": 705980,
-        "name": "熊出没之神奇宝物2",
-        "name_cn": "熊出没之神奇宝物 第二季",
-        "score": 7.2,
-        "img": "http://lain.bgm.tv/pic/cover/c/83/75/705980_zVjkX.jpg",
-        "air_date": "2026-10-01",
-        "rank": null
+        "id": 568244,
+        "name": "薬屋のひとりごと 第3期",
+        "name_cn": "药屋少女的呢喃 第三季",
+        "score": 7.3,
+        "img": "http://lain.bgm.tv/pic/cover/c/55/e2/568244_e64dA.jpg",
+        "air_date": "2026-10-02",
+        "rank": 1495
       },
       {
-        "id": 716967,
-        "name": "凶乱令嬢 ニア・リストンミニ",
-        "name_cn": "乱世千金倪亚‧利斯顿 迷你动画",
+        "id": 698981,
+        "name": "Adventure Time: Side Quests Season 2",
+        "name_cn": "探险时光：支线任务 第二季",
         "score": 7.0,
-        "img": "http://lain.bgm.tv/pic/cover/c/43/67/716967_cp68P.jpg",
-        "air_date": "2026-10-15",
+        "img": "http://lain.bgm.tv/pic/cover/c/91/f3/698981_S7sct.jpg",
+        "air_date": "2026-10-02",
         "rank": null
       },
       {
-        "id": 622288,
-        "name": "FX戦士くるみちゃん",
-        "name_cn": "FX战士久留美",
-        "score": 6.7,
-        "img": "http://lain.bgm.tv/pic/cover/c/d3/99/622288_nmbC3.jpg",
-        "air_date": "2026-10-01",
-        "rank": 3911
-      },
-      {
-        "id": 449346,
-        "name": "大理寺日志 叁",
-        "name_cn": "大理寺日志 第三季",
-        "score": 6.2,
-        "img": "http://lain.bgm.tv/pic/cover/c/fc/d2/449346_0ql6W.jpg",
-        "air_date": "2026-10-15",
+        "id": 700678,
+        "name": "Haunted Hotel Season 2",
+        "name_cn": "闹鬼酒店 第二季",
+        "score": 7.0,
+        "img": "http://lain.bgm.tv/pic/cover/c/cb/da/700678_4sTY4.jpg",
+        "air_date": "2026-10-09",
         "rank": null
       },
       {
-        "id": 577237,
-        "name": "仙逆剧场版 弑仙之战",
-        "name_cn": "仙逆剧场版 弑仙之战",
+        "id": 537738,
+        "name": "とある暗部の少女共棲",
+        "name_cn": "某暗部的少女共栖",
+        "score": 6.9,
+        "img": "http://lain.bgm.tv/pic/cover/c/1c/9b/537738_6rr67.jpg",
+        "air_date": "2026-10-09",
+        "rank": 3065
+      },
+      {
+        "id": 538631,
+        "name": "Avatar: Seven Havens Season 1",
+        "name_cn": "降世神通：七个避风港 第一季",
+        "score": 6.5,
+        "img": "http://lain.bgm.tv/pic/cover/c/17/cc/538631_ll0LH.jpg",
+        "air_date": "2026-10-09",
+        "rank": null
+      },
+      {
+        "id": 632061,
+        "name": "Duel Masters LOST ～断罪の少年～",
+        "name_cn": "决斗大师 LOST ～断罪的少年～",
+        "score": 6.5,
+        "img": "http://lain.bgm.tv/pic/cover/c/93/3c/632061_9qy7P.jpg",
+        "air_date": "2026-10-09",
+        "rank": null
+      },
+      {
+        "id": 701310,
+        "name": "The Sisters Grimm Season 2",
+        "name_cn": "格林姐妹大冒险 第二季",
         "score": 6.0,
-        "img": "http://lain.bgm.tv/pic/cover/c/33/a4/577237_F15fl.jpg",
-        "air_date": "2026-10-01",
-        "rank": 5782
-      },
-      {
-        "id": 590553,
-        "name": "てつりょー！meet with 鉄道むすめ",
-        "name_cn": "铁旅！meet with 铁道少女",
-        "score": 5.5,
-        "img": "http://lain.bgm.tv/pic/cover/c/b6/e8/590553_Xz5PO.jpg",
-        "air_date": "2026-10-08",
-        "rank": 8893
-      },
-      {
-        "id": 654294,
-        "name": "冰剣の魔術師が世界を統べるⅡ",
-        "name_cn": "冰剑的魔术师将要统一世界 第二季",
-        "score": 5.4,
-        "img": "http://lain.bgm.tv/pic/cover/c/ec/2f/654294_ckrD9.jpg",
-        "air_date": "2026-10-08",
-        "rank": 8696
-      },
-      {
-        "id": 704737,
-        "name": "シルバニアファミリー フレアのカラフル・エブリデイ",
-        "name_cn": "",
-        "score": 5.0,
-        "img": "http://lain.bgm.tv/pic/cover/c/7d/06/704737_iWzS7.jpg",
-        "air_date": "2026-10-01",
+        "img": "http://lain.bgm.tv/pic/cover/c/e8/cc/701310_t4Gsn.jpg",
+        "air_date": "2026-10-02",
         "rank": null
       },
       {
-        "id": 576783,
-        "name": "狂王2",
-        "name_cn": "狂王 第2季",
-        "score": 3.0,
-        "img": "http://lain.bgm.tv/pic/cover/c/c8/1a/576783_a355J.jpg",
-        "air_date": "2026-10-08",
+        "id": 499474,
+        "name": "東京リベンジャーズ 三天戦争編",
+        "name_cn": "东京复仇者 三天战争篇",
+        "score": 5.7,
+        "img": "http://lain.bgm.tv/pic/cover/c/0f/d4/499474_bheyE.jpg",
+        "air_date": "2026-10-02",
+        "rank": 6388
+      },
+      {
+        "id": 617948,
+        "name": "桃源暗鬼 ～日光・華厳の滝編～",
+        "name_cn": "桃源暗鬼 ～日光・华严之泷篇～",
+        "score": 5.6,
+        "img": "http://lain.bgm.tv/pic/cover/c/70/c2/617948_Mm3mn.jpg",
+        "air_date": "2026-10-02",
         "rank": null
       },
       {
-        "id": 700127,
-        "name": "ちょこっとヤバシティ",
-        "name_cn": "",
-        "score": null,
-        "img": "http://lain.bgm.tv/pic/cover/c/e4/11/700127_gLl6x.jpg",
-        "air_date": "2026-10-01",
+        "id": 657656,
+        "name": "テムパル～アイテムの力～",
+        "name_cn": "装备我最强",
+        "score": 5.6,
+        "img": "http://lain.bgm.tv/pic/cover/c/82/02/657656_z4b72.jpg",
+        "air_date": "2026-10-02",
+        "rank": 8917
+      },
+      {
+        "id": 621108,
+        "name": "ホタルの嫁入り",
+        "name_cn": "萤火虫的出嫁",
+        "score": 5.1,
+        "img": "http://lain.bgm.tv/pic/cover/c/5c/04/621108_guUyJ.jpg",
+        "air_date": "2026-10-09",
+        "rank": 9458
+      },
+      {
+        "id": 563508,
+        "name": "パンどろぼう",
+        "name_cn": "神秘面包小子",
+        "score": 4.3,
+        "img": "http://lain.bgm.tv/pic/cover/c/56/5e/563508_t2XEq.jpg",
+        "air_date": "2026-10-02",
         "rank": null
       },
       {
-        "id": 735156,
-        "name": "Pupstruction Season 3",
-        "name_cn": "",
-        "score": null,
-        "img": "http://lain.bgm.tv/pic/cover/c/b1/6c/735156_4jyaY.jpg",
-        "air_date": "2026-10-01",
-        "rank": null
+        "id": 701782,
+        "name": "Welsh &amp; Shedar",
+        "name_cn": "苍蓝传承 威尔什&amp;榭达",
+        "score": 4.0,
+        "img": "http://lain.bgm.tv/pic/cover/c/e8/30/701782_CGGYY.jpg",
+        "air_date": "2026-10-02",
+        "rank": 10008
       }
     ]
   },
@@ -495,89 +513,89 @@
   "ai": {
     "news_zh": [
       {
-        "title": "国补到手价 2251.65 元起：一加 Turbo 7 手机发布，10000mAh 大电池 + 天玑 7550 SUPER 芯片",
-        "link": "https://www.ithome.com/1/043/721.htm",
-        "time": "12-17 19:47",
+        "title": "曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押",
+        "link": "https://www.ithome.com/1/043/784.htm",
+        "time": "12-17 23:55",
         "src": "IT之家"
       },
       {
-        "title": "明年或超 5000 万新手机用上“二手芯”，曝部分厂商开始把从废旧主板拆下的回收存储芯片纳入采购范围",
-        "link": "https://www.ithome.com/1/043/715.htm",
-        "time": "12-17 19:31",
+        "title": "可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线",
+        "link": "https://www.ithome.com/1/043/783.htm",
+        "time": "12-17 23:53",
         "src": "IT之家"
       },
       {
-        "title": "阿里 MaaS ARR（AI 模型与应用服务年化经常性收入）突破 300 亿元，提前 3 个月完成财年目标",
-        "link": "https://www.ithome.com/1/043/708.htm",
-        "time": "12-17 19:17",
+        "title": "摩根大通推出全新 AI 平台：近 1.1 万名财富顾问每人配 25 个智能体，能模仿顶级银行家工作方式",
+        "link": "https://www.ithome.com/1/043/779.htm",
+        "time": "12-17 23:22",
         "src": "IT之家"
       },
       {
-        "title": "高通神秘骁龙 Coast 芯片曝光：1 主核 +4 大核 +3 小核",
-        "link": "https://www.ithome.com/1/043/686.htm",
-        "time": "12-17 19:05",
+        "title": "AI 伪造“张家界大峡谷玻璃桥坍塌”案宣判，被告获刑八个月",
+        "link": "https://www.ithome.com/1/043/776.htm",
+        "time": "12-17 23:08",
         "src": "IT之家"
       },
       {
-        "title": "威刚 CES 2027 将展示 KV Cache 卸载方案：让 GPU 显存、DRAM 与 SSD 协同调度，AI 部署成本砍半",
-        "link": "https://www.ithome.com/1/043/676.htm",
-        "time": "12-17 19:01",
+        "title": "网易《逆水寒》手游全新 DIY【拼豆】玩法即将上线：伏羲 AI 加持，拼完还能戴身上",
+        "link": "https://www.ithome.com/1/043/772.htm",
+        "time": "12-17 22:50",
         "src": "IT之家"
       },
       {
-        "title": "手机主频再破纪录：曝三星 Galaxy S27 系列将用 5.1GHz 骁龙芯片",
-        "link": "https://www.ithome.com/1/043/651.htm",
-        "time": "12-17 18:42",
+        "title": "先进芯片没电也得歇菜：国家能源局预计 2030 年全国算力或将“吃”掉 8 个三峡大坝",
+        "link": "https://www.ithome.com/1/043/771.htm",
+        "time": "12-17 22:48",
         "src": "IT之家"
       },
       {
-        "title": "韩国互联网巨头 NAVER 发布 AI 智能体“Bird”，定位日常生活助手",
-        "link": "https://www.ithome.com/1/043/645.htm",
-        "time": "12-17 18:21",
+        "title": "打码快挡不住 AI 了！曝 GPT 6.3 Astra 可直接解析马赛克，并识别到文字信息",
+        "link": "https://www.ithome.com/1/043/767.htm",
+        "time": "12-17 22:31",
         "src": "IT之家"
       },
       {
-        "title": "化零为整：Pluralis 跨 7 国公网部署 DeepSeek V4 Pro 模型，中位速度 17.8 Token/s",
-        "link": "https://www.ithome.com/1/043/642.htm",
-        "time": "12-17 18:13",
+        "title": "波士顿动力 Atlas 机器人在现代汽车工厂打工一周：零部件排序完成率 98%，但还是干得太慢",
+        "link": "https://www.ithome.com/1/043/732.htm",
+        "time": "12-17 20:35",
         "src": "IT之家"
       }
     ],
     "hf": [
       {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "likes": 3431,
-        "downloads": 44508,
+        "likes": 3516,
+        "downloads": 66827,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "Qwen/Qwen4-35B-A3B",
-        "likes": 10287,
-        "downloads": 355962,
-        "pipeline": "image-text-to-text"
-      },
-      {
-        "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-        "likes": 4118,
-        "downloads": 13017502,
+        "likes": 10351,
+        "downloads": 378565,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "ACE-Music/ACE-Music-V1-Flash",
-        "likes": 1034,
-        "downloads": 7849,
+        "likes": 1052,
+        "downloads": 9008,
         "pipeline": "text-to-audio"
       },
       {
+        "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "likes": 4158,
+        "downloads": 13846172,
+        "pipeline": "image-text-to-text"
+      },
+      {
         "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-        "likes": 2405,
-        "downloads": 5044120,
+        "likes": 2422,
+        "downloads": 5480647,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "unsloth/Qwen4-35B-A3B-GGUF",
-        "likes": 4184,
-        "downloads": 33426285,
+        "likes": 4205,
+        "downloads": 34959868,
         "pipeline": "image-text-to-text"
       }
     ],
@@ -750,6 +768,24 @@
   ],
   "hw_news": [
     {
+      "title": "全球最先进之一，美光投资 250 亿美元拟建设在美首个高带宽内存先进封装基地",
+      "link": "https://www.ithome.com/1/043/770.htm",
+      "time": "12-17 22:45",
+      "src": "IT之家"
+    },
+    {
+      "title": "华硕发布 Radeon RX 9060 XT LP 显卡坞：1199 欧元，75W 功耗",
+      "link": "https://www.ithome.com/1/043/745.htm",
+      "time": "12-17 21:53",
+      "src": "IT之家"
+    },
+    {
+      "title": "微软为 Surface Laptop Ultra 笔记本推送固件更新，修复意外重启问题",
+      "link": "https://www.ithome.com/1/043/731.htm",
+      "time": "12-17 20:34",
+      "src": "IT之家"
+    },
+    {
       "title": "一加 Turbo 7 Pro 手机发布：第五代骁龙 8 处理器、185Hz 游戏高刷，国补价 3199 元起",
       "link": "https://www.ithome.com/1/043/720.htm",
       "time": "12-17 19:43",
@@ -774,15 +810,21 @@
       "src": "IT之家"
     },
     {
-      "title": "斗战者推出 Z6+ 键盘：全铝单模磁轴，0.001mm RT，599 元",
-      "link": "https://www.ithome.com/1/043/713.htm",
-      "time": "12-17 19:27",
-      "src": "IT之家"
+      "title": "英特尔14A制程有望2028年量产 陈立武执行力助代工业务稳住阵脚",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591274.htm",
+      "time": "12-18 00:32",
+      "src": "cnBeta.COM"
     },
     {
-      "title": "两款英特尔Nova Lake-S处理器现身Geekbench 7 24核Ultra 7 4850K多核成绩反超28核旗舰",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1591162.htm",
-      "time": "12-17 14:11",
+      "title": "内存厂商教唆用户调包退货 利用亚马逊规则转嫁缺陷产品",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591254.htm",
+      "time": "12-17 21:28",
+      "src": "cnBeta.COM"
+    },
+    {
+      "title": "LG将在CES 2027发布史上最亮UltraGear OLED显示器",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591246.htm",
+      "time": "12-17 20:49",
       "src": "cnBeta.COM"
     },
     {
@@ -796,34 +838,16 @@
       "link": "https://new.qq.com/rain/a/20260605A09PXY00",
       "time": "精选",
       "src": "资讯整理"
-    },
-    {
-      "title": "AMD 发布 Ryzen 7 7700X3D(104MB缓存,$329) 与 Radeon RX 9070 GRE(12GB,$549), 强化 1440p 游戏市场",
-      "link": "https://www.91mobiles.com/hub/computex-2026-amd-ryzen-x3d-cpus-radeon-9070-gre",
-      "time": "精选",
-      "src": "资讯整理"
-    },
-    {
-      "title": "Intel 预览 Nova Lake 桌面平台: 最高48核(16P+32E), 18A 工艺, LGA1954 新插槽, 预计2026年底上市",
-      "link": "https://www.160.com/article/12732.html",
-      "time": "精选",
-      "src": "资讯整理"
-    },
-    {
-      "title": "宏碁首发 1000Hz 电竞显示器; 微星 5K Mini-LED 双模电竞屏(5K@180Hz/2K@330Hz) 亮相 Computex 2026",
-      "link": "https://www.160.com/article/12732.html",
-      "time": "精选",
-      "src": "资讯整理"
-    },
-    {
-      "title": "微星 40 周年发布 RTX 5090 LIGHTNING Z 旗舰与内置 AI 代理的 OLED 电竞显示器",
-      "link": "https://www.160.com/article/12732.html",
-      "time": "精选",
-      "src": "资讯整理"
     }
   ],
   "kojima": {
     "news": [
+      {
+        "title": "小岛秀夫：《OD》游戏即将进入打磨和完善阶段",
+        "link": "https://www.ithome.com/1/043/773.htm",
+        "time": "12-17 22:55",
+        "src": "IT之家"
+      },
       {
         "title": "小岛秀夫客串日剧《VIVANT》第二季第11集, 饰演警视总监\"绵贯贤\", 摘眼镜剃胡造型大反转",
         "link": "https://dy.163.com/article/L2RI4BGS0526K1KN.html",
@@ -993,12 +1017,6 @@
   "anime_industry": {
     "news": [
       {
-        "title": "北京东城将创新发展动漫影视等四大新兴产业赛道",
-        "link": "https://www.chinanews.com.cn/sh/2026/12-17/10750631.shtml",
-        "time": "12-17 20:39",
-        "src": "中新网"
-      },
-      {
         "title": "新海诚动画电影《窗》公布首张视觉图 预定于2027年上映",
         "link": "https://www.cnbeta.com.tw/articles/comic/1591208.htm",
         "time": "12-17 15:13",
@@ -1032,6 +1050,24 @@
   },
   "intl_news": [
     {
+      "title": "莲花全球首款超混 SUV 超跑车型 For Me Scura 开启交付，限量 66 台",
+      "link": "https://www.ithome.com/1/043/775.htm",
+      "time": "12-17 23:05",
+      "src": "IT之家"
+    },
+    {
+      "title": "全球最先进之一，美光投资 250 亿美元拟建设在美首个高带宽内存先进封装基地",
+      "link": "https://www.ithome.com/1/043/770.htm",
+      "time": "12-17 22:45",
+      "src": "IT之家"
+    },
+    {
+      "title": "IDC 报告：2026 全球腕戴市场前三季度出货 1.5 亿台同比下滑 1.3%，华为小米苹果前三",
+      "link": "https://www.ithome.com/1/043/744.htm",
+      "time": "12-17 21:53",
+      "src": "IT之家"
+    },
+    {
       "title": "79.9 万元焕新极氪 009 光辉上市：敦煌限定版 139.9 万元全球限量 99 台",
       "link": "https://www.ithome.com/1/043/729.htm",
       "time": "12-17 20:29",
@@ -1050,37 +1086,37 @@
       "src": "机核"
     },
     {
-      "title": "中国金融债券面向全球投资者直投发行首单落地",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750627.shtml",
-      "time": "12-17 20:40",
+      "title": "欧盟对俄罗斯发起第22轮制裁",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml",
+      "time": "12-18 00:03",
       "src": "中新网"
     },
     {
-      "title": "甘肃前11个月对欧盟进出口总值达25.8亿元",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750601.shtml",
-      "time": "12-17 20:28",
+      "title": "东盟香港经贸中心成立 搭建区域性经贸合作平台",
+      "link": "https://www.chinanews.com.cn/dwq/2026/12-17/10750727.shtml",
+      "time": "12-17 23:46",
       "src": "中新网"
-    },
-    {
-      "title": "特朗普否决爱泼斯坦档案法案 众议院计划进行推翻否决投票",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1591234.htm",
-      "time": "12-17 19:38",
-      "src": "cnBeta.COM"
-    },
-    {
-      "title": "四州联合起诉中美AI巨头 指控其拿人命“玩俄罗斯轮盘赌”",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1591232.htm",
-      "time": "12-17 19:31",
-      "src": "cnBeta.COM"
-    },
-    {
-      "title": "TikTok因“老虎机式”成瘾算法遭欧盟创纪录的19亿欧元罚款",
-      "link": "https://www.cnbeta.com.tw/articles/movie/1591228.htm",
-      "time": "12-17 19:29",
-      "src": "cnBeta.COM"
     }
   ],
   "econ_news": [
+    {
+      "title": "全球最先进之一，美光投资 250 亿美元拟建设在美首个高带宽内存先进封装基地",
+      "link": "https://www.ithome.com/1/043/770.htm",
+      "time": "12-17 22:45",
+      "src": "IT之家"
+    },
+    {
+      "title": "美光 6 亿美元牵手 Wolfspeed，联合开发 300mm 碳化硅方案",
+      "link": "https://www.ithome.com/1/043/768.htm",
+      "time": "12-17 22:32",
+      "src": "IT之家"
+    },
+    {
+      "title": "华硕发布 Radeon RX 9060 XT LP 显卡坞：1199 欧元，75W 功耗",
+      "link": "https://www.ithome.com/1/043/745.htm",
+      "time": "12-17 21:53",
+      "src": "IT之家"
+    },
     {
       "title": "欧盟以违反《数字服务法》为由对 TikTok 罚款 19.1 亿欧元，TikTok 将上诉",
       "link": "https://www.ithome.com/1/043/726.htm",
@@ -1100,84 +1136,66 @@
       "src": "机核"
     },
     {
-      "title": "（经济观察）告别规模扩张 中国房地产“技术红利”加速释放",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750607.shtml",
-      "time": "12-17 20:41",
+      "title": "德国专家：中国倡议为全球经济治理改革注入新动力",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750700.shtml",
+      "time": "12-17 22:00",
       "src": "中新网"
     },
     {
-      "title": "甘肃前11个月对欧盟进出口总值达25.8亿元",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750601.shtml",
-      "time": "12-17 20:28",
+      "title": "第三期经济、社会及文化权利人才研修班外方学员在浙江杭州参观",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750716.shtml",
+      "time": "12-17 21:59",
       "src": "中新网"
-    },
-    {
-      "title": "山东“十五五”海洋生产总值拟再增五千亿元 打造现代海洋经济发展高地",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750600.shtml",
-      "time": "12-17 20:28",
-      "src": "中新网"
-    },
-    {
-      "title": "TikTok因“老虎机式”成瘾算法遭欧盟创纪录的19亿欧元罚款",
-      "link": "https://www.cnbeta.com.tw/articles/movie/1591228.htm",
-      "time": "12-17 19:29",
-      "src": "cnBeta.COM"
-    },
-    {
-      "title": "卷入黄仁勋风波、资本退潮，英伟达还能当“AI界央行”吗？",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1591216.htm",
-      "time": "12-17 16:49",
-      "src": "cnBeta.COM"
     }
   ],
   "game_news": [
     {
-      "title": "一加 Turbo 7 Pro 手机发布：第五代骁龙 8 处理器、185Hz 游戏高刷，国补价 3199 元起",
-      "link": "https://www.ithome.com/1/043/720.htm",
-      "time": "12-17 19:43",
+      "title": "V社 Steam Deck 掌机迎更新：允许断网后手动切换离线模式",
+      "link": "https://www.ithome.com/1/043/781.htm",
+      "time": "12-17 23:29",
       "src": "IT之家"
     },
     {
-      "title": "微软 Microsoft 365 服务突发宕机，官方修复中",
-      "link": "https://www.ithome.com/1/043/712.htm",
-      "time": "12-17 19:25",
+      "title": "Epic 游戏商城 2026 圣诞 15 连送第二弹：《沙石镇时光》24 小时内免费领，Steam 国区 98 元",
+      "link": "https://www.ithome.com/1/043/780.htm",
+      "time": "12-17 23:28",
       "src": "IT之家"
     },
     {
-      "title": "漫威索尼《蜘蛛侠 4：崭新之日》加长重映版片尾彩蛋曝光",
-      "link": "https://www.ithome.com/1/043/711.htm",
-      "time": "12-17 19:22",
+      "title": "小岛秀夫：《OD》游戏即将进入打磨和完善阶段",
+      "link": "https://www.ithome.com/1/043/773.htm",
+      "time": "12-17 22:55",
       "src": "IT之家"
     },
     {
-      "title": "米哈游申请注册“61 号行动组”等多个商标，指向虚幻 5 硬核写实射击预研游戏项目",
-      "link": "https://www.ithome.com/1/043/709.htm",
-      "time": "12-17 19:18",
+      "title": "网易《逆水寒》手游全新 DIY【拼豆】玩法即将上线：伏羲 AI 加持，拼完还能戴身上",
+      "link": "https://www.ithome.com/1/043/772.htm",
+      "time": "12-17 22:50",
       "src": "IT之家"
     },
     {
-      "title": "盖瑞模组《Garry's Mod》正统续作《s&box》转为免费，Steam Deck 游玩帧率暴涨 76%",
-      "link": "https://www.ithome.com/1/043/680.htm",
-      "time": "12-17 19:03",
+      "title": "Circana：《GTA6》创下美国游戏史上最高首发销售额",
+      "link": "https://www.ithome.com/1/043/769.htm",
+      "time": "12-17 22:42",
       "src": "IT之家"
     },
     {
-      "title": "磐镭预告 WO7 迷你主机：搭载 Steam Deck 马甲 APU",
-      "link": "https://www.ithome.com/1/043/606.htm",
-      "time": "12-17 17:35",
+      "title": "微软已确定 Microsoft 365 服务功能已完全恢复，原因调查中",
+      "link": "https://www.ithome.com/1/043/766.htm",
+      "time": "12-17 22:29",
       "src": "IT之家"
     },
     {
-      "title": "为什么我总舍不得删除这些游戏？【视频播客音频版】",
-      "link": "https://www.gcores.com/radios/223649",
-      "time": "12-17 19:06",
-      "src": "机核"
+      "title": "Epic 喜加一：心理恐怖游戏《亡灵信使》免费领取",
+      "link": "https://www.ithome.com/1/043/750.htm",
+      "time": "12-17 22:19",
+      "src": "IT之家"
     },
     {
-      "title": "Pearl Abyss 发布《多可比》2026年全新开发进展视频，展示最新游戏实机画面",
-      "link": "https://www.gcores.com/articles/223643",
-      "time": "12-17 17:08",
-      "src": "机核"
+      "title": "微软为 Surface Laptop Ultra 笔记本推送固件更新，修复意外重启问题",
+      "link": "https://www.ithome.com/1/043/731.htm",
+      "time": "12-17 20:34",
+      "src": "IT之家"
     }
   ],
   "game_update": [
@@ -1252,27 +1270,27 @@
       "src": "cnBeta.COM"
     },
     {
-      "title": "特朗普和平委员会与埃及签约，为加沙培训新式警察部队",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemyvf1541542.shtml",
-      "time": "12-17 20:03",
+      "title": "受伊朗战争能源冲击拖累，欧洲央行上调明年通胀预期并实施年内第三次加息",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmkz1478802.shtml",
+      "time": "12-18 01:13",
       "src": "环球市场播报"
     },
     {
-      "title": "伊朗海军称一艘油轮进入霍尔木兹海峡限制区域后触雷起火",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemupz0384802.shtml",
-      "time": "12-17 17:59",
+      "title": "IFX：克里姆林宫称俄乌节日停火将涵盖黑海 前提是乌方不发动袭击",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmma6335144.shtml",
+      "time": "12-18 01:04",
       "src": "环球市场播报"
     },
     {
-      "title": "奥地利两大智库预计2027年经济温和增长，AI投资热潮部分对冲伊朗战事冲击",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemupi1574957.shtml",
-      "time": "12-17 17:52",
+      "title": "伊朗升级对中东油轮的袭击，油价大涨3%",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmkz1466335.shtml",
+      "time": "12-18 00:50",
       "src": "环球市场播报"
     },
     {
-      "title": "以色列总理艾森科特将于美东时间12月22日下午4时与特朗普会面",
-      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkemupk6470084.shtml",
-      "time": "12-17 17:50",
+      "title": "德国明年发债规模拟创纪录 为扩大国防和基建支出筹资",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-18/doc-inkenmmh0845996.shtml",
+      "time": "12-18 00:03",
       "src": "环球市场播报"
     },
     {
