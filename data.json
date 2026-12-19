@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 07:29",
+  "generated_at": "2026-12-19 12:48",
   "update_note": "每 2 小时由云端定时自动更新",
   "ashare": {
     "indices": [
@@ -233,16 +233,10 @@
     ],
     "news": [
       {
-        "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
-        "link": "https://www.ithome.com/1/044/349.htm",
-        "time": "12-19 06:43",
-        "src": "IT之家"
-      },
-      {
-        "title": "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布",
-        "link": "https://www.ithome.com/1/044/322.htm",
-        "time": "12-18 21:36",
-        "src": "IT之家"
+        "title": "报告即将出炉 特朗普再度批评美联储理事库克",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkermqu8838881.shtml",
+        "time": "12-19 07:32",
+        "src": "环球市场播报"
       },
       {
         "title": "12月19日美股成交额前20：Anthropic大涨逾12%，美光放量重挫",
@@ -279,6 +273,12 @@
         "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkequse0492976.shtml",
         "time": "12-19 01:16",
         "src": "环球市场播报"
+      },
+      {
+        "title": "无界智航熊祺：机器人缺的不是动作，是“手感”",
+        "link": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0300696.shtml",
+        "time": "12-19 10:59",
+        "src": "新浪科技"
       }
     ]
   },
@@ -384,6 +384,15 @@
         "rank": 4766
       },
       {
+        "id": 694622,
+        "name": "ねずみくんのチョッキ 第2期",
+        "name_cn": "",
+        "score": 6.5,
+        "img": "http://lain.bgm.tv/pic/cover/c/fe/1b/694622_NhQb3.jpg",
+        "air_date": "2026-10-03",
+        "rank": null
+      },
+      {
         "id": 456078,
         "name": "マジカル★エクスプローラー",
         "name_cn": "魔法★探险家",
@@ -408,15 +417,6 @@
         "score": 6.0,
         "img": "http://lain.bgm.tv/pic/cover/c/0b/dc/559080_4QJvx.jpg",
         "air_date": "2026-10-17",
-        "rank": null
-      },
-      {
-        "id": 694622,
-        "name": "ねずみくんのチョッキ 第2期",
-        "name_cn": "",
-        "score": 6.0,
-        "img": "http://lain.bgm.tv/pic/cover/c/fe/1b/694622_NhQb3.jpg",
-        "air_date": "2026-10-03",
         "rank": null
       },
       {
@@ -474,6 +474,15 @@
         "rank": 8377
       },
       {
+        "id": 637206,
+        "name": "しろたん",
+        "name_cn": "",
+        "score": 5.3,
+        "img": "http://lain.bgm.tv/pic/cover/c/62/0c/637206_BoQXi.jpg",
+        "air_date": "2026-10-03",
+        "rank": null
+      },
+      {
         "id": 636512,
         "name": "バーテックスフォース",
         "name_cn": "至高之力",
@@ -489,15 +498,6 @@
         "score": 4.8,
         "img": "http://lain.bgm.tv/pic/cover/c/ac/b8/717907_zIFiJ.jpg",
         "air_date": "2026-10-31",
-        "rank": null
-      },
-      {
-        "id": 637206,
-        "name": "しろたん",
-        "name_cn": "",
-        "score": 4.5,
-        "img": "http://lain.bgm.tv/pic/cover/c/62/0c/637206_BoQXi.jpg",
-        "air_date": "2026-10-03",
         "rank": null
       },
       {
@@ -585,88 +585,88 @@
   "ai": {
     "news_zh": [
       {
-        "title": "可以同时听、说、看！OpenAI GPT-Live-1.2 语音模型深夜炸场",
-        "link": "https://www.ithome.com/1/044/346.htm",
-        "time": "12-19 01:00",
+        "title": "人均年薪 120 万英镑：Anthropic 英国 2025 年 103 个人干出 1.2 亿英镑薪酬，同比增 114.29%",
+        "link": "https://www.ithome.com/1/044/448.htm",
+        "time": "12-19 12:40",
         "src": "IT之家"
       },
       {
-        "title": "OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类",
-        "link": "https://www.ithome.com/1/044/347.htm",
-        "time": "12-19 06:54",
+        "title": "早上喂鸡、跟马聊大事：Anthropic CEO 阿莫迪称 Claude AI 像金毛犬",
+        "link": "https://www.ithome.com/1/044/437.htm",
+        "time": "12-19 12:24",
         "src": "IT之家"
       },
       {
-        "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
-        "link": "https://www.ithome.com/1/044/349.htm",
-        "time": "12-19 06:43",
+        "title": "腾讯 WorkBuddy 接入阿里最新一代千问大模型 Qwen4-Max，未来面向所有用户开放",
+        "link": "https://www.ithome.com/1/044/423.htm",
+        "time": "12-19 12:06",
         "src": "IT之家"
       },
       {
-        "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
-        "link": "https://www.ithome.com/1/044/345.htm",
-        "time": "12-19 00:46",
+        "title": "107 万篇新闻洞察：AI 让出稿提速 7.6%、信源减少 6%、评论区冷清 23%",
+        "link": "https://www.ithome.com/1/044/412.htm",
+        "time": "12-19 11:35",
         "src": "IT之家"
       },
       {
-        "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
-        "link": "https://www.ithome.com/1/044/340.htm",
-        "time": "12-18 23:13",
+        "title": "拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练",
+        "link": "https://www.ithome.com/1/044/408.htm",
+        "time": "12-19 11:20",
         "src": "IT之家"
       },
       {
-        "title": "地平线星空 Starry 6P 舱驾融合芯片与咖咖虾量产落地，全新风云 T9L 全球首搭",
-        "link": "https://www.ithome.com/1/044/338.htm",
-        "time": "12-18 23:02",
+        "title": "内存占用仅约 30MB：开源版 Skydive 项目 Dive Makeup 登场，能当桌面 AI 导师",
+        "link": "https://www.ithome.com/1/044/405.htm",
+        "time": "12-19 11:07",
         "src": "IT之家"
       },
       {
-        "title": "智谱：根据 2026 年度股份激励计划授予 84.1 万股 H 股的奖励，购买价每股 0.1 元",
-        "link": "https://www.ithome.com/1/044/332.htm",
-        "time": "12-18 22:35",
+        "title": "“天书代码”甩给学术界后 Anthropic 数学家低头致歉：一半怪我，一半怪 Claude AI",
+        "link": "https://www.ithome.com/1/044/403.htm",
+        "time": "12-19 10:51",
         "src": "IT之家"
       },
       {
-        "title": "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布",
-        "link": "https://www.ithome.com/1/044/322.htm",
-        "time": "12-18 21:36",
+        "title": "2027 考研今日开考，教育部将加强检测智能作弊设备、严防“AI 作弊”",
+        "link": "https://www.ithome.com/1/044/402.htm",
+        "time": "12-19 10:48",
         "src": "IT之家"
       }
     ],
     "hf": [
       {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "likes": 3804,
+        "likes": 3866,
         "downloads": 90338,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-        "likes": 1449,
+        "likes": 1508,
         "downloads": 6081,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "Qwen/Qwen4-35B-A3B",
-        "likes": 10568,
+        "likes": 10609,
         "downloads": 403520,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "ACE-Music/ACE-Music-V1-Flash",
-        "likes": 1135,
+        "likes": 1155,
         "downloads": 9944,
         "pipeline": "text-to-audio"
       },
       {
         "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-        "likes": 4251,
+        "likes": 4289,
         "downloads": 14535156,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "unsloth/Qwen4-35B-A3B-GGUF",
-        "likes": 4311,
+        "likes": 4339,
         "downloads": 36286946,
         "pipeline": "image-text-to-text"
       }
@@ -840,27 +840,9 @@
   ],
   "hw_news": [
     {
-      "title": "搭载 4 核 A78 瑞昱 RTD1501 处理器：Hardkernel 推出 ODROID-R1 单板计算机",
-      "link": "https://www.ithome.com/1/044/335.htm",
-      "time": "12-18 22:53",
-      "src": "IT之家"
-    },
-    {
-      "title": "TCL：2026 年 Token 消耗量超 14 万亿，AI 设计的首款显示器面板已发布",
-      "link": "https://www.ithome.com/1/044/322.htm",
-      "time": "12-18 21:36",
-      "src": "IT之家"
-    },
-    {
-      "title": "撼讯推出恶魔遗物典藏版 RX 9070 XT 显卡，背板隐藏 UV 感应纹样",
-      "link": "https://www.ithome.com/1/044/317.htm",
-      "time": "12-18 21:09",
-      "src": "IT之家"
-    },
-    {
-      "title": "RTX 4060 8GB 跑 350 亿参数大模型：加州大学伯克利分校推出 FreeToken，RTX 5090 速度 83 Token/s",
-      "link": "https://www.ithome.com/1/044/304.htm",
-      "time": "12-18 20:07",
+      "title": "内存占用仅约 30MB：开源版 Skydive 项目 Dive Makeup 登场，能当桌面 AI 导师",
+      "link": "https://www.ithome.com/1/044/405.htm",
+      "time": "12-19 11:07",
       "src": "IT之家"
     },
     {
@@ -882,12 +864,6 @@
       "src": "环球市场播报"
     },
     {
-      "title": "荣耀・英特尔AI智造创新赛正式收官，产教融合推动AIPC共创",
-      "link": "https://finance.sina.com.cn/roll/2026-12-18/doc-inkephrn3139134.shtml",
-      "time": "12-18 09:25",
-      "src": "新浪科技"
-    },
-    {
       "title": "Computex 2026: NVIDIA 发布 ARM 架构 PC 芯片 RTX Spark, 集成 Blackwell GPU, 对标苹果 M5",
       "link": "https://new.qq.com/rain/a/20260605A09PXY00",
       "time": "精选",
@@ -907,6 +883,18 @@
     },
     {
       "title": "宏碁首发 1000Hz 电竞显示器; 微星 5K Mini-LED 双模电竞屏(5K@180Hz/2K@330Hz) 亮相 Computex 2026",
+      "link": "https://www.160.com/article/12732.html",
+      "time": "精选",
+      "src": "资讯整理"
+    },
+    {
+      "title": "微星 40 周年发布 RTX 5090 LIGHTNING Z 旗舰与内置 AI 代理的 OLED 电竞显示器",
+      "link": "https://www.160.com/article/12732.html",
+      "time": "精选",
+      "src": "资讯整理"
+    },
+    {
+      "title": "AMD 锐龙 AI Max 400 系列: 192GB 统一内存, 宣称本地可运行 300B 参数大模型",
       "link": "https://www.160.com/article/12732.html",
       "time": "精选",
       "src": "资讯整理"
@@ -1110,84 +1098,83 @@
   },
   "intl_news": [
     {
-      "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
-      "link": "https://www.ithome.com/1/044/349.htm",
-      "time": "12-19 06:43",
+      "title": "人均年薪 120 万英镑：Anthropic 英国 2025 年 103 个人干出 1.2 亿英镑薪酬，同比增 114.29%",
+      "link": "https://www.ithome.com/1/044/448.htm",
+      "time": "12-19 12:40",
       "src": "IT之家"
     },
     {
-      "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
-      "link": "https://www.ithome.com/1/044/340.htm",
-      "time": "12-18 23:13",
-      "src": "IT之家"
-    },
-    {
-      "title": "地平线星空 Starry 6P 舱驾融合芯片与咖咖虾量产落地，全新风云 T9L 全球首搭",
-      "link": "https://www.ithome.com/1/044/338.htm",
-      "time": "12-18 23:02",
-      "src": "IT之家"
-    },
-    {
-      "title": "张雪：明年欧洲多个赛车强国的优秀车队，都选择张雪机车作为赛车",
-      "link": "https://www.ithome.com/1/044/321.htm",
-      "time": "12-18 21:28",
-      "src": "IT之家"
-    },
-    {
-      "title": "联洲国际更名为 Arqorem，旗下 TP-Link 品牌继续保留",
-      "link": "https://www.ithome.com/1/044/312.htm",
-      "time": "12-18 20:48",
-      "src": "IT之家"
-    },
-    {
-      "title": "高通宣布全球裁员，消息称涉及部分中国区员工",
-      "link": "https://www.ithome.com/1/044/262.htm",
-      "time": "12-18 19:15",
-      "src": "IT之家"
-    },
-    {
-      "title": "德国 30 亿欧元补贴新能源汽车引发关注：中国生产车型获补数量超德国本土",
-      "link": "https://www.ithome.com/1/044/258.htm",
-      "time": "12-18 18:59",
-      "src": "IT之家"
-    },
-    {
-      "title": "俄外交部：日本开展新一轮军事化 将全面评估其新版安保文件",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751447.shtml",
-      "time": "12-19 07:04",
+      "title": "2026“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛楚雄站开幕",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-19/10751527.shtml",
+      "time": "12-19 12:03",
       "src": "中新网"
+    },
+    {
+      "title": "海南清洁能源国际创新联合会揭牌 共建清洁能源岛产业生态",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-19/10751516.shtml",
+      "time": "12-19 11:54",
+      "src": "中新网"
+    },
+    {
+      "title": "俄罗斯拟对国际移动互联网流量设50GB上限 以打击VPN的运用",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591452.htm",
+      "time": "12-18 22:14",
+      "src": "cnBeta.COM"
+    },
+    {
+      "title": "英国被遗忘的温带雨林或成抵抗极端洪水的天然利器",
+      "link": "https://www.cnbeta.com.tw/articles/science/1591450.htm",
+      "time": "12-18 22:14",
+      "src": "cnBeta.COM"
+    },
+    {
+      "title": "欧盟整治英国“规则漏洞” 奈飞成为重点监管对象",
+      "link": "https://www.cnbeta.com.tw/articles/movie/1591444.htm",
+      "time": "12-18 21:06",
+      "src": "cnBeta.COM"
+    },
+    {
+      "title": "德国拿216亿补贴新能源车 获补车辆中国车比德国车还多",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591434.htm",
+      "time": "12-18 18:42",
+      "src": "cnBeta.COM"
+    },
+    {
+      "title": "特朗普的否决被国会推翻，更是共和党内部政治力量重新分配的信号",
+      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261218-%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84%E5%90%A6%E5%86%B3%E8%A2%AB%E5%9B%BD%E4%BC%9A%E6%8E%A8%E7%BF%BB%EF%BC%8C%E6%9B%B4%E6%98%AF%E5%85%B1%E5%92%8C%E5%85%9A%E5%86%85%E9%83%A8%E6%94%BF%E6%B2%BB%E5%8A%9B%E9%87%8F%E9%87%8D%E6%96%B0%E5%88%86%E9%85%8D%E7%9A%84%E4%BF%A1%E5%8F%B7",
+      "time": "12-19 07:51",
+      "src": "法广RFI"
     }
   ],
   "econ_news": [
     {
-      "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
-      "link": "https://www.ithome.com/1/044/349.htm",
-      "time": "12-19 06:43",
+      "title": "全美首个末端配送新规落地：纽约通过《配送保护法案》保障工人权益，亚马逊警告市民运费将涨最高 5 美元",
+      "link": "https://www.ithome.com/1/044/384.htm",
+      "time": "12-19 09:22",
       "src": "IT之家"
     },
     {
-      "title": "PEL 回应《和平精英》刺激杯开票异常：系游戏接口繁忙所致，完成游戏账号绑定即可正常购票",
-      "link": "https://www.ithome.com/1/044/320.htm",
-      "time": "12-18 21:27",
-      "src": "IT之家",
-      "type": "不停机更新"
-    },
-    {
-      "title": "乘联分会：12 月狭义乘用车零售预计 182 万辆，新能源渗透率小幅回落至 68.1%",
-      "link": "https://www.ithome.com/1/044/302.htm",
-      "time": "12-18 20:03",
+      "title": "中汽协会回应尊界 V800 刹车踏板总成支架断裂调查结果：吸取经验教训，做好消费者权益保障",
+      "link": "https://www.ithome.com/1/044/383.htm",
+      "time": "12-19 09:19",
       "src": "IT之家"
     },
     {
-      "title": "德国 30 亿欧元补贴新能源汽车引发关注：中国生产车型获补数量超德国本土",
-      "link": "https://www.ithome.com/1/044/258.htm",
-      "time": "12-18 18:59",
+      "title": "苹果在美国特拉华州 1.107 亿美元专利罚单被撤，法官改判仅需象征性支付 2 美元",
+      "link": "https://www.ithome.com/1/044/370.htm",
+      "time": "12-19 08:23",
       "src": "IT之家"
     },
     {
-      "title": "平陆运河经济带“施工图”出炉 布局面向东盟产业链",
-      "link": "https://www.chinanews.com.cn/aseaninfo/2026/12-18/10751417.shtml",
-      "time": "12-18 22:02",
+      "title": "扎实办好民生实事——论学习贯彻中央经济工作会议精神",
+      "link": "https://www.chinanews.com.cn/ll/2026/12-19/10751544.shtml",
+      "time": "12-19 12:33",
+      "src": "中新网"
+    },
+    {
+      "title": "巴西将再赴华发行人民币债券",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751529.shtml",
+      "time": "12-19 12:10",
       "src": "中新网"
     },
     {
@@ -1211,63 +1198,55 @@
   ],
   "game_news": [
     {
-      "title": "《007：初露锋芒》销量突破 500 万份，IO Interactive 官宣游戏续作正式进入开发阶段",
-      "link": "https://www.ithome.com/1/044/351.htm",
-      "time": "12-19 07:03",
+      "title": "天空之舞与微软 XBOX 扩大合作：《光环》将拍电影，《魔兽》将改编电视剧",
+      "link": "https://www.ithome.com/1/044/447.htm",
+      "time": "12-19 12:31",
       "src": "IT之家"
     },
     {
-      "title": "因审核工作积压，Valve 叫停 Steam 平台第三方游戏试玩活动申请",
-      "link": "https://www.ithome.com/1/044/350.htm",
-      "time": "12-19 06:54",
+      "title": "Steam 喜加一：《模拟火车经典版》DLC《The Holiday Express》免费领，无需购买游戏本体也能游玩",
+      "link": "https://www.ithome.com/1/044/413.htm",
+      "time": "12-19 11:42",
       "src": "IT之家"
     },
     {
-      "title": "Epic 喜加一：《速速上菜！》游戏免费领取",
-      "link": "https://www.ithome.com/1/044/344.htm",
-      "time": "12-19 00:05",
+      "title": "Steam 喜加一：《吸血鬼幸存者》开发商复古风格派对新作《Vampire Party》首发限免 48 小时",
+      "link": "https://www.ithome.com/1/044/411.htm",
+      "time": "12-19 11:30",
       "src": "IT之家"
     },
     {
-      "title": "任天堂 12 月 22 日首次揭晓《塞尔达传说》真人电影画面，2027 年 4 月 30 日上映",
-      "link": "https://www.ithome.com/1/044/334.htm",
-      "time": "12-18 22:50",
+      "title": "Epic 游戏商店突然下架游戏《幻兽帕鲁》，联动《堡垒之夜》活动也被叫停",
+      "link": "https://www.ithome.com/1/044/401.htm",
+      "time": "12-19 10:36",
       "src": "IT之家"
     },
     {
-      "title": "PEL 回应《和平精英》刺激杯开票异常：系游戏接口繁忙所致，完成游戏账号绑定即可正常购票",
-      "link": "https://www.ithome.com/1/044/320.htm",
-      "time": "12-18 21:27",
-      "src": "IT之家",
-      "type": "不停机更新"
-    },
-    {
-      "title": "《2026 年中国游戏产业报告》发布：市场销售收入 3714.19 亿元、用户规模 6.87 亿均创历史新高",
-      "link": "https://www.ithome.com/1/044/314.htm",
-      "time": "12-18 21:02",
+      "title": "11 个程序员撑起微软 AI 王牌？前顾问拆台微软 CEO 纳德拉，他们只是做了面子工程",
+      "link": "https://www.ithome.com/1/044/400.htm",
+      "time": "12-19 10:35",
       "src": "IT之家"
     },
     {
-      "title": "《塞尔达传说》大电影直面会将于12月22日举行",
-      "link": "https://www.gcores.com/articles/223735",
-      "time": "12-18 22:17",
-      "src": "机核"
+      "title": "Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11",
+      "link": "https://www.ithome.com/1/044/391.htm",
+      "time": "12-19 09:49",
+      "src": "IT之家"
     },
     {
-      "title": "《2026年中国游戏产业报告》正式发布",
-      "link": "https://www.gcores.com/articles/223728",
-      "time": "12-18 19:13",
-      "src": "机核"
+      "title": "Retroid 官宣 Pocket Flip 3 游戏掌机，转轴结构迎来重新设计",
+      "link": "https://www.ithome.com/1/044/389.htm",
+      "time": "12-19 09:41",
+      "src": "IT之家"
+    },
+    {
+      "title": "灰尘舱内运行 10 分钟模拟多年积灰：索尼晒 PS5 游戏机极端环境运行测试",
+      "link": "https://www.ithome.com/1/044/377.htm",
+      "time": "12-19 09:01",
+      "src": "IT之家"
     }
   ],
   "game_update": [
-    {
-      "title": "PEL 回应《和平精英》刺激杯开票异常：系游戏接口繁忙所致，完成游戏账号绑定即可正常购票",
-      "link": "https://www.ithome.com/1/044/320.htm",
-      "time": "12-18 21:27",
-      "src": "IT之家",
-      "type": "不停机更新"
-    },
     {
       "title": "《PUBG》42.3版本 PC 8/12 维护(08:00-16:30): 时隔两年新增轻机枪 RPD, 轻机枪换弹-25%/后坐力调整, 主流玩法轮换开启",
       "link": "https://new.qq.com/rain/a/20260811A06SHD00",
@@ -1316,6 +1295,13 @@
       "time": "8-05",
       "type": "停机维护",
       "src": "腾讯官方"
+    },
+    {
+      "title": "《大话西游》手游 8/13 每周例行停机维护(8:00-10:00): 新神兽广陵+小西天副本上线, 周星驰合作宣传片8/15公开",
+      "link": "https://dhxy.163.com/news/update/20260812/19975_1310915.html",
+      "time": "8-13",
+      "type": "停机维护",
+      "src": "网易官网"
     }
   ],
   "mil_news": [
@@ -1324,18 +1310,6 @@
       "link": "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment",
       "time": "ISW每日评估",
       "src": "ISW"
-    },
-    {
-      "title": "宁德时代起诉美国国防部：称业务仅涉及民用领域，要求撤销“中国军事企业”认定",
-      "link": "https://www.ithome.com/1/044/331.htm",
-      "time": "12-18 22:26",
-      "src": "IT之家"
-    },
-    {
-      "title": "俄外交部：日本开展新一轮军事化 将全面评估其新版安保文件",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751447.shtml",
-      "time": "12-19 07:04",
-      "src": "中新网"
     },
     {
       "title": "《GTA6》车库限制被破 坦克能当私家车开",
@@ -1360,6 +1334,18 @@
       "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261218-%E4%BF%84%E5%86%9B%E8%B4%B9%E5%BC%80%E6%94%AF%E8%B6%85%E5%8E%9F%E8%AE%A1%E5%88%9254%EF%BC%85%EF%BC%8C%E5%8D%87%E8%87%B3gdp8-%EF%BC%8C%E6%99%AE%E4%BA%AC%E4%BE%9D%E6%97%A7%E8%A6%81%E6%B1%82%E5%AE%9E%E7%8E%B0%E5%AF%B9%E4%B9%8C%E5%86%9B%E4%BA%8B%E7%9B%AE%E6%A0%87",
       "time": "12-18 20:48",
       "src": "法广RFI"
+    },
+    {
+      "title": "特朗普政府绕过国会 向以色列推进近70亿美元军售",
+      "link": "https://finance.sina.com.cn/world/2026-12-19/doc-inkermpr0963884.shtml",
+      "time": "12-19 09:18",
+      "src": "环球市场播报"
+    },
+    {
+      "title": "八国外长发表联合声明，伊朗回应→",
+      "link": "https://finance.sina.com.cn/world/2026-12-19/doc-inkermpr0937986.shtml",
+      "time": "12-19 08:42",
+      "src": "证券时报"
     },
     {
       "title": "特朗普：若美韩不能达成贸易协议 将撤出驻韩美军",
