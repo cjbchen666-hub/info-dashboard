@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 03:53",
+  "generated_at": "2026-12-21 07:18",
   "update_note": "每 2 小时由云端定时自动更新",
   "ashare": {
     "indices": [
@@ -263,22 +263,22 @@
         "src": "中新网"
       },
       {
-        "title": "上市仅一个月，Anthropic市值突破2万亿美元，位居全球第七",
-        "link": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261219-%E4%B8%8A%E5%B8%82%E4%B8%80%E4%B8%AA%E6%9C%88%EF%BC%8Canthropic%E5%B8%82%E5%80%BC%E9%A6%96%E6%AC%A1%E7%AA%81%E7%A0%B42%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83",
-        "time": "12-20 00:04",
-        "src": "REUTERS - Shan"
+        "title": "中国工厂的灯正在熄灭——机器人不需要灯光",
+        "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E4%B8%AD%E5%9B%BD%E5%B7%A5%E5%8E%82%E7%9A%84%E7%81%AF%E6%AD%A3%E5%9C%A8%E7%86%84%E7%81%AD-%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8D%E9%9C%80%E8%A6%81%E7%81%AF%E5%85%89",
+        "time": "12-21 04:53",
+        "src": "REUTERS - Beno"
+      },
+      {
+        "title": "12月21日周末要闻：美参议院通过芯片出口法案 SpaceX推迟星舰试飞 微软CEO建议AI网络防御按算力成本定价",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevtph3171954.shtml",
+        "time": "12-21 06:17",
+        "src": "环球市场播报"
       },
       {
         "title": "纳德拉建议AI网络防御按算力成本定价",
         "link": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxn3304045.shtml",
         "time": "12-21 00:31",
         "src": "环球市场播报"
-      },
-      {
-        "title": "A股“黄酒一哥”换帅！总经理上任未满一年，“接棒者”获授200万股",
-        "link": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkevarn8867797.shtml",
-        "time": "12-20 21:57",
-        "src": ""
       }
     ]
   },
@@ -327,7 +327,7 @@
         "score": 6.8,
         "img": "http://lain.bgm.tv/pic/cover/c/73/99/624923_4u99L.jpg",
         "air_date": "2026-10-05",
-        "rank": 3614
+        "rank": 3542
       },
       {
         "id": 511936,
@@ -336,7 +336,7 @@
         "score": 6.4,
         "img": "http://lain.bgm.tv/pic/cover/c/dc/f7/511936_1tBtE.jpg",
         "air_date": "2026-10-05",
-        "rank": 5693
+        "rank": 5600
       },
       {
         "id": 707667,
@@ -354,7 +354,7 @@
         "score": 6.0,
         "img": "http://lain.bgm.tv/pic/cover/c/52/fe/418229_gcFij.jpg",
         "air_date": "2026-10-05",
-        "rank": 6896
+        "rank": 6935
       },
       {
         "id": 708080,
@@ -390,7 +390,7 @@
         "score": 4.8,
         "img": "http://lain.bgm.tv/pic/cover/c/1b/1e/614640_ESMLl.jpg",
         "air_date": "2026-10-05",
-        "rank": 8919
+        "rank": 8963
       },
       {
         "id": 634587,
@@ -399,7 +399,7 @@
         "score": 4.8,
         "img": "http://lain.bgm.tv/pic/cover/c/05/25/634587_8k4k7.jpg",
         "air_date": "2026-10-05",
-        "rank": 9830
+        "rank": 9843
       },
       {
         "id": 688204,
@@ -564,37 +564,37 @@
     "hf": [
       {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "likes": 4256,
+        "likes": 4296,
         "downloads": 121760,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-        "likes": 1924,
+        "likes": 1974,
         "downloads": 20465,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "Qwen/Qwen4-35B-A3B",
-        "likes": 10887,
+        "likes": 10914,
         "downloads": 439362,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "meta-models/Muse-Glimmer-1.5-30B",
-        "likes": 1003,
+        "likes": 1056,
         "downloads": 14907,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-        "likes": 702,
+        "likes": 726,
         "downloads": 5548,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "apple/FLiTo",
-        "likes": 596,
+        "likes": 627,
         "downloads": 0,
         "pipeline": "image-to-3d"
       }
@@ -1038,10 +1038,10 @@
   },
   "intl_news": [
     {
-      "title": "全国首列锂电池通用集装箱专列从宁德驶出，经厦门海运发往德国",
-      "link": "https://www.ithome.com/1/044/776.htm",
-      "time": "12-20 16:52",
-      "src": "IT之家"
+      "title": "为节约能源 伊朗全国政府机构将暂停办公一天",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752144.shtml",
+      "time": "12-21 06:27",
+      "src": "中新网"
     },
     {
       "title": "全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮",
@@ -1053,12 +1053,6 @@
       "title": "第八届Dream The World国际儿童艺术展在巴黎举行",
       "link": "https://www.chinanews.com.cn/gj/2026/12-20/10752114.shtml",
       "time": "12-20 21:12",
-      "src": "中新网"
-    },
-    {
-      "title": "第三届京津冀东盟学生“我与中国”中文故事短视频总展演在天津举行",
-      "link": "https://www.chinanews.com.cn/cul/2026/12-20/10752102.shtml",
-      "time": "12-20 20:38",
       "src": "中新网"
     },
     {
@@ -1084,6 +1078,12 @@
       "link": "https://www.cnbeta.com.tw/articles/tech/1591644.htm",
       "time": "12-20 16:15",
       "src": "cnBeta.COM"
+    },
+    {
+      "title": "世卫组织：中国发现3例中东呼吸综合征病例 1人死亡",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261220-%E4%B8%96%E5%8D%AB%E7%BB%84%E7%BB%87-%E4%B8%AD%E5%9B%BD%E5%8F%91%E7%8E%B03%E4%BE%8B%E4%B8%AD%E4%B8%9C%E5%91%BC%E5%90%B8%E7%BB%BC%E5%90%88%E5%BE%81%E7%97%85%E4%BE%8B-1%E4%BA%BA%E6%AD%BB%E4%BA%A1",
+      "time": "12-21 05:14",
+      "src": "© 网络"
     }
   ],
   "econ_news": [
@@ -1100,22 +1100,22 @@
       "src": "IT之家"
     },
     {
+      "title": "第18届中国经济年会举办 看2027中国经济如何蓄势跃升",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-21/10752146.shtml",
+      "time": "12-21 06:38",
+      "src": "中新网"
+    },
+    {
       "title": "从“工业牙齿”到“工业味精”   湖南“硬核之链”迈向价值链上游",
       "link": "https://www.chinanews.com.cn/cj/2026/12-20/10752121.shtml",
       "time": "12-20 21:23",
       "src": "中新网"
     },
     {
-      "title": "韩文秀：地方政府隐性债务于2028年底之前清零",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml",
-      "time": "12-20 21:00",
-      "src": "中新网"
-    },
-    {
-      "title": "【讲习所·中国与世界】习近平：推动经济持续向新向优向好发展",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752099.shtml",
-      "time": "12-20 20:34",
-      "src": "中新网"
+      "title": "美国参议院一致通过新一轮芯片出口管制法案",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1591710.htm",
+      "time": "12-21 05:14",
+      "src": "cnBeta.COM"
     },
     {
       "title": "Alphabet欧洲销售额1000亿美元 在爱尔兰以外欧盟地区仅缴纳3.62亿美元税款",
@@ -1252,9 +1252,15 @@
       "src": "ISW"
     },
     {
-      "title": "南海救助局救起8名遇险渔民",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-20/10752109.shtml",
-      "time": "12-20 21:00",
+      "title": "乌军证实对克里米亚大桥发动打击 铁路运输中断",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752147.shtml",
+      "time": "12-21 06:49",
+      "src": "中新网"
+    },
+    {
+      "title": "为节约能源 伊朗全国政府机构将暂停办公一天",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-21/10752144.shtml",
+      "time": "12-21 06:27",
       "src": "中新网"
     },
     {
@@ -1262,6 +1268,12 @@
       "link": "https://www.cnbeta.com.tw/articles/game/1591696.htm",
       "time": "12-21 01:03",
       "src": "cnBeta.COM"
+    },
+    {
+      "title": "马克龙将赴黎巴嫩与法国维和官兵共度圣诞节",
+      "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261220-%E9%A9%AC%E5%85%8B%E9%BE%99%E5%B0%86%E8%B5%B4%E9%BB%8E%E5%B7%B4%E5%AB%A9%E4%B8%8E%E6%B3%95%E5%9B%BD%E7%BB%B4%E5%92%8C%E5%AE%98%E5%85%B5%E5%85%B1%E5%BA%A6%E5%9C%A3%E8%AF%9E%E8%8A%82",
+      "time": "12-21 05:17",
+      "src": "REUTERS - Chri"
     },
     {
       "title": "法国外长巴罗访问以色列，法以关系或迎来改善契机",
@@ -1280,18 +1292,6 @@
       "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261220-%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD%E5%89%8D%E6%80%BB%E7%90%86%E6%94%AF%E6%8C%81%E8%80%85%E4%B8%8E%E5%9B%BD%E5%AE%89%E9%83%A8%E9%98%9F%E5%86%8D%E8%B5%B7%E5%86%B2%E7%AA%81%EF%BC%8C%E8%87%B3%E5%B0%91%E5%85%AD%E4%BA%BA%E4%B8%A7%E7%94%9F",
       "time": "12-20 20:02",
       "src": "REUTERS - Stri"
-    },
-    {
-      "title": "俄方称乌方再次袭击克里米亚大桥，乌克兰东部城市沦为无人机“猎杀区”",
-      "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261220-%E4%BF%84%E6%96%B9%E7%A7%B0%E4%B9%8C%E6%96%B9%E5%86%8D%E6%AC%A1%E8%A2%AD%E5%87%BB%E5%85%8B%E9%87%8C%E7%B1%B3%E4%BA%9A%E5%A4%A7%E6%A1%A5%EF%BC%8C%E4%B9%8C%E5%85%8B%E5%85%B0%E4%B8%9C%E9%83%A8%E5%9F%8E%E5%B8%82%E6%B2%A6%E4%B8%BA%E6%97%A0%E4%BA%BA%E6%9C%BA-%E7%8C%8E%E6%9D%80%E5%8C%BA",
-      "time": "12-20 17:08",
-      "src": "AP Photo/Evgen"
-    },
-    {
-      "title": "以色列数千人示威反对新政府 内塔尼亚胡誓言“抗争到底”",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261219-%E4%BB%A5%E8%89%B2%E5%88%97%E6%95%B0%E5%8D%83%E4%BA%BA%E7%A4%BA%E5%A8%81%E5%8F%8D%E5%AF%B9%E6%96%B0%E6%94%BF%E5%BA%9C-%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E8%AA%93%E8%A8%80-%E6%8A%97%E4%BA%89%E5%88%B0%E5%BA%95",
-      "time": "12-20 05:26",
-      "src": "REUTERS - Rone"
     }
   ]
 }
