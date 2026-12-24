@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 02:54",
+  "generated_at": "2026-12-24 08:07",
   "update_note": "每 2 小时由云端定时自动更新",
   "ashare": {
     "indices": [
@@ -233,6 +233,24 @@
     ],
     "news": [
       {
+        "title": "特斯拉收购德国机床制造商埃马克部分资产获批，涉及人形机器人生产设备",
+        "link": "https://www.ithome.com/1/046/620.htm",
+        "time": "12-24 07:30",
+        "src": "IT之家"
+      },
+      {
+        "title": "SK 海力士官宣超 13 万亿韩元投资计划，加码 AI 与半导体基金",
+        "link": "https://www.ithome.com/1/046/619.htm",
+        "time": "12-24 07:25",
+        "src": "IT之家"
+      },
+      {
+        "title": "明年算力账单至少 900 亿美元，消息称 OpenAI 或被迫加快上市步伐",
+        "link": "https://www.ithome.com/1/046/613.htm",
+        "time": "12-24 07:02",
+        "src": "IT之家"
+      },
+      {
         "title": "摩根士丹利：预计 2050 年全球机器人硬件销售额将达 25 万亿美元",
         "link": "https://www.ithome.com/1/046/600.htm",
         "time": "12-23 23:34",
@@ -251,21 +269,9 @@
         "src": "IT之家"
       },
       {
-        "title": "英伟达今年投资至少 700 亿美元：被称“AI 央行”，参与 148 轮融资",
-        "link": "https://www.ithome.com/1/046/558.htm",
-        "time": "12-23 20:09",
-        "src": "IT之家"
-      },
-      {
         "title": "OpenAI的写诗智能体证明：机器人在这件小事上并不比我们高明",
         "link": "https://www.cnbeta.com.tw/articles/tech/1592326.htm",
         "time": "12-24 01:47",
-        "src": "cnBeta.COM"
-      },
-      {
-        "title": "陈立武携子创立新公司 瞄准半导体与AI智能体",
-        "link": "https://www.cnbeta.com.tw/articles/tech/1592256.htm",
-        "time": "12-23 17:17",
         "src": "cnBeta.COM"
       },
       {
@@ -273,12 +279,6 @@
         "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261223-%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%AD%A6%E7%94%9F%E8%BF%90%E5%8A%A8%E6%8F%90%E5%90%8D%E5%89%8D%E5%A4%AE%E8%A1%8C%E8%A1%8C%E9%95%BF%E7%BB%8D%E4%BB%80%E5%9F%BA%E5%A5%87%E4%BB%BB%E6%80%BB%E7%90%86%EF%BC%8C%E6%89%A7%E6%94%BF%E9%9D%A2%E4%B8%B4%E5%A4%9A%E9%87%8D%E6%8C%91%E6%88%98",
         "time": "12-24 00:14",
         "src": "© REUTERS - Ma"
-      },
-      {
-        "title": "韩国拟迁174机构出首尔 央行员工抗议",
-        "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261223-%E9%9F%A9%E5%9B%BD%E6%8B%9F%E8%BF%81174%E6%9C%BA%E6%9E%84%E5%87%BA%E9%A6%96%E5%B0%94-%E5%A4%AE%E8%A1%8C%E5%91%98%E5%B7%A5%E6%8A%97%E8%AE%AE",
-        "time": "12-23 18:12",
-        "src": "© AP Photo/Ahn"
       }
     ]
   },
@@ -294,26 +294,26 @@
     {
       "name": "道琼斯",
       "code": ".DJI",
-      "price": 50035.7,
-      "pct": 0.51,
-      "chg": 254.47,
-      "amount": "1077980671亿"
+      "price": 50106.46,
+      "pct": 0.65,
+      "chg": 325.23,
+      "amount": "2183509736亿"
     },
     {
       "name": "纳斯达克",
       "code": ".IXIC",
-      "price": 24940.79,
-      "pct": 0.79,
-      "chg": 194.81,
-      "amount": "9878747242亿"
+      "price": 25028.96,
+      "pct": 1.14,
+      "chg": 282.98,
+      "amount": "16612374815亿"
     },
     {
       "name": "标普500",
       "code": ".INX",
-      "price": 7359.47,
-      "pct": 0.57,
-      "chg": 41.4,
-      "amount": "702794623亿"
+      "price": 7378.44,
+      "pct": 0.82,
+      "chg": 60.37,
+      "amount": "1568099104亿"
     }
   ],
   "anime": {
@@ -354,7 +354,7 @@
         "score": 6.6,
         "img": "http://lain.bgm.tv/pic/cover/c/d3/99/622288_nmbC3.jpg",
         "air_date": "2026-10-01",
-        "rank": 5008
+        "rank": 5028
       },
       {
         "id": 449346,
@@ -372,7 +372,7 @@
         "score": 6.0,
         "img": "http://lain.bgm.tv/pic/cover/c/33/a4/577237_F15fl.jpg",
         "air_date": "2026-10-01",
-        "rank": 5819
+        "rank": 5816
       },
       {
         "id": 590553,
@@ -381,7 +381,7 @@
         "score": 5.6,
         "img": "http://lain.bgm.tv/pic/cover/c/b6/e8/590553_Xz5PO.jpg",
         "air_date": "2026-10-08",
-        "rank": 8924
+        "rank": 8912
       },
       {
         "id": 654294,
@@ -390,7 +390,7 @@
         "score": 5.3,
         "img": "http://lain.bgm.tv/pic/cover/c/ec/2f/654294_ckrD9.jpg",
         "air_date": "2026-10-08",
-        "rank": 8839
+        "rank": 8850
       },
       {
         "id": 704737,
@@ -495,88 +495,88 @@
   "ai": {
     "news_zh": [
       {
-        "title": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运",
-        "link": "https://www.ithome.com/1/046/607.htm",
-        "time": "12-24 00:25",
+        "title": "Cloudflare：AI 驱动的网络攻击激增，12 月以来安全事件求助量暴涨 3000%",
+        "link": "https://www.ithome.com/1/046/628.htm",
+        "time": "12-24 07:58",
         "src": "IT之家"
       },
       {
-        "title": "Anthropic Claude Opus 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽",
-        "link": "https://www.ithome.com/1/046/602.htm",
-        "time": "12-23 23:45",
+        "title": "OpenAI 展示 GPT-Ada 动画创作能力：通过编程构建完整 3D 世界，每个细节均可独立编辑",
+        "link": "https://www.ithome.com/1/046/627.htm",
+        "time": "12-24 07:54",
         "src": "IT之家"
       },
       {
-        "title": "摩根士丹利：预计 2050 年全球机器人硬件销售额将达 25 万亿美元",
-        "link": "https://www.ithome.com/1/046/600.htm",
-        "time": "12-23 23:34",
+        "title": "IT早报 1224：雷军称手机市场竞争难度远超汽车；黄仁勋回应英伟达为何不立接班人；B站年度弹幕公布“懂你意思”；保时捷回应“20 多万开上二手 718”...",
+        "link": "https://www.ithome.com/1/046/624.htm",
+        "time": "12-24 07:39",
         "src": "IT之家"
       },
       {
-        "title": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度",
-        "link": "https://www.ithome.com/1/046/596.htm",
-        "time": "12-23 23:15",
+        "title": "美参议员警告 Meta、谷歌、OpenAI、SpaceXSI：不得报复“吹哨人”",
+        "link": "https://www.ithome.com/1/046/622.htm",
+        "time": "12-24 07:38",
         "src": "IT之家"
       },
       {
-        "title": "小米雷军拟入局芯片测试设备公司",
-        "link": "https://www.ithome.com/1/046/593.htm",
-        "time": "12-23 23:05",
+        "title": "Claude Code 之父切尔尼公开最新工作流，亲授 12 项 AI 使用心得",
+        "link": "https://www.ithome.com/1/046/621.htm",
+        "time": "12-24 07:36",
         "src": "IT之家"
       },
       {
-        "title": "智谱开源 GLM-5.4 AI 模型，总参数 754B",
-        "link": "https://www.ithome.com/1/046/592.htm",
-        "time": "12-23 22:53",
+        "title": "特斯拉收购德国机床制造商埃马克部分资产获批，涉及人形机器人生产设备",
+        "link": "https://www.ithome.com/1/046/620.htm",
+        "time": "12-24 07:30",
         "src": "IT之家"
       },
       {
-        "title": "摩托罗拉 Moto AI Pin 吊坠曝光，预计 CES 2027 亮相",
-        "link": "https://www.ithome.com/1/046/583.htm",
-        "time": "12-23 22:07",
+        "title": "SK 海力士官宣超 13 万亿韩元投资计划，加码 AI 与半导体基金",
+        "link": "https://www.ithome.com/1/046/619.htm",
+        "time": "12-24 07:25",
         "src": "IT之家"
       },
       {
-        "title": "法拉第未来宣布 FFR 加州新工厂启动试生产和测试，设计产能 1 万台机器人",
-        "link": "https://www.ithome.com/1/046/581.htm",
-        "time": "12-23 22:02",
+        "title": "Anthropic 内部智能体监管评估披露更多细节：85% 模拟违规操作未被自动拦截",
+        "link": "https://www.ithome.com/1/046/617.htm",
+        "time": "12-24 07:14",
         "src": "IT之家"
       }
     ],
     "hf": [
       {
         "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-        "likes": 2506,
+        "likes": 2536,
         "downloads": 34632,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "meta-models/Muse-Glimmer-1.5-30B",
-        "likes": 1609,
+        "likes": 1648,
         "downloads": 45627,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "likes": 4818,
+        "likes": 4852,
         "downloads": 175509,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "Qwen/Qwen4-35B-A3B",
-        "likes": 11415,
+        "likes": 11468,
         "downloads": 496288,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-        "likes": 892,
+        "likes": 926,
         "downloads": 14012,
         "pipeline": "text-generation"
       },
       {
         "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-        "likes": 902,
+        "likes": 917,
         "downloads": 8832,
         "pipeline": "image-text-to-text"
       }
@@ -750,6 +750,18 @@
   ],
   "hw_news": [
     {
+      "title": "TrendForce：DDR5 内存芯片现货价较 12 月初大跌 16%，NAND 闪存价格初现触底迹象",
+      "link": "https://www.ithome.com/1/046/612.htm",
+      "time": "12-24 06:57",
+      "src": "IT之家"
+    },
+    {
+      "title": "OpenAI ChatGPT AI 应用明年 1 月 15 日起不再支持 Intel Mac",
+      "link": "https://www.ithome.com/1/046/611.htm",
+      "time": "12-24 06:51",
+      "src": "IT之家"
+    },
+    {
       "title": "技嘉 AORUS 游戏本待机过热致键盘变形，用户质疑过热保护机制失效",
       "link": "https://www.ithome.com/1/046/591.htm",
       "time": "12-23 22:48",
@@ -771,30 +783,6 @@
       "title": "前英特尔 CEO 基辛格谈中国半导体技术突破，提及自由电子激光器 FEL 路线",
       "link": "https://www.ithome.com/1/046/582.htm",
       "time": "12-23 22:02",
-      "src": "IT之家"
-    },
-    {
-      "title": "Nothing 宣发视频暗示新品阵容，或包含智能手表、笔记本和折叠屏手机",
-      "link": "https://www.ithome.com/1/046/568.htm",
-      "time": "12-23 21:07",
-      "src": "IT之家"
-    },
-    {
-      "title": "AMD 探索开放式内存互连方案，联合 Panmnesia 推动 EPYC 处理器实现跨机架 CXL 内存共享",
-      "link": "https://www.ithome.com/1/046/567.htm",
-      "time": "12-23 21:06",
-      "src": "IT之家"
-    },
-    {
-      "title": "技嘉 AORUS Master 游戏本预热：搭载 AMD 锐龙 AI 500 处理器，CES 2027 正式亮相",
-      "link": "https://www.ithome.com/1/046/557.htm",
-      "time": "12-23 19:58",
-      "src": "IT之家"
-    },
-    {
-      "title": "28 核新旗舰：英特尔酷睿 Ultra 9 4950K 最新 Geekbench 6 跑分大幅提升，单核领先 285K 约 22.2%",
-      "link": "https://www.ithome.com/1/046/554.htm",
-      "time": "12-23 19:49",
       "src": "IT之家"
     },
     {
@@ -820,6 +808,18 @@
       "link": "https://www.cnbeta.com.tw/articles/tech/1592278.htm",
       "time": "12-23 20:12",
       "src": "cnBeta.COM"
+    },
+    {
+      "title": "Bose Ultra开放式耳机II获得新浪2026科技风云榜年度创新产品",
+      "link": "https://finance.sina.com.cn/tech/2026-12-23/doc-inkfcppe0778514.shtml",
+      "time": "12-23 18:42",
+      "src": "新浪数码"
+    },
+    {
+      "title": "iQOO 16获得新浪2026科技风云榜年度全能电竞手机",
+      "link": "https://finance.sina.com.cn/tech/mobile/n/n/2026-12-23/doc-inkfcpni6665328.shtml",
+      "time": "12-23 18:36",
+      "src": "新浪数码"
     }
   ],
   "kojima": {
@@ -993,6 +993,12 @@
   "anime_industry": {
     "news": [
       {
+        "title": "OpenAI 展示 GPT-Ada 动画创作能力：通过编程构建完整 3D 世界，每个细节均可独立编辑",
+        "link": "https://www.ithome.com/1/046/627.htm",
+        "time": "12-24 07:54",
+        "src": "IT之家"
+      },
+      {
         "title": "《动画产业报告2025》: 市场规模达 3.84 万亿日元创历史新高, 海外占比约 56.5%",
         "link": "https://www.info35.net/hotopics/44871.html",
         "time": "精选",
@@ -1020,6 +1026,18 @@
   },
   "intl_news": [
     {
+      "title": "特斯拉收购德国机床制造商埃马克部分资产获批，涉及人形机器人生产设备",
+      "link": "https://www.ithome.com/1/046/620.htm",
+      "time": "12-24 07:30",
+      "src": "IT之家"
+    },
+    {
+      "title": "SpaceX、马斯克股票赠送计划带动特朗普儿童投资账户申领，48 小时内新增 230 万个",
+      "link": "https://www.ithome.com/1/046/615.htm",
+      "time": "12-24 07:09",
+      "src": "IT之家"
+    },
+    {
       "title": "摩根士丹利：预计 2050 年全球机器人硬件销售额将达 25 万亿美元",
       "link": "https://www.ithome.com/1/046/600.htm",
       "time": "12-23 23:34",
@@ -1038,37 +1056,31 @@
       "src": "机核"
     },
     {
-      "title": "中国发起并举办首次余震预测技术国际大赛",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-23/10753793.shtml",
-      "time": "12-23 22:20",
+      "title": "联大正式任命联合国副秘书长波拉德为代理秘书长",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753851.shtml",
+      "time": "12-24 06:14",
       "src": "中新网"
     },
     {
-      "title": "SpaceX称未经授权的乌克兰无人机大量使用了Starlink服务",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1592324.htm",
-      "time": "12-24 01:32",
-      "src": "cnBeta.COM"
+      "title": "法国官方将2027年总统选举投票日期提前一周",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753850.shtml",
+      "time": "12-24 06:13",
+      "src": "中新网"
     },
     {
-      "title": "北约给AI设置了一场战争测试 结果喜忧参半",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1592260.htm",
-      "time": "12-23 17:18",
+      "title": "外媒认为《塞尔达传说：黄昏公主》更适合作为下一部重制作品",
+      "link": "https://www.cnbeta.com.tw/articles/game/1592340.htm",
+      "time": "12-24 05:28",
       "src": "cnBeta.COM"
-    },
-    {
-      "title": "欧盟敦促在圣诞出行高峰前全面启用数字边境系统",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1592250.htm",
-      "time": "12-23 17:13",
-      "src": "cnBeta.COM"
-    },
-    {
-      "title": "德国《经济周刊》：美国国会通过芯片出口管制法案 —— 可能搬起石头砸自己的脚",
-      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261223-%E5%BE%B7%E5%9B%BD-%E7%BB%8F%E6%B5%8E%E5%91%A8%E5%88%8A-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E9%80%9A%E8%BF%87%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E5%8F%AF%E8%83%BD%E6%90%AC%E8%B5%B7%E7%9F%B3%E5%A4%B4%E7%A0%B8%E8%87%AA%E5%B7%B1%E7%9A%84%E8%84%9A",
-      "time": "12-24 02:25",
-      "src": "REUTERS - Noah"
     }
   ],
   "econ_news": [
+    {
+      "title": "明年算力账单至少 900 亿美元，消息称 OpenAI 或被迫加快上市步伐",
+      "link": "https://www.ithome.com/1/046/613.htm",
+      "time": "12-24 07:02",
+      "src": "IT之家"
+    },
     {
       "title": "摩根士丹利：预计 2050 年全球机器人硬件销售额将达 25 万亿美元",
       "link": "https://www.ithome.com/1/046/600.htm",
@@ -1076,22 +1088,28 @@
       "src": "IT之家"
     },
     {
-      "title": "首批吉利银河 E5 登陆加拿大，6.1% 关税配额窗口下的首款车型",
-      "link": "https://www.ithome.com/1/046/565.htm",
-      "time": "12-23 20:50",
-      "src": "IT之家"
-    },
-    {
-      "title": "英伟达今年投资至少 700 亿美元：被称“AI 央行”，参与 148 轮融资",
-      "link": "https://www.ithome.com/1/046/558.htm",
-      "time": "12-23 20:09",
-      "src": "IT之家"
-    },
-    {
-      "title": "二点六亿里，藏着超大规模市场潜力（经济时评）",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-23/10753829.shtml",
-      "time": "12-23 23:04",
+      "title": "盘点2026时尚消费：六成受访青年期待“科技国潮”",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753856.shtml",
+      "time": "12-24 06:46",
       "src": "中新网"
+    },
+    {
+      "title": "“AI+消费”多点开花，打开市场增长新空间",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753853.shtml",
+      "time": "12-24 06:25",
+      "src": "中新网"
+    },
+    {
+      "title": "真相来了丨个头大的都是催大的吗？关于草莓的最新消费提示",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-24/10753852.shtml",
+      "time": "12-24 06:17",
+      "src": "中新网"
+    },
+    {
+      "title": "芯片出口管制恐招致全球反弹 特朗普面临艰难抉择",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592330.htm",
+      "time": "12-24 03:58",
+      "src": "cnBeta.COM"
     },
     {
       "title": "99美元的Violet Phone开始出货 搭载可“氛围编程”的操作系统",
@@ -1104,21 +1122,15 @@
       "link": "https://www.cnbeta.com.tw/articles/tech/1592278.htm",
       "time": "12-23 20:12",
       "src": "cnBeta.COM"
-    },
-    {
-      "title": "中方权衡扩大稀土出口管制 以回应美国芯片法案",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1592268.htm",
-      "time": "12-23 17:26",
-      "src": "cnBeta.COM"
-    },
-    {
-      "title": "直播间低价黄金陷阱调查：掺杂掺假、凭证证书造假，维权难",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1592266.htm",
-      "time": "12-23 17:20",
-      "src": "cnBeta.COM"
     }
   ],
   "game_news": [
+    {
+      "title": "微软改造 Win11 驱动生态：把安全软件“请出”系统核心，以后电脑更难黑屏了",
+      "link": "https://www.ithome.com/1/046/609.htm",
+      "time": "12-24 06:44",
+      "src": "IT之家"
+    },
     {
       "title": "Epic 喜加一：《Fortune Seller》游戏免费领取",
       "link": "https://www.ithome.com/1/046/605.htm",
@@ -1160,22 +1172,9 @@
       "link": "https://www.ithome.com/1/046/580.htm",
       "time": "12-23 21:58",
       "src": "IT之家"
-    },
-    {
-      "title": "微软高管解释 XBOX 服务故障原因：云服务器数据同步问题，团队已迅速修复",
-      "link": "https://www.ithome.com/1/046/574.htm",
-      "time": "12-23 21:37",
-      "src": "IT之家"
     }
   ],
   "game_update": [
-    {
-      "title": "荣耀阔折叠手机将至，音乐 App 发布新版本提前完成适配优化",
-      "link": "https://www.ithome.com/1/046/564.htm",
-      "time": "12-23 20:46",
-      "src": "IT之家",
-      "type": "不停机更新"
-    },
     {
       "title": "《PUBG》42.3版本 PC 8/12 维护(08:00-16:30): 时隔两年新增轻机枪 RPD, 轻机枪换弹-25%/后坐力调整, 主流玩法轮换开启",
       "link": "https://new.qq.com/rain/a/20260811A06SHD00",
@@ -1224,6 +1223,13 @@
       "time": "8-05",
       "type": "停机维护",
       "src": "腾讯官方"
+    },
+    {
+      "title": "《大话西游》手游 8/13 每周例行停机维护(8:00-10:00): 新神兽广陵+小西天副本上线, 周星驰合作宣传片8/15公开",
+      "link": "https://dhxy.163.com/news/update/20260812/19975_1310915.html",
+      "time": "8-13",
+      "type": "停机维护",
+      "src": "网易官网"
     }
   ],
   "mil_news": [
@@ -1246,16 +1252,22 @@
       "src": "cnBeta.COM"
     },
     {
-      "title": "北约给AI设置了一场战争测试 结果喜忧参半",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1592260.htm",
-      "time": "12-23 17:18",
-      "src": "cnBeta.COM"
+      "title": "特朗普：没有立即对伊采取新军事行动的计划",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261223-%E7%89%B9%E6%9C%97%E6%99%AE-%E6%B2%A1%E6%9C%89%E7%AB%8B%E5%8D%B3%E5%AF%B9%E4%BC%8A%E9%87%87%E5%8F%96%E6%96%B0%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%E7%9A%84%E8%AE%A1%E5%88%92",
+      "time": "12-24 04:59",
+      "src": "AP Photo/Jacqu"
     },
     {
-      "title": "欧盟敦促在圣诞出行高峰前全面启用数字边境系统",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1592250.htm",
-      "time": "12-23 17:13",
-      "src": "cnBeta.COM"
+      "title": "黎巴嫩启用第二座国际机场",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261223-%E9%BB%8E%E5%B7%B4%E5%AB%A9%E5%90%AF%E7%94%A8%E7%AC%AC%E4%BA%8C%E5%BA%A7%E5%9B%BD%E9%99%85%E6%9C%BA%E5%9C%BA",
+      "time": "12-24 04:46",
+      "src": "© arabnews"
+    },
+    {
+      "title": "BBC就伊朗相关定性与骚扰升级向联合国提交申诉",
+      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261223-bbc%E5%B0%B1%E4%BC%8A%E6%9C%97%E7%9B%B8%E5%85%B3%E5%AE%9A%E6%80%A7%E4%B8%8E%E9%AA%9A%E6%89%B0%E5%8D%87%E7%BA%A7%E5%90%91%E8%81%94%E5%90%88%E5%9B%BD%E6%8F%90%E4%BA%A4%E7%94%B3%E8%AF%89",
+      "time": "12-24 04:55",
+      "src": "© Neil Hall/Re"
     },
     {
       "title": "局势高度紧张之际 美国在古巴附近举行军演",
@@ -1268,12 +1280,6 @@
       "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261223-%E6%B3%B0%E5%9B%BD%E7%A7%B0%E9%83%A8%E5%88%86%E5%85%AC%E6%B0%91%E8%A2%AB%E9%AA%97%E5%8A%A0%E5%85%A5%E4%BF%84%E5%86%9B-%E5%8F%A6%E6%9C%89%E4%BA%BA%E8%87%AA%E6%84%BF%E5%8F%82%E6%88%98",
       "time": "12-23 18:33",
       "src": "© Athit Perawo"
-    },
-    {
-      "title": "法国协助43名巴勒斯坦人撤离加沙",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261223-%E6%B3%95%E5%9B%BD%E5%8D%8F%E5%8A%A943%E5%90%8D%E5%B7%B4%E5%8B%92%E6%96%AF%E5%9D%A6%E4%BA%BA%E6%92%A4%E7%A6%BB%E5%8A%A0%E6%B2%99",
-      "time": "12-23 18:25",
-      "src": "© Amir Cohen, "
     }
   ]
 }
