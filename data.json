@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 01:08",
+  "generated_at": "2026-12-25 06:40",
   "update_note": "每 2 小时由云端定时自动更新",
   "ashare": {
     "indices": [
@@ -275,9 +275,9 @@
         "src": "cnBeta.COM"
       },
       {
-        "title": "标普500信息技术板块本周跑输大盘",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiis7290854.shtml",
-        "time": "12-25 00:55",
+        "title": "12月25日收盘：美股平安夜提前收涨，道指涨逾430点，特朗普证实将签芯片出口管制法案",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhprx7342849.shtml",
+        "time": "12-25 03:30",
         "src": "环球市场播报"
       }
     ]
@@ -294,26 +294,26 @@
     {
       "name": "道琼斯",
       "code": ".DJI",
-      "price": 50533.48,
-      "pct": 0.85,
-      "chg": 427.02,
-      "amount": "717393174亿"
+      "price": 50539.15,
+      "pct": 0.86,
+      "chg": 432.69,
+      "amount": "1179060190亿"
     },
     {
       "name": "纳斯达克",
       "code": ".IXIC",
-      "price": 25233.15,
-      "pct": 0.82,
-      "chg": 204.19,
-      "amount": "11421674833亿"
+      "price": 25187.15,
+      "pct": 0.63,
+      "chg": 158.19,
+      "amount": "15559786105亿"
     },
     {
       "name": "标普500",
       "code": ".INX",
-      "price": 7433.98,
-      "pct": 0.75,
-      "chg": 55.54,
-      "amount": "468121199亿"
+      "price": 7430.93,
+      "pct": 0.71,
+      "chg": 52.49,
+      "amount": "822952266亿"
     }
   ],
   "anime": {
@@ -327,7 +327,7 @@
         "score": 7.7,
         "img": "http://lain.bgm.tv/pic/cover/c/86/cd/593863_7u0XX.jpg",
         "air_date": "2026-10-30",
-        "rank": 588
+        "rank": 584
       },
       {
         "id": 568244,
@@ -336,7 +336,7 @@
         "score": 7.0,
         "img": "http://lain.bgm.tv/pic/cover/c/55/e2/568244_e64dA.jpg",
         "air_date": "2026-10-02",
-        "rank": 2696
+        "rank": 2720
       },
       {
         "id": 698981,
@@ -363,7 +363,7 @@
         "score": 6.8,
         "img": "http://lain.bgm.tv/pic/cover/c/1c/9b/537738_6rr67.jpg",
         "air_date": "2026-10-09",
-        "rank": 3279
+        "rank": 3325
       },
       {
         "id": 538631,
@@ -399,7 +399,7 @@
         "score": 5.8,
         "img": "http://lain.bgm.tv/pic/cover/c/0f/d4/499474_bheyE.jpg",
         "air_date": "2026-10-02",
-        "rank": 6560
+        "rank": 6619
       },
       {
         "id": 657656,
@@ -408,7 +408,7 @@
         "score": 5.6,
         "img": "http://lain.bgm.tv/pic/cover/c/82/02/657656_z4b72.jpg",
         "air_date": "2026-10-02",
-        "rank": 8937
+        "rank": 8942
       },
       {
         "id": 617948,
@@ -417,7 +417,7 @@
         "score": 5.3,
         "img": "http://lain.bgm.tv/pic/cover/c/70/c2/617948_Mm3mn.jpg",
         "air_date": "2026-10-02",
-        "rank": 8065
+        "rank": 8105
       },
       {
         "id": 621108,
@@ -426,7 +426,7 @@
         "score": 5.1,
         "img": "http://lain.bgm.tv/pic/cover/c/5c/04/621108_guUyJ.jpg",
         "air_date": "2026-10-09",
-        "rank": 9519
+        "rank": 9542
       },
       {
         "id": 563508,
@@ -444,7 +444,7 @@
         "score": 3.9,
         "img": "http://lain.bgm.tv/pic/cover/c/e8/30/701782_CGGYY.jpg",
         "air_date": "2026-10-02",
-        "rank": 10161
+        "rank": 10165
       }
     ]
   },
@@ -565,37 +565,37 @@
     "hf": [
       {
         "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-        "likes": 2630,
+        "likes": 2667,
         "downloads": 38728,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "meta-models/Muse-Glimmer-1.5-30B",
-        "likes": 1747,
+        "likes": 1776,
         "downloads": 54301,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "likes": 4945,
+        "likes": 4985,
         "downloads": 195267,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "Qwen/Qwen4-35B-A3B",
-        "likes": 11566,
+        "likes": 11604,
         "downloads": 516189,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-        "likes": 989,
+        "likes": 1014,
         "downloads": 16410,
         "pipeline": "text-generation"
       },
       {
         "id": "zai-org/GLM-5.4",
-        "likes": 726,
+        "likes": 764,
         "downloads": 4275,
         "pipeline": "text-generation"
       }
@@ -1039,6 +1039,18 @@
   },
   "intl_news": [
     {
+      "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754476.shtml",
+      "time": "12-25 06:20",
+      "src": "中新网"
+    },
+    {
+      "title": "柬埔寨拓展国际航线推动旅游业复苏",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754472.shtml",
+      "time": "12-25 05:53",
+      "src": "中新网"
+    },
+    {
       "title": "全球“吸引力版图”正在改写：Z世代眼中的中国，变了",
       "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754469.shtml",
       "time": "12-24 23:37",
@@ -1057,34 +1069,24 @@
       "src": "中新网"
     },
     {
-      "title": "2026年全球主机游戏收入份额降至22% 与PC游戏持平",
-      "link": "https://www.cnbeta.com.tw/articles/game/1592490.htm",
-      "time": "12-24 22:31",
+      "title": "2026年全球手游收入榜 《王者荣耀》以逾12亿美元重回第一",
+      "link": "https://www.cnbeta.com.tw/articles/game/1592514.htm",
+      "time": "12-25 02:55",
+      "src": "cnBeta.COM",
+      "type": "不停机更新"
+    },
+    {
+      "title": "特朗普表示将签署国会一致通过的出口管制法案 称“可以接受”",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592510.htm",
+      "time": "12-25 02:52",
       "src": "cnBeta.COM"
     },
     {
-      "title": "俄罗斯与乌克兰开始实施节日停火",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1592452.htm",
-      "time": "12-24 21:13",
-      "src": "cnBeta.COM"
-    },
-    {
-      "title": "特朗普反对芯片出口限制法案 称除去顶级型号外应对华开放",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1592434.htm",
-      "time": "12-24 18:22",
-      "src": "cnBeta.COM"
-    },
-    {
-      "title": "特朗普：台积电计划在得州再建一座工厂 投资额或达4500亿美元",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1592432.htm",
-      "time": "12-24 18:07",
-      "src": "cnBeta.COM"
-    },
-    {
-      "title": "马克龙敦促伊朗停止对法敌对行动",
-      "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261224-%E9%A9%AC%E5%85%8B%E9%BE%99%E6%95%A6%E4%BF%83%E4%BC%8A%E6%9C%97%E5%81%9C%E6%AD%A2%E5%AF%B9%E6%B3%95%E6%95%8C%E5%AF%B9%E8%A1%8C%E5%8A%A8",
-      "time": "12-24 22:40",
-      "src": "© AP Photo/Ter"
+      "title": "欧洲最强超级计算机JUPITER再度停机 2026年累计停机时间已达约六周",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592508.htm",
+      "time": "12-25 02:17",
+      "src": "cnBeta.COM",
+      "type": "停机维护"
     }
   ],
   "econ_news": [
@@ -1113,6 +1115,12 @@
       "src": "IT之家"
     },
     {
+      "title": "情绪消费如何撬动大市场？记者多地探访",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754474.shtml",
+      "time": "12-25 06:16",
+      "src": "中新网"
+    },
+    {
       "title": "【好评中国】中安时评 | 数说2026：从2.6亿款消费品品种看供需双向成就之道",
       "link": "https://www.chinanews.com.cn/ll/2026/12-24/10754465.shtml",
       "time": "12-24 23:26",
@@ -1128,12 +1136,6 @@
       "title": "中国央行行长和证监会主席会谈 讨论完善资本市场稳市机制等议题",
       "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754414.shtml",
       "time": "12-24 22:24",
-      "src": "中新网"
-    },
-    {
-      "title": "广西财政统筹逾26亿元支持人工智能及新一代信息技术产业发展",
-      "link": "https://www.chinanews.com.cn/aseaninfo/2026/12-24/10754420.shtml",
-      "time": "12-24 22:19",
       "src": "中新网"
     }
   ],
@@ -1197,6 +1199,20 @@
       "type": "停机维护"
     },
     {
+      "title": "2026年全球手游收入榜 《王者荣耀》以逾12亿美元重回第一",
+      "link": "https://www.cnbeta.com.tw/articles/game/1592514.htm",
+      "time": "12-25 02:55",
+      "src": "cnBeta.COM",
+      "type": "不停机更新"
+    },
+    {
+      "title": "欧洲最强超级计算机JUPITER再度停机 2026年累计停机时间已达约六周",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592508.htm",
+      "time": "12-25 02:17",
+      "src": "cnBeta.COM",
+      "type": "停机维护"
+    },
+    {
       "title": "《PUBG》42.3版本 PC 8/12 维护(08:00-16:30): 时隔两年新增轻机枪 RPD, 轻机枪换弹-25%/后坐力调整, 主流玩法轮换开启",
       "link": "https://new.qq.com/rain/a/20260811A06SHD00",
       "time": "8-12",
@@ -1230,20 +1246,6 @@
       "time": "8-06",
       "type": "不停机更新",
       "src": "腾讯官方"
-    },
-    {
-      "title": "《龙族幻想》8/13 凌晨3:00-08:00 停机版本更新: 卡塞尔之辉规则调整/极道巅峰优化, 维护后发放更新奖励",
-      "link": "https://dna.qq.com/webplat/info/news_version3/37362/61695/61696/m22835/202608/989696.shtml",
-      "time": "8-13",
-      "type": "停机维护",
-      "src": "腾讯官方"
-    },
-    {
-      "title": "《部落冲突》8/5 6:00 停机维护(预计180分钟): 周年庆版本上线, 维护后首领可领维护礼包",
-      "link": "https://new.qq.com/rain/a/20260804A0EYI300",
-      "time": "8-05",
-      "type": "停机维护",
-      "src": "腾讯官方"
     }
   ],
   "mil_news": [
@@ -1272,28 +1274,28 @@
       "src": "IT之家"
     },
     {
-      "title": "马克龙敦促伊朗停止对法敌对行动",
-      "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261224-%E9%A9%AC%E5%85%8B%E9%BE%99%E6%95%A6%E4%BF%83%E4%BC%8A%E6%9C%97%E5%81%9C%E6%AD%A2%E5%AF%B9%E6%B3%95%E6%95%8C%E5%AF%B9%E8%A1%8C%E5%8A%A8",
-      "time": "12-24 22:40",
-      "src": "© AP Photo/Ter"
+      "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754476.shtml",
+      "time": "12-25 06:20",
+      "src": "中新网"
     },
     {
-      "title": "孟加拉国购20架中国战机",
-      "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261224-%E5%AD%9F%E5%8A%A0%E6%8B%89%E8%B4%AD20%E6%9E%B6%E4%B8%AD%E5%9B%BD%E6%88%98%E6%9C%BA",
-      "time": "12-24 18:21",
-      "src": "© AP"
+      "title": "美国军事干预威胁之下的古巴",
+      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261224-%E7%BE%8E%E5%9B%BD%E5%86%9B%E4%BA%8B%E5%B9%B2%E9%A2%84%E5%A8%81%E8%83%81%E4%B9%8B%E4%B8%8B%E7%9A%84%E5%8F%A4%E5%B7%B4",
+      "time": "12-25 00:14",
+      "src": "法广RFI"
     },
     {
-      "title": "比利时推迟采购美战机，美大使强烈不满，强硬言论引争议",
-      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261224-%E6%AF%94%E5%88%A9%E6%97%B6%E6%8E%A8%E8%BF%9F%E9%87%87%E8%B4%AD%E7%BE%8E%E6%88%98%E6%9C%BA%EF%BC%8C%E7%BE%8E%E5%A4%A7%E4%BD%BF%E5%BC%BA%E7%83%88%E4%B8%8D%E6%BB%A1%EF%BC%8C%E5%BC%BA%E7%A1%AC%E8%A8%80%E8%AE%BA%E5%BC%95%E4%BA%89%E8%AE%AE",
-      "time": "12-24 17:34",
-      "src": "AP - Esteban F"
+      "title": "古巴担心美国可能进行军事干预",
+      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E5%8F%A4%E5%B7%B4%E6%8B%85%E5%BF%83%E7%BE%8E%E5%9B%BD%E5%8F%AF%E8%83%BD%E8%BF%9B%E8%A1%8C%E5%86%9B%E4%BA%8B%E5%B9%B2%E9%A2%84",
+      "time": "12-25 05:06",
+      "src": "AP - Ramon Esp"
     },
     {
-      "title": "特朗普：没有立即对伊采取新军事行动的计划",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261223-%E7%89%B9%E6%9C%97%E6%99%AE-%E6%B2%A1%E6%9C%89%E7%AB%8B%E5%8D%B3%E5%AF%B9%E4%BC%8A%E9%87%87%E5%8F%96%E6%96%B0%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%E7%9A%84%E8%AE%A1%E5%88%92",
-      "time": "12-24 04:59",
-      "src": "AP Photo/Jacqu"
+      "title": "土自主研发的国产隐身战机“可汗”（Kaan）首飞成功",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261224-%E5%9C%9F%E8%87%AA%E4%B8%BB%E7%A0%94%E5%8F%91%E7%9A%84%E5%9B%BD%E4%BA%A7%E9%9A%90%E8%BA%AB%E6%88%98%E6%9C%BA-%E5%8F%AF%E6%B1%97-kaan-%E9%A6%96%E9%A3%9E%E6%88%90%E5%8A%9F",
+      "time": "12-25 05:02",
+      "src": "© Aerospatium"
     }
   ]
 }
