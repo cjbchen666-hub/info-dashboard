@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 03:40",
+  "generated_at": "2026-12-26 07:49",
   "update_note": "每 2 小时由云端定时自动更新",
   "ashare": {
     "indices": [
@@ -233,6 +233,12 @@
     ],
     "news": [
       {
+        "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+        "link": "https://www.ithome.com/1/047/770.htm",
+        "time": "12-26 07:20",
+        "src": "IT之家"
+      },
+      {
         "title": "沐曦股份孙国梁：国产算力已跨过“可用”关口，2027 年半导体供应链将“非常紧张”",
         "link": "https://www.ithome.com/1/047/741.htm",
         "time": "12-25 21:35",
@@ -242,12 +248,6 @@
         "title": "长鑫科技首次回购 1352 万股公司股份，耗资约 5 亿元",
         "link": "https://www.ithome.com/1/047/730.htm",
         "time": "12-25 20:11",
-        "src": "IT之家"
-      },
-      {
-        "title": "央行发布多用途预付卡新规：记名卡单张限额 5000 元，2027 年 6 月 1 日施行",
-        "link": "https://www.ithome.com/1/047/644.htm",
-        "time": "12-25 17:53",
         "src": "IT之家"
       },
       {
@@ -327,7 +327,7 @@
         "score": 7.9,
         "img": "http://lain.bgm.tv/pic/cover/c/17/c7/554779_oPitO.jpg",
         "air_date": "2026-10-03",
-        "rank": 346
+        "rank": 344
       },
       {
         "id": 567896,
@@ -336,7 +336,7 @@
         "score": 7.9,
         "img": "http://lain.bgm.tv/pic/cover/c/be/e7/567896_QqwKj.jpg",
         "air_date": "2026-10-03",
-        "rank": 395
+        "rank": 416
       },
       {
         "id": 899,
@@ -354,7 +354,7 @@
         "score": 7.5,
         "img": "http://lain.bgm.tv/pic/cover/c/7a/49/637802_YVTam.jpg",
         "air_date": "2026-10-03",
-        "rank": 860
+        "rank": 868
       },
       {
         "id": 507820,
@@ -363,7 +363,7 @@
         "score": 6.9,
         "img": "http://lain.bgm.tv/pic/cover/c/32/ed/507820_nLOH8.jpg",
         "air_date": "2026-10-03",
-        "rank": 2778
+        "rank": 2863
       },
       {
         "id": 665014,
@@ -381,7 +381,7 @@
         "score": 6.6,
         "img": "http://lain.bgm.tv/pic/cover/c/f9/ae/616808_F80Sl.jpg",
         "air_date": "2026-10-03",
-        "rank": 4815
+        "rank": 4824
       },
       {
         "id": 694622,
@@ -399,7 +399,7 @@
         "score": 6.3,
         "img": "http://lain.bgm.tv/pic/cover/c/f5/6b/456078_jtjPi.jpg",
         "air_date": "2026-10-03",
-        "rank": 6096
+        "rank": 6119
       },
       {
         "id": 702192,
@@ -417,7 +417,7 @@
         "score": 5.7,
         "img": "http://lain.bgm.tv/pic/cover/c/ed/4a/657084_PZj4J.jpg",
         "air_date": "2026-10-03",
-        "rank": 7026
+        "rank": 6946
       },
       {
         "id": 712500,
@@ -435,7 +435,7 @@
         "score": 5.6,
         "img": "http://lain.bgm.tv/pic/cover/c/0b/dc/559080_4QJvx.jpg",
         "air_date": "2026-10-17",
-        "rank": 6732
+        "rank": 6814
       },
       {
         "id": 617273,
@@ -462,7 +462,7 @@
         "score": 5.5,
         "img": "http://lain.bgm.tv/pic/cover/c/61/81/542007_A8488.jpg",
         "air_date": "2026-10-03",
-        "rank": 9153
+        "rank": 9175
       },
       {
         "id": 586255,
@@ -471,7 +471,7 @@
         "score": 5.4,
         "img": "http://lain.bgm.tv/pic/cover/c/9e/00/586255_FcfsN.jpg",
         "air_date": "2026-10-03",
-        "rank": 9202
+        "rank": 9231
       },
       {
         "id": 568525,
@@ -480,7 +480,7 @@
         "score": 5.3,
         "img": "http://lain.bgm.tv/pic/cover/c/3a/11/568525_ovn2M.jpg",
         "air_date": "2026-10-10",
-        "rank": 8553
+        "rank": 8574
       },
       {
         "id": 654678,
@@ -507,7 +507,7 @@
         "score": 4.5,
         "img": "http://lain.bgm.tv/pic/cover/c/42/ae/636512_oOtDt.jpg",
         "air_date": "2026-10-03",
-        "rank": 10273
+        "rank": 10285
       },
       {
         "id": 613256,
@@ -516,7 +516,7 @@
         "score": 4.1,
         "img": "http://lain.bgm.tv/pic/cover/c/7b/a7/613256_fxVvG.jpg",
         "air_date": "2026-10-10",
-        "rank": 9981
+        "rank": 10011
       }
     ]
   },
@@ -585,6 +585,36 @@
   "ai": {
     "news_zh": [
       {
+        "title": "研究称 AI 问诊经不起患者反复质疑：首次回答安全率 96%，遭反对后超八成却改口",
+        "link": "https://www.ithome.com/1/047/774.htm",
+        "time": "12-26 07:40",
+        "src": "IT之家"
+      },
+      {
+        "title": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...",
+        "link": "https://www.ithome.com/1/047/773.htm",
+        "time": "12-26 07:28",
+        "src": "IT之家"
+      },
+      {
+        "title": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
+        "link": "https://www.ithome.com/1/047/771.htm",
+        "time": "12-26 07:24",
+        "src": "IT之家"
+      },
+      {
+        "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+        "link": "https://www.ithome.com/1/047/770.htm",
+        "time": "12-26 07:20",
+        "src": "IT之家"
+      },
+      {
+        "title": "马斯克：22 万张 GB300 齐上阵，约 20 天训完 3.6T 循环 Grok AI 模型",
+        "link": "https://www.ithome.com/1/047/767.htm",
+        "time": "12-26 06:59",
+        "src": "IT之家"
+      },
+      {
         "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
         "link": "https://www.ithome.com/1/047/762.htm",
         "time": "12-25 23:25",
@@ -601,72 +631,42 @@
         "link": "https://www.ithome.com/1/047/741.htm",
         "time": "12-25 21:35",
         "src": "IT之家"
-      },
-      {
-        "title": "DeepSeek Search API 现已支持图片搜索：以文搜图、以图搜图",
-        "link": "https://www.ithome.com/1/047/740.htm",
-        "time": "12-25 21:28",
-        "src": "IT之家"
-      },
-      {
-        "title": "智谱 ZCode 发放圣诞 GLM-5.4 大礼包：每账号 1 亿 Token，先到先得",
-        "link": "https://www.ithome.com/1/047/736.htm",
-        "time": "12-25 20:59",
-        "src": "IT之家"
-      },
-      {
-        "title": "AI 人才争夺战升温：美国机构开出近 69 万美元年薪仍缺人，吸引力不及 OpenAI 和 Anthropic",
-        "link": "https://www.ithome.com/1/047/735.htm",
-        "time": "12-25 20:52",
-        "src": "IT之家"
-      },
-      {
-        "title": "亚马逊被曝正与 OpenAI、Meta 洽谈 AI 智能体接入合作，谈判进展缓慢",
-        "link": "https://www.ithome.com/1/047/734.htm",
-        "time": "12-25 20:43",
-        "src": "IT之家"
-      },
-      {
-        "title": "税务师考试状元被曝 AI 作弊后：韩国开启 528 项全面排查，284 万名考生中 8901 人进入核查名单",
-        "link": "https://www.ithome.com/1/047/733.htm",
-        "time": "12-25 20:39",
-        "src": "IT之家"
       }
     ],
     "hf": [
       {
         "id": "meta-models/Muse-Glimmer-1.5-30B",
-        "likes": 1905,
+        "likes": 1924,
         "downloads": 64525,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-        "likes": 2759,
+        "likes": 2777,
         "downloads": 47052,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-        "likes": 1084,
+        "likes": 1091,
         "downloads": 18818,
         "pipeline": "text-generation"
       },
       {
-        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "likes": 5092,
-        "downloads": 210061,
-        "pipeline": "image-text-to-text"
-      },
-      {
         "id": "zai-org/GLM-5.4",
-        "likes": 841,
+        "likes": 857,
         "downloads": 9103,
         "pipeline": "text-generation"
       },
       {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "likes": 5097,
+        "downloads": 210061,
+        "pipeline": "image-text-to-text"
+      },
+      {
         "id": "Qwen/Qwen4-35B-A3B",
-        "likes": 11707,
+        "likes": 11719,
         "downloads": 536454,
         "pipeline": "image-text-to-text"
       }
@@ -852,16 +852,16 @@
       "src": "IT之家"
     },
     {
-      "title": "新款 LG Gram Pro 17 笔记本发布：1.54kg 重，搭载英特尔 Ultra X9 378H",
-      "link": "https://www.ithome.com/1/047/661.htm",
-      "time": "12-25 18:11",
-      "src": "IT之家"
+      "title": "Meta与英特尔工程师联手让旧款AMD处理器运行Linux小幅提速",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592662.htm",
+      "time": "12-26 07:26",
+      "src": "cnBeta.COM"
     },
     {
-      "title": "七彩虹推出战斧 B850M-PLUS S WIFI7 V15 主板：强化供电，升级 M.2，提供快拆",
-      "link": "https://www.ithome.com/1/047/660.htm",
-      "time": "12-25 18:10",
-      "src": "IT之家"
+      "title": "三星980 PRO 1TB固态硬盘仅写入129TB健康度即降至0% 疑与旧版固件缺陷有关",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592658.htm",
+      "time": "12-26 04:01",
+      "src": "cnBeta.COM"
     },
     {
       "title": "英特尔披露多项进展：内存分层降本最高39%，锗晶体管为CMOS续命",
@@ -1140,6 +1140,12 @@
   },
   "intl_news": [
     {
+      "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+      "link": "https://www.ithome.com/1/047/770.htm",
+      "time": "12-26 07:20",
+      "src": "IT之家"
+    },
+    {
       "title": "全球首创：我国全旋转近钻头导向系统研发成功，给钻头装上“方向盘”和“眼睛”",
       "link": "https://www.ithome.com/1/047/756.htm",
       "time": "12-25 23:08",
@@ -1176,16 +1182,10 @@
       "src": "中新网"
     },
     {
-      "title": "中国国际友好城市联合会第六届理事会第二次会议在长沙召开",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754988.shtml",
-      "time": "12-25 22:23",
-      "src": "中新网"
-    },
-    {
-      "title": "天津外国语大学成立国际数智会展产业学院 探索“语言+产业+技术”育人模式",
-      "link": "https://www.chinanews.com.cn/edu/2026/12-25/10754987.shtml",
-      "time": "12-25 22:22",
-      "src": "中新网"
+      "title": "受制裁的俄罗斯银行巨头Sberbank向所有客户开放比特币交易",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592646.htm",
+      "time": "12-25 21:34",
+      "src": "cnBeta.COM"
     }
   ],
   "econ_news": [
@@ -1214,31 +1214,49 @@
       "src": "IT之家"
     },
     {
-      "title": "F1 七冠王舒马赫旧藏：1994 款布加迪 EB110 SS 将在卢浮宫拍卖，估价 700~800 万欧元",
-      "link": "https://www.ithome.com/1/047/659.htm",
-      "time": "12-25 18:07",
-      "src": "IT之家"
-    },
-    {
-      "title": "央行发布多用途预付卡新规：记名卡单张限额 5000 元，2027 年 6 月 1 日施行",
-      "link": "https://www.ithome.com/1/047/644.htm",
-      "time": "12-25 17:53",
-      "src": "IT之家"
-    },
-    {
       "title": "《神鬼寓言》允许玩家与所有NPC结婚，但离婚费用可能导致破产",
       "link": "https://www.gcores.com/articles/223995",
       "time": "12-25 13:51",
       "src": "机核"
     },
     {
+      "title": "各地陆续推出跨年迎新消费季活动 年终购物车有啥新变化",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml",
+      "time": "12-26 06:26",
+      "src": "中新网"
+    },
+    {
       "title": "尺素金声｜超2.6亿款消费品，积蓄超大规模市场势能",
       "link": "https://www.chinanews.com.cn/cj/2026/12-25/10755104.shtml",
       "time": "12-25 23:38",
       "src": "中新网"
+    },
+    {
+      "title": "灯会将启、鲜花上市、牡蛎采收 元旦消费市场暖意浓",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-25/10755101.shtml",
+      "time": "12-25 23:18",
+      "src": "中新网"
     }
   ],
   "game_news": [
+    {
+      "title": "第三方开发者攻破索尼 PlayStation Portal 串流掌机最新 8.0.0 系统，成功获取 Root 权限",
+      "link": "https://www.ithome.com/1/047/769.htm",
+      "time": "12-26 07:17",
+      "src": "IT之家"
+    },
+    {
+      "title": "粉丝联合游戏原开发者，为 1999 年的《乐高赛车》复刻项目新增 4 条全新赛道",
+      "link": "https://www.ithome.com/1/047/768.htm",
+      "time": "12-26 07:07",
+      "src": "IT之家"
+    },
+    {
+      "title": "Take-Two 注册 SixM 商标，有望暗示《GTA 6 Online》功能朝向 RP 角色扮演化发展",
+      "link": "https://www.ithome.com/1/047/766.htm",
+      "time": "12-26 06:55",
+      "src": "IT之家"
+    },
     {
       "title": "Epic 喜加一：249 元大作《死亡循环》游戏免费领取",
       "link": "https://www.ithome.com/1/047/763.htm",
@@ -1258,33 +1276,15 @@
       "src": "IT之家"
     },
     {
-      "title": "突破微软 Win11 27H2 UEFI 硬性要求，第三方工具已备好应对方案",
-      "link": "https://www.ithome.com/1/047/664.htm",
-      "time": "12-25 18:36",
-      "src": "IT之家"
-    },
-    {
-      "title": "米哈游法务部：盗用公民个人信息刷号牟利，游戏“初始号”黑灰产被依法严惩",
-      "link": "https://www.ithome.com/1/047/662.htm",
-      "time": "12-25 18:16",
-      "src": "IT之家"
-    },
-    {
-      "title": "微软工程师回应“Rust 取代 C#”：属误读，非官方立场",
-      "link": "https://www.ithome.com/1/047/643.htm",
-      "time": "12-25 17:53",
-      "src": "IT之家"
-    },
-    {
-      "title": "JSAUX 公布 Steam Machine 替换前板，可为 Steam Controller 磁吸充电",
-      "link": "https://www.ithome.com/1/047/642.htm",
-      "time": "12-25 17:51",
-      "src": "IT之家"
-    },
-    {
       "title": "任天堂成为AI图像识别技术公司PUX多数股东",
       "link": "https://www.gcores.com/articles/223984",
       "time": "12-25 18:22",
+      "src": "机核"
+    },
+    {
+      "title": "《索尼克赛车 交叉世界》×《新世纪福音战士》联动将于1月13日上线",
+      "link": "https://www.gcores.com/articles/223977",
+      "time": "12-25 09:25",
       "src": "机核"
     }
   ],
@@ -1366,10 +1366,22 @@
       "src": "cnBeta.COM"
     },
     {
-      "title": "3家国防供应商遭入侵 AI冒充美空军上校注册国防部账号",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1592582.htm",
-      "time": "12-25 15:07",
-      "src": "cnBeta.COM"
+      "title": "芬兰国防部称俄罗斯军机涉嫌在圣诞节当晚侵犯芬兰领空",
+      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261225-%E8%8A%AC%E5%85%B0%E5%9B%BD%E9%98%B2%E9%83%A8%E7%A7%B0%E4%BF%84%E7%BD%97%E6%96%AF%E5%86%9B%E6%9C%BA%E6%B6%89%E5%AB%8C%E5%9C%A8%E5%9C%A3%E8%AF%9E%E8%8A%82%E5%BD%93%E6%99%9A%E4%BE%B5%E7%8A%AF%E8%8A%AC%E5%85%B0%E9%A2%86%E7%A9%BA",
+      "time": "12-26 05:31",
+      "src": "via REUTERS - "
+    },
+    {
+      "title": "伊朗称在美国封锁下仍允许中国船只通过霍尔木兹海峡",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E4%BC%8A%E6%9C%97%E7%A7%B0%E5%9C%A8%E7%BE%8E%E5%9B%BD%E5%B0%81%E9%94%81%E4%B8%8B%E4%BB%8D%E5%85%81%E8%AE%B8%E4%B8%AD%E5%9B%BD%E8%88%B9%E5%8F%AA%E9%80%9A%E8%BF%87%E9%9C%8D%E5%B0%94%E6%9C%A8%E5%85%B9%E6%B5%B7%E5%B3%A1",
+      "time": "12-26 05:39",
+      "src": "via REUTERS - "
+    },
+    {
+      "title": "真主党旅宣布袭击了科威特境内美军基地， 以回应美国针对伊拉克的侵略行径",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261225-%E7%9C%9F%E4%B8%BB%E5%85%9A%E6%97%85%E5%AE%A3%E5%B8%83%E8%A2%AD%E5%87%BB%E4%BA%86%E7%A7%91%E5%A8%81%E7%89%B9%E5%A2%83%E5%86%85%E7%BE%8E%E5%86%9B%E5%9F%BA%E5%9C%B0%EF%BC%8C-%E4%BB%A5%E5%9B%9E%E5%BA%94%E7%BE%8E%E5%9B%BD%E9%92%88%E5%AF%B9%E4%BC%8A%E6%8B%89%E5%85%8B%E7%9A%84%E4%BE%B5%E7%95%A5%E8%A1%8C%E5%BE%84",
+      "time": "12-26 05:16",
+      "src": "Iraqi Presiden"
     },
     {
       "title": "芬兰称其击落的飞行物疑似俄罗斯巡航导弹，欧洲领导人密集发声",
@@ -1382,18 +1394,6 @@
       "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261225-%E7%BE%8E%E6%B0%91%E4%B8%BB%E5%85%9A%E6%98%8E%E5%B9%B41%E6%9C%88%E4%BC%A0%E5%8F%AC%E8%B5%AB%E6%A0%BC%E5%A1%9E%E6%96%AF-%E8%B0%83%E6%9F%A5%E5%AF%B9%E4%BC%8A%E6%9C%97%E6%88%98%E4%BA%89",
       "time": "12-26 02:08",
       "src": "REUTERS - Evel"
-    },
-    {
-      "title": "特朗普：将在未来几周决定是否对古巴军事干预",
-      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261225-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%B0%86%E5%9C%A8%E6%9C%AA%E6%9D%A5%E5%87%A0%E5%91%A8%E5%86%B3%E5%AE%9A%E6%98%AF%E5%90%A6%E5%AF%B9%E5%8F%A4%E5%B7%B4%E8%BF%9B%E8%A1%8C%E5%86%9B%E4%BA%8B%E5%B9%B2%E9%A2%84",
-      "time": "12-25 21:07",
-      "src": "法广RFI"
-    },
-    {
-      "title": "美国军事干预威胁之下的古巴",
-      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261224-%E7%BE%8E%E5%9B%BD%E5%86%9B%E4%BA%8B%E5%B9%B2%E9%A2%84%E5%A8%81%E8%83%81%E4%B9%8B%E4%B8%8B%E7%9A%84%E5%8F%A4%E5%B7%B4",
-      "time": "12-25 00:14",
-      "src": "法广RFI"
     }
   ]
 }
