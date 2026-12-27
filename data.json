@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 20:57",
+  "generated_at": "2026-12-28 02:46",
   "update_note": "每 2 小时由云端定时自动更新",
   "ashare": {
     "indices": [
@@ -129,9 +129,9 @@
       }
     ],
     "status": {
-      "state": "休市",
-      "label": "周末休市",
-      "date": "2026-12-27"
+      "state": "未开盘",
+      "label": "今日尚未开盘",
+      "date": "2026-12-28"
     },
     "watch": [
       {
@@ -233,6 +233,18 @@
     ],
     "news": [
       {
+        "title": "百度昆仑芯联合多家太空算力公司探索抗辐射改造，预计 2027 年下半年启动联合验证",
+        "link": "https://www.ithome.com/1/048/254.htm",
+        "time": "12-27 22:07",
+        "src": "IT之家"
+      },
+      {
+        "title": "华为何刚谈麒麟芯片回归，透露在 2023 年 Mate 60 上市的时间点才有了自主可控的半导体芯片",
+        "link": "https://www.ithome.com/1/048/252.htm",
+        "time": "12-27 21:40",
+        "src": "IT之家"
+      },
+      {
         "title": "智元机器人 12 月 29 日首发超拟人智能机器人 NORA，号称“全球首个具身偶像”",
         "link": "https://www.ithome.com/1/048/237.htm",
         "time": "12-27 20:11",
@@ -245,10 +257,16 @@
         "src": "IT之家"
       },
       {
-        "title": "开发者在AMD BC-250矿板上运行PS5原生固件 据称可启动《宇宙机器人》",
-        "link": "https://www.cnbeta.com.tw/articles/game/1592730.htm",
-        "time": "12-26 20:59",
-        "src": "cnBeta.COM"
+        "title": "我国建立新药首发价格形成机制 让创新药更快惠及百姓",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755694.shtml",
+        "time": "12-27 21:00",
+        "src": "中新网"
+      },
+      {
+        "title": "李在明敦促韩国央行工会支持总部搬迁方案",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfquez5657721.shtml",
+        "time": "12-27 21:14",
+        "src": "环球市场播报"
       },
       {
         "title": "余凯获王传福加持：比亚迪拟斥资7.8亿港元增持地平线",
@@ -257,28 +275,10 @@
         "src": "市场资讯"
       },
       {
-        "title": "股价跌停后，造纸龙头获近16亿债务豁免！",
-        "link": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfqpwz5133912.shtml",
-        "time": "12-27 18:42",
+        "title": "26万股民揪心！连续三日跌停，002607提示退市风险",
+        "link": "https://finance.sina.com.cn/wm/2026-12-27/doc-inkfques5816462.shtml",
+        "time": "12-27 19:57",
         "src": "市场资讯"
-      },
-      {
-        "title": "拟被罚300万！百亿A股龙头收“预罚单”！",
-        "link": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfqpxc5713422.shtml",
-        "time": "12-27 18:42",
-        "src": "市场资讯"
-      },
-      {
-        "title": "韩国央行年度声明删除有关利率走向的表述",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfqcii5822886.shtml",
-        "time": "12-27 13:52",
-        "src": "环球市场播报"
-      },
-      {
-        "title": "三星会长李在镕将举行新年CEO晚宴 研讨AI、机器人等业务方向",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfqcif5230477.shtml",
-        "time": "12-27 13:26",
-        "src": "环球市场播报"
       }
     ]
   },
@@ -317,205 +317,133 @@
     }
   ],
   "anime": {
-    "date": "12-27",
-    "weekday": "日",
+    "date": "12-28",
+    "weekday": "月",
     "items": [
       {
-        "id": 555605,
-        "name": "アオアシ Season 2",
-        "name_cn": "青之芦苇 第二季",
-        "score": 7.6,
-        "img": "http://lain.bgm.tv/pic/cover/c/67/5a/555605_cLCw5.jpg",
-        "air_date": "2026-10-04",
-        "rank": 864
+        "id": 624923,
+        "name": "どうも、好きな人に惚れ薬を依頼された魔女です。",
+        "name_cn": "你好，我是受心上人所托来做恋爱药的魔女。",
+        "score": 6.9,
+        "img": "http://lain.bgm.tv/pic/cover/c/73/99/624923_4u99L.jpg",
+        "air_date": "2026-10-05",
+        "rank": 2956
       },
       {
-        "id": 635258,
-        "name": "ポップパップポルターズ",
-        "name_cn": "啵普与帕噗与珀尔嗒",
-        "score": 6.8,
-        "img": "http://lain.bgm.tv/pic/cover/c/df/29/635258_JqFf3.jpg",
-        "air_date": "2026-10-04",
-        "rank": null
-      },
-      {
-        "id": 664395,
-        "name": "ダイヤのA actⅡ Second Season 第2クール",
-        "name_cn": "钻石王牌 act2 第二季 第2部分",
-        "score": 6.8,
-        "img": "http://lain.bgm.tv/pic/cover/c/61/d5/664395_diPLi.jpg",
-        "air_date": "2026-10-11",
-        "rank": null
-      },
-      {
-        "id": 715907,
-        "name": "罗德岛学院",
-        "name_cn": "",
-        "score": 6.8,
-        "img": "http://lain.bgm.tv/pic/cover/c/b4/fc/715907_1Llil.jpg",
-        "air_date": "2026-10-25",
-        "rank": null
-      },
-      {
-        "id": 623249,
-        "name": "ドラゴンボール超 ビルス",
-        "name_cn": "龙珠超 比鲁斯",
-        "score": 6.7,
-        "img": "http://lain.bgm.tv/pic/cover/c/0f/0f/623249_zCdly.jpg",
-        "air_date": "2026-10-11",
-        "rank": 3713
-      },
-      {
-        "id": 634210,
-        "name": "魔法の姉妹ルルットリリィ 第2クール",
-        "name_cn": "魔法姐妹露露特莉莉 第2部分",
+        "id": 511936,
+        "name": "ロメリア戦記",
+        "name_cn": "罗梅莉亚战记",
         "score": 6.5,
-        "img": "http://lain.bgm.tv/pic/cover/c/44/ed/634210_O7aNK.jpg",
-        "air_date": "2026-10-04",
-        "rank": 5194
+        "img": "http://lain.bgm.tv/pic/cover/c/dc/f7/511936_1tBtE.jpg",
+        "air_date": "2026-10-05",
+        "rank": 5459
       },
       {
-        "id": 688797,
-        "name": "僕らが選んだベストアドベンチャー",
-        "name_cn": "数码宝贝30周年纪念：我们选出的最佳冒险",
-        "score": 6.4,
-        "img": "http://lain.bgm.tv/pic/cover/c/14/2d/688797_z3waa.jpg",
-        "air_date": "2026-10-04",
-        "rank": null
-      },
-      {
-        "id": 712000,
-        "name": "牧神记 伍",
-        "name_cn": "牧神记5",
-        "score": 6.4,
-        "img": "http://lain.bgm.tv/pic/cover/c/da/c8/712000_U6uYG.jpg",
-        "air_date": "2026-10-18",
-        "rank": null
-      },
-      {
-        "id": 548156,
-        "name": "アオのハコ Season 2",
-        "name_cn": "青之箱 第二季",
-        "score": 6.3,
-        "img": "http://lain.bgm.tv/pic/cover/c/f1/6c/548156_L3fC6.jpg",
-        "air_date": "2026-10-04",
-        "rank": 6261
-      },
-      {
-        "id": 630160,
-        "name": "ダークサモナーとデキている",
-        "name_cn": "黑暗召唤师在地下恋爱中",
-        "score": 6.3,
-        "img": "http://lain.bgm.tv/pic/cover/c/9e/b5/630160_tL25y.jpg",
-        "air_date": "2026-10-04",
-        "rank": 6470
-      },
-      {
-        "id": 632817,
-        "name": "肥志百科 第15季",
-        "name_cn": "肥志百科 第15季",
+        "id": 418229,
+        "name": "魔法少女育成計画 restart",
+        "name_cn": "魔法少女育成计划 restart",
         "score": 6.0,
-        "img": "http://lain.bgm.tv/pic/cover/c/3e/4b/632817_iiHlp.jpg",
-        "air_date": "2026-10-04",
+        "img": "http://lain.bgm.tv/pic/cover/c/52/fe/418229_gcFij.jpg",
+        "air_date": "2026-10-05",
+        "rank": 7680
+      },
+      {
+        "id": 708080,
+        "name": "Family Guy: Happy Hell-O-Ween",
+        "name_cn": "恶搞之家：地狱欢庆万圣节",
+        "score": 6.0,
+        "img": "http://lain.bgm.tv/pic/cover/c/42/85/708080_kx2E6.jpg",
+        "air_date": "2026-10-05",
         "rank": null
       },
       {
-        "id": 664389,
-        "name": "夜桜さんちの大作戦 第2期 第2クール",
-        "name_cn": "夜樱家的大作战 第二季 第2部分",
+        "id": 707667,
+        "name": "猫猫のひとりごと 第3期",
+        "name_cn": "猫猫的呢喃 第三季",
         "score": 5.9,
-        "img": "http://lain.bgm.tv/pic/cover/c/95/5d/664389_zP36V.jpg",
-        "air_date": "2026-10-11",
-        "rank": 6856
-      },
-      {
-        "id": 536270,
-        "name": "目覚めたら最強装備と宇宙船持ちだったので 、一戸建て目指して傭兵として自由に生きたい",
-        "name_cn": "一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活",
-        "score": 5.8,
-        "img": "http://lain.bgm.tv/pic/cover/c/3e/fc/536270_51P45.jpg",
-        "air_date": "2026-10-04",
-        "rank": 8165
-      },
-      {
-        "id": 551304,
-        "name": "わたしの幸せな結婚 特別篇",
-        "name_cn": "我的幸福婚姻 特别篇",
-        "score": 5.8,
-        "img": "http://lain.bgm.tv/pic/cover/c/ac/40/551304_FbmZ9.jpg",
-        "air_date": "2026-10-25",
-        "rank": 7452
-      },
-      {
-        "id": 589775,
-        "name": "ホテル・インヒューマンズ 第2期",
-        "name_cn": "杀手旅店 第二季",
-        "score": 5.8,
-        "img": "http://lain.bgm.tv/pic/cover/c/5d/8c/589775_QZq4Z.jpg",
-        "air_date": "2026-10-04",
+        "img": "http://lain.bgm.tv/pic/cover/c/44/89/707667_JL0l8.jpg",
+        "air_date": "2026-10-05",
         "rank": null
       },
       {
-        "id": 605533,
-        "name": "おじさんはカワイイものがお好き。",
-        "name_cn": "大叔喜欢可爱小玩意",
-        "score": 5.5,
-        "img": "http://lain.bgm.tv/pic/cover/c/d1/e7/605533_97NSn.jpg",
-        "air_date": "2026-10-04",
-        "rank": 8511
-      },
-      {
-        "id": 621073,
-        "name": "信者ゼロの女神サマと始める異世界攻略",
-        "name_cn": "和没有信徒的女神大人一起攻略异世界",
-        "score": 5.4,
-        "img": "http://lain.bgm.tv/pic/cover/c/ec/f9/621073_oFcZ3.jpg",
-        "air_date": "2026-10-11",
-        "rank": 9104
-      },
-      {
-        "id": 708612,
-        "name": "ダークサモナーとデキている  ミニアニメ劇場",
-        "name_cn": "黑暗召唤师在地下恋爱中 迷你动画剧场",
-        "score": 5.4,
-        "img": "http://lain.bgm.tv/pic/cover/c/9c/1d/708612_jks1j.jpg",
-        "air_date": "2026-10-04",
+        "id": 710874,
+        "name": "宝可梦动画图鉴 第六季 云岫寻踪",
+        "name_cn": "",
+        "score": 5.2,
+        "img": "http://lain.bgm.tv/pic/cover/c/75/89/710874_99X5Q.jpg",
+        "air_date": "2026-10-12",
         "rank": null
       },
       {
-        "id": 636023,
-        "name": "TANK CHAIR-戦車椅子-",
-        "name_cn": "战车椅子",
-        "score": 5.3,
-        "img": "http://lain.bgm.tv/pic/cover/c/94/c9/636023_iF8j7.jpg",
-        "air_date": "2026-10-04",
-        "rank": 9646
+        "id": 713219,
+        "name": "ミニアニメ「ホタルの嫁入り」ちょいたし",
+        "name_cn": "萤火虫的出嫁 迷你动画",
+        "score": 5.0,
+        "img": "http://lain.bgm.tv/pic/cover/c/26/18/713219_TtQVj.jpg",
+        "air_date": "2026-10-12",
+        "rank": null
       },
       {
-        "id": 636058,
-        "name": "彼方から",
-        "name_cn": "来自远方",
-        "score": 5.2,
-        "img": "http://lain.bgm.tv/pic/cover/c/58/0c/636058_bDwNj.jpg",
-        "air_date": "2026-10-04",
-        "rank": 7886
+        "id": 614640,
+        "name": "PSYREN -サイレン-",
+        "name_cn": "PSYREN -决战游戏-",
+        "score": 4.8,
+        "img": "http://lain.bgm.tv/pic/cover/c/1b/1e/614640_ESMLl.jpg",
+        "air_date": "2026-10-05",
+        "rank": 9017
       },
       {
-        "id": 656083,
-        "name": "人付き合いが苦手な未亡人の雪女さんと呪いの指輪",
-        "name_cn": "不擅交际的未亡人雪女与诅咒戒指",
-        "score": 5.2,
-        "img": "http://lain.bgm.tv/pic/cover/c/af/7e/656083_B22Yt.jpg",
-        "air_date": "2026-10-04",
-        "rank": 9684
+        "id": 634587,
+        "name": "転生ゴブリンだけど質問ある？",
+        "name_cn": "转生哥布林有问题吗？",
+        "score": 4.7,
+        "img": "http://lain.bgm.tv/pic/cover/c/05/25/634587_8k4k7.jpg",
+        "air_date": "2026-10-05",
+        "rank": 10077
       },
       {
-        "id": 638081,
-        "name": "タヌキとキツネ",
-        "name_cn": "小狸猫与小狐狸",
-        "score": 5.1,
-        "img": "http://lain.bgm.tv/pic/cover/c/49/6a/638081_tc7A0.jpg",
-        "air_date": "2026-10-04",
+        "id": 688204,
+        "name": "ゆうさんち！from 遊ハち",
+        "name_cn": "欢迎光临游之家！from Yu-hachi",
+        "score": 4.5,
+        "img": "http://lain.bgm.tv/pic/cover/c/0b/d4/688204_mSshl.jpg",
+        "air_date": "2026-10-05",
+        "rank": null
+      },
+      {
+        "id": 390200,
+        "name": "列女战纪：女娲石记",
+        "name_cn": "列女战纪：女娲石记",
+        "score": 3.9,
+        "img": "http://lain.bgm.tv/pic/cover/c/1c/b4/390200_Z9jPp.jpg",
+        "air_date": "2026-10-05",
+        "rank": null
+      },
+      {
+        "id": 498559,
+        "name": "Electro Andes",
+        "name_cn": "",
+        "score": null,
+        "img": "",
+        "air_date": "2026-10-05",
+        "rank": null
+      },
+      {
+        "id": 713654,
+        "name": "The Marsupilamis",
+        "name_cn": "",
+        "score": null,
+        "img": "http://lain.bgm.tv/pic/cover/c/80/91/713654_mxUL7.jpg",
+        "air_date": "2026-10-19",
+        "rank": null
+      },
+      {
+        "id": 716367,
+        "name": "歯ならび～ズ",
+        "name_cn": "",
+        "score": null,
+        "img": "http://lain.bgm.tv/pic/cover/c/97/3a/716367_cx1FD.jpg",
+        "air_date": "2026-10-26",
         "rank": null
       }
     ]
@@ -585,6 +513,36 @@
   "ai": {
     "news_zh": [
       {
+        "title": "多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击",
+        "link": "https://www.ithome.com/1/048/264.htm",
+        "time": "12-27 23:20",
+        "src": "IT之家"
+      },
+      {
+        "title": "谷歌为 Gemini 新增密码分析防护：禁止利用模型破解广泛使用的加密体系",
+        "link": "https://www.ithome.com/1/048/262.htm",
+        "time": "12-27 23:05",
+        "src": "IT之家"
+      },
+      {
+        "title": "再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天",
+        "link": "https://www.ithome.com/1/048/260.htm",
+        "time": "12-27 22:42",
+        "src": "IT之家"
+      },
+      {
+        "title": "百度昆仑芯联合多家太空算力公司探索抗辐射改造，预计 2027 年下半年启动联合验证",
+        "link": "https://www.ithome.com/1/048/254.htm",
+        "time": "12-27 22:07",
+        "src": "IT之家"
+      },
+      {
+        "title": "华为何刚谈麒麟芯片回归，透露在 2023 年 Mate 60 上市的时间点才有了自主可控的半导体芯片",
+        "link": "https://www.ithome.com/1/048/252.htm",
+        "time": "12-27 21:40",
+        "src": "IT之家"
+      },
+      {
         "title": "智元机器人 12 月 29 日首发超拟人智能机器人 NORA，号称“全球首个具身偶像”",
         "link": "https://www.ithome.com/1/048/237.htm",
         "time": "12-27 20:11",
@@ -601,73 +559,43 @@
         "link": "https://www.ithome.com/1/048/220.htm",
         "time": "12-27 19:08",
         "src": "IT之家"
-      },
-      {
-        "title": "AI 时代面试怎么出彩？Bose CEO 莉拉：热情最重要",
-        "link": "https://www.ithome.com/1/048/218.htm",
-        "time": "12-27 18:54",
-        "src": "IT之家"
-      },
-      {
-        "title": "圣诞假期黑客借 AI 发起大规模网络攻击，英国网安团队不堪重负",
-        "link": "https://www.ithome.com/1/048/215.htm",
-        "time": "12-27 18:24",
-        "src": "IT之家"
-      },
-      {
-        "title": "Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控",
-        "link": "https://www.ithome.com/1/048/214.htm",
-        "time": "12-27 18:21",
-        "src": "IT之家"
-      },
-      {
-        "title": "川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力",
-        "link": "https://www.ithome.com/1/048/206.htm",
-        "time": "12-27 17:23",
-        "src": "IT之家"
-      },
-      {
-        "title": "AI 加速发现手机系统漏洞，苹果 iOS 年内披露漏洞数量已超去年两倍",
-        "link": "https://www.ithome.com/1/048/200.htm",
-        "time": "12-27 16:58",
-        "src": "IT之家"
       }
     ],
     "hf": [
       {
-        "id": "meta-models/Muse-Glimmer-1.5-30B",
-        "likes": 2099,
-        "downloads": 74938,
-        "pipeline": "image-text-to-text"
-      },
-      {
         "id": "zai-org/GLM-5.4",
-        "likes": 1001,
-        "downloads": 11852,
+        "likes": 1024,
+        "downloads": 14124,
         "pipeline": "text-generation"
       },
       {
+        "id": "meta-models/Muse-Glimmer-1.5-30B",
+        "likes": 2132,
+        "downloads": 83905,
+        "pipeline": "image-text-to-text"
+      },
+      {
         "id": "aimar00/OpenFrontier-10K",
-        "likes": 624,
-        "downloads": 3040,
+        "likes": 630,
+        "downloads": 4090,
         "pipeline": ""
       },
       {
         "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-        "likes": 2892,
-        "downloads": 49818,
+        "likes": 2914,
+        "downloads": 52407,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "OpenEvals/local-llm-leaderboard",
-        "likes": 1256,
+        "likes": 1289,
         "downloads": 0,
         "pipeline": ""
       },
       {
         "id": "Qwen/Qwen4-35B-A3B",
-        "likes": 11895,
-        "downloads": 552260,
+        "likes": 11927,
+        "downloads": 567520,
         "pipeline": "image-text-to-text"
       }
     ],
@@ -840,9 +768,21 @@
   ],
   "hw_news": [
     {
-      "title": "三星显示预告 CES 2027 新品：全球首款 1100Hz QD-OLED 显示器面板将亮相",
-      "link": "https://www.ithome.com/1/048/170.htm",
-      "time": "12-27 15:39",
+      "title": "影驰 GeForce RTX 3070 Ti FIRE 显卡在售，3599 元",
+      "link": "https://www.ithome.com/1/048/256.htm",
+      "time": "12-27 22:20",
+      "src": "IT之家"
+    },
+    {
+      "title": "飞利浦推出 21.5 英寸 1080P 120Hz 显示器 22E3N1100L，预售 449 元",
+      "link": "https://www.ithome.com/1/048/248.htm",
+      "time": "12-27 21:09",
+      "src": "IT之家"
+    },
+    {
+      "title": "绿联 Studio Max8 头戴蓝牙耳机开售：-48dB 峰值降噪深度，599 元",
+      "link": "https://www.ithome.com/1/048/238.htm",
+      "time": "12-27 20:31",
       "src": "IT之家"
     },
     {
@@ -856,6 +796,12 @@
       "link": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfirci6569350.shtml",
       "time": "12-25 15:34",
       "src": "新浪科技"
+    },
+    {
+      "title": "沪主板超60家公司一周密集释放利好 “提质增效”2.0成“重头戏”",
+      "link": "https://finance.sina.com.cn/stock/csjzbj/2026-12-27/doc-inkfqufc0634356.shtml",
+      "time": "12-27 21:14",
+      "src": "长三角资本局"
     },
     {
       "title": "Computex 2026: NVIDIA 发布 ARM 架构 PC 芯片 RTX Spark, 集成 Blackwell GPU, 对标苹果 M5",
@@ -1122,22 +1068,10 @@
       "src": "IT之家"
     },
     {
-      "title": "全球首个核能与石化产业大规模耦合项目，江苏徐圩核能三机组同年开建",
-      "link": "https://www.ithome.com/1/048/171.htm",
-      "time": "12-27 15:39",
-      "src": "IT之家"
-    },
-    {
-      "title": "三星显示预告 CES 2027 新品：全球首款 1100Hz QD-OLED 显示器面板将亮相",
-      "link": "https://www.ithome.com/1/048/170.htm",
-      "time": "12-27 15:39",
-      "src": "IT之家"
-    },
-    {
-      "title": "NASA 批准执行美国第 103 次太空行走，今日出舱更换国际空间站故障冷却泵",
-      "link": "https://www.ithome.com/1/048/165.htm",
-      "time": "12-27 15:27",
-      "src": "IT之家"
+      "title": "2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛在德宏圆满落幕",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-27/10755698.shtml",
+      "time": "12-27 21:07",
+      "src": "中新网"
     },
     {
       "title": "全球媒体聚焦 | 中国零关税政策为最不发达国家拓展出口新空间",
@@ -1150,6 +1084,18 @@
       "link": "https://www.chinanews.com.cn/ll/2026/12-27/10755682.shtml",
       "time": "12-27 20:48",
       "src": "中新网"
+    },
+    {
+      "title": "英国沃达丰称网络攻击波及“部分客户的有限信息”",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1592816.htm",
+      "time": "12-28 01:23",
+      "src": "cnBeta.COM"
+    },
+    {
+      "title": "MIT校长论文被疑造假 AI要查遍全球癌症论文？",
+      "link": "https://www.cnbeta.com.tw/articles/science/1592772.htm",
+      "time": "12-27 16:22",
+      "src": "cnBeta.COM"
     }
   ],
   "econ_news": [
@@ -1172,37 +1118,49 @@
       "src": "IT之家"
     },
     {
-      "title": "Retroid Pocket Flip 3 翻盖安卓掌机发布：6 英寸 120Hz AMOLED 屏，289 美元起",
-      "link": "https://www.ithome.com/1/048/179.htm",
-      "time": "12-27 16:09",
-      "src": "IT之家"
-    },
-    {
-      "title": "我国智能穿戴消费升温，前 11 月 AI 眼镜网上零售额同比增 83.3%、智能手表 / 手环以旧换新购买量达 3020 万台",
-      "link": "https://www.ithome.com/1/048/175.htm",
-      "time": "12-27 15:53",
-      "src": "IT之家"
-    },
-    {
       "title": "《神鬼寓言》允许玩家与所有NPC结婚，但离婚费用可能导致破产",
       "link": "https://www.gcores.com/articles/223995",
       "time": "12-25 13:51",
       "src": "机核"
     },
     {
+      "title": "今冬中国北方首船智利进口车厘子抵达天津港",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml",
+      "time": "12-27 23:56",
+      "src": "中新网"
+    },
+    {
+      "title": "（年终特稿）投资中国共享机遇 侨界与中国经济同行",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755701.shtml",
+      "time": "12-27 21:38",
+      "src": "中新网"
+    },
+    {
+      "title": "启动、开通、开工建设……重大工程项目刷新“进度条” 中国经济“新”潮澎湃",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-27/10755691.shtml",
+      "time": "12-27 20:59",
+      "src": "中新网"
+    },
+    {
       "title": "全球媒体聚焦 | 中国零关税政策为最不发达国家拓展出口新空间",
       "link": "https://www.chinanews.com.cn/ll/2026/12-27/10755688.shtml",
       "time": "12-27 20:54",
       "src": "中新网"
-    },
-    {
-      "title": "澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml",
-      "time": "12-27 20:52",
-      "src": "中新网"
     }
   ],
   "game_news": [
+    {
+      "title": "Epic 喜加一：《纪念碑谷 3》游戏免费领取",
+      "link": "https://www.ithome.com/1/048/266.htm",
+      "time": "12-28 00:05",
+      "src": "IT之家"
+    },
+    {
+      "title": "《最终幻想 10》PS2 原版迎来非官方原生 PC 移植：支持插帧 60 FPS 与高清纹理",
+      "link": "https://www.ithome.com/1/048/250.htm",
+      "time": "12-27 21:21",
+      "src": "IT之家"
+    },
     {
       "title": "Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控",
       "link": "https://www.ithome.com/1/048/214.htm",
@@ -1213,12 +1171,6 @@
       "title": "消息称微软 Win11 语音输入功能明年改版，界面更圆润简洁、支持人声隔离",
       "link": "https://www.ithome.com/1/048/202.htm",
       "time": "12-27 17:07",
-      "src": "IT之家"
-    },
-    {
-      "title": "让苹果芯片 Mac 运行 32 位 OS X 老游戏，开发者打造 32Silicon 项目",
-      "link": "https://www.ithome.com/1/048/174.htm",
-      "time": "12-27 15:52",
       "src": "IT之家"
     },
     {
@@ -1244,12 +1196,6 @@
       "link": "https://www.gcores.com/radios/221882",
       "time": "12-24 21:00",
       "src": "机核"
-    },
-    {
-      "title": "传微软将改版Windows 11语音输入：界面更圆润简洁 并整合语音隔离功能",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1592798.htm",
-      "time": "12-27 17:55",
-      "src": "cnBeta.COM"
     }
   ],
   "game_update": [
@@ -1318,9 +1264,9 @@
       "src": "ISW"
     },
     {
-      "title": "近600名中越选手广西边境跨境跑叙情谊",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-27/10755662.shtml",
-      "time": "12-27 20:12",
+      "title": "以军宣布：打死黎巴嫩真主党武装总参谋长阿布·伊萨",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755705.shtml",
+      "time": "12-27 21:58",
       "src": "中新网"
     },
     {
@@ -1328,6 +1274,24 @@
       "link": "https://www.cnbeta.com.tw/articles/tech/1592744.htm",
       "time": "12-27 06:10",
       "src": "cnBeta.COM"
+    },
+    {
+      "title": "真主党证实其参谋长周六在以色列空袭中丧生 誓言继续对抗",
+      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261227-%E7%9C%9F%E4%B8%BB%E5%85%9A%E8%AF%81%E5%AE%9E%E5%85%B6%E5%8F%82%E8%B0%8B%E9%95%BF%E5%91%A8%E5%85%AD%E5%9C%A8%E4%BB%A5%E8%89%B2%E5%88%97%E7%A9%BA%E8%A2%AD%E4%B8%AD%E4%B8%A7%E7%94%9F-%E8%AA%93%E8%A8%80%E7%BB%A7%E7%BB%AD%E5%AF%B9%E6%8A%97",
+      "time": "12-27 23:58",
+      "src": "AP Photo/Husse"
+    },
+    {
+      "title": "特拉维夫数千示威者抗议阿拉伯政党支持的新政府 与警方发生激烈冲突",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261227-%E7%89%B9%E6%8B%89%E7%BB%B4%E5%A4%AB%E6%95%B0%E5%8D%83%E7%A4%BA%E5%A8%81%E8%80%85%E6%8A%97%E8%AE%AE%E9%98%BF%E6%8B%89%E4%BC%AF%E6%94%BF%E5%85%9A%E6%94%AF%E6%8C%81%E7%9A%84%E6%96%B0%E6%94%BF%E5%BA%9C-%E4%B8%8E%E8%AD%A6%E6%96%B9%E5%8F%91%E7%94%9F%E6%BF%80%E7%83%88%E5%86%B2%E7%AA%81",
+      "time": "12-27 23:32",
+      "src": "AP Photo/Ariel"
+    },
+    {
+      "title": "特朗普考虑对古巴采取军事行动：加勒比海局势是否正在走向冲突？",
+      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261227-%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E8%99%91%E5%AF%B9%E5%8F%A4%E5%B7%B4%E9%87%87%E5%8F%96%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8-%E5%8A%A0%E5%8B%92%E6%AF%94%E6%B5%B7%E5%B1%80%E5%8A%BF%E6%98%AF%E5%90%A6%E6%AD%A3%E5%9C%A8%E8%B5%B0%E5%90%91%E5%86%B2%E7%AA%81",
+      "time": "12-27 21:09",
+      "src": "法广RFI"
     },
     {
       "title": "特朗普考虑对古巴动武 美军近20架空中加油机向佛罗里达州集结",
@@ -1340,24 +1304,6 @@
       "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%B3%A2%E5%85%B0%E7%A7%B0%E4%B8%80%E6%9E%B6%E4%BF%84%E7%BD%97%E6%96%AF%E6%97%A0%E4%BA%BA%E6%9C%BA%E4%BE%B5%E7%8A%AF%E5%85%B6%E9%A2%86%E7%A9%BA%E5%B9%B6%E5%9D%A0%E6%AF%81",
       "time": "12-27 05:21",
       "src": "REUTERS - Kuba"
-    },
-    {
-      "title": "基辅数千栋住宅楼供暖中断 泽连斯基警告俄军或在新年前发动大规模袭击",
-      "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E5%9F%BA%E8%BE%85%E6%95%B0%E5%8D%83%E6%A0%8B%E4%BD%8F%E5%AE%85%E6%A5%BC%E4%BE%9B%E6%9A%96%E4%B8%AD%E6%96%AD-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E8%AD%A6%E5%91%8A%E4%BF%84%E5%86%9B%E6%88%96%E5%9C%A8%E6%96%B0%E5%B9%B4%E5%89%8D%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%A2%AD%E5%87%BB",
-      "time": "12-27 05:24",
-      "src": "via REUTERS - "
-    },
-    {
-      "title": "乍得军方宣布其巡逻队遭圣战组织博科圣地袭击 56军人丧生",
-      "link": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261226-%E4%B9%8D%E5%BE%97%E5%86%9B%E6%96%B9%E5%AE%A3%E5%B8%83%E5%85%B6%E5%B7%A1%E9%80%BB%E9%98%9F%E9%81%AD%E5%9C%A3%E6%88%98%E7%BB%84%E7%BB%87%E5%8D%9A%E7%A7%91%E5%9C%A3%E5%9C%B0%E8%A2%AD%E5%87%BB-56%E5%86%9B%E4%BA%BA%E4%B8%A7%E7%94%9F",
-      "time": "12-27 00:23",
-      "src": "© Reuters 视频截图"
-    },
-    {
-      "title": "圣诞停火刚结束 俄罗斯导弹轰炸了基辅和文尼察等地 已知11人受伤",
-      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261226-%E5%9C%A3%E8%AF%9E%E5%81%9C%E7%81%AB%E5%88%9A%E7%BB%93%E6%9D%9F-%E4%BF%84%E7%BD%97%E6%96%AF%E5%AF%BC%E5%BC%B9%E8%BD%B0%E7%82%B8%E4%BA%86%E5%9F%BA%E8%BE%85%E5%92%8C%E6%96%87%E5%B0%BC%E5%AF%9F%E7%AD%89%E5%9C%B0-%E5%B7%B2%E7%9F%A511%E4%BA%BA%E5%8F%97%E4%BC%A4",
-      "time": "12-26 19:38",
-      "src": "© ДСНС України"
     }
   ]
 }
