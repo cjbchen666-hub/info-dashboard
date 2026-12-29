@@ -1,101 +1,113 @@
 {
-  "generated_at": "2026-12-29 09:41",
+  "generated_at": "2026-12-29 17:20",
   "update_note": "每 2 小时由云端定时自动更新",
   "ashare": {
     "indices": [
       {
         "name": "上证指数",
         "code": "000001",
-        "price": 3554.11,
-        "pct": 0.01,
-        "chg": 0.44,
-        "amount": "769亿"
+        "price": 3562.5,
+        "pct": 0.25,
+        "chg": 8.83,
+        "amount": "5282亿"
       },
       {
         "name": "深证成指",
         "code": "399001",
-        "price": 10288.61,
-        "pct": 0.13,
-        "chg": 13.73,
-        "amount": "1069亿"
+        "price": 10317.81,
+        "pct": 0.42,
+        "chg": 42.93,
+        "amount": "6364亿"
       },
       {
         "name": "创业板指",
         "code": "399006",
-        "price": 2197.98,
-        "pct": 0.16,
-        "chg": 3.58,
-        "amount": "432亿"
+        "price": 2199.48,
+        "pct": 0.23,
+        "chg": 5.08,
+        "amount": "2826亿"
       },
       {
         "name": "沪深300",
         "code": "000300",
-        "price": 3902.4,
-        "pct": 0.06,
-        "chg": 2.44,
-        "amount": "393亿"
+        "price": 3912.01,
+        "pct": 0.31,
+        "chg": 12.05,
+        "amount": "3235亿"
       },
       {
         "name": "科创50",
         "code": "000688",
-        "price": 1217.83,
-        "pct": 0.48,
-        "chg": 5.76,
-        "amount": "81亿"
+        "price": 1216.62,
+        "pct": 0.38,
+        "chg": 4.55,
+        "amount": "651亿"
       },
       {
         "name": "北证50",
         "code": "899050",
-        "price": 768.31,
-        "pct": -0.12,
-        "chg": -0.93,
-        "amount": "11亿"
+        "price": 770.11,
+        "pct": 0.11,
+        "chg": 0.87,
+        "amount": "72亿"
       }
     ],
     "gainers": [
       {
-        "name": "奇安信",
-        "code": "688561",
-        "pct": 20.0,
-        "price": 37.62
+        "name": "志晟信息",
+        "code": "920171",
+        "pct": 23.09,
+        "price": 14.82
       },
       {
-        "name": "普联软件",
-        "code": "300996",
-        "pct": 20.0,
-        "price": 11.58
+        "name": "爱司凯",
+        "code": "300521",
+        "pct": 20.02,
+        "price": 19.72
+      },
+      {
+        "name": "清研环境",
+        "code": "301288",
+        "pct": 20.02,
+        "price": 21.1
+      },
+      {
+        "name": "永信至诚",
+        "code": "688244",
+        "pct": 20.01,
+        "price": 19.07
       },
       {
         "name": "惠城环保",
         "code": "300779",
-        "pct": 16.72,
-        "price": 26.25
+        "pct": 20.01,
+        "price": 26.99
       },
       {
-        "name": "博睿数据",
-        "code": "688229",
-        "pct": 12.96,
-        "price": 67.66
-      },
-      {
-        "name": "国芯科技",
-        "code": "688262",
-        "pct": 12.8,
-        "price": 34.18
-      },
-      {
-        "name": "英方软件",
-        "code": "688435",
-        "pct": 12.58,
-        "price": 41.16
+        "name": "云涌科技",
+        "code": "688060",
+        "pct": 20.01,
+        "price": 37.13
       }
     ],
     "losers": [
       {
         "name": "凯大催化",
         "code": "920974",
-        "pct": -24.62,
+        "pct": -23.1,
+        "price": 2.53
+      },
+      {
+        "name": "*ST晶华",
+        "code": "688130",
+        "pct": -11.43,
         "price": 2.48
+      },
+      {
+        "name": "兴源环境",
+        "code": "300266",
+        "pct": -11.21,
+        "price": 0.95
       },
       {
         "name": "荣盛发展",
@@ -110,27 +122,15 @@
         "price": 0.42
       },
       {
-        "name": "*ST亿晶",
-        "code": "600537",
-        "pct": -10.35,
-        "price": 0.26
-      },
-      {
-        "name": "*ST发展",
-        "code": "000838",
-        "pct": -10.35,
-        "price": 0.26
-      },
-      {
-        "name": "ST高发",
-        "code": "600807",
-        "pct": -10.18,
-        "price": 1.5
+        "name": "永泰能源",
+        "code": "600157",
+        "pct": -10.38,
+        "price": 0.95
       }
     ],
     "status": {
-      "state": "交易中",
-      "label": "盘中实时行情",
+      "state": "已收盘",
+      "label": "今日已收盘",
       "date": "2026-12-29"
     },
     "watch": [
@@ -139,146 +139,146 @@
         "name": "中际旭创",
         "theme": "AI光模块",
         "reason": "800G/1.6T光模块龙头, AI算力资本开支核心受益",
-        "price": 376.33,
-        "pct": 1.98
+        "price": 382.32,
+        "pct": 3.6
       },
       {
         "code": "300502",
         "name": "新易盛",
         "theme": "AI光模块",
         "reason": "光模块高弹性, 海外算力需求驱动",
-        "price": 158.91,
-        "pct": 0.72
+        "price": 161.0,
+        "pct": 2.04
       },
       {
         "code": "688256",
         "name": "寒武纪",
         "theme": "国产AI芯片",
         "reason": "国产算力核心标的, 大模型推理放量",
-        "price": 852.5,
-        "pct": 1.49
+        "price": 841.47,
+        "pct": 0.18
       },
       {
         "code": "688041",
         "name": "海光信息",
         "theme": "国产算力",
         "reason": "信创+国产DCU双主线",
-        "price": 178.3,
-        "pct": 1.24
+        "price": 184.0,
+        "pct": 4.48
       },
       {
         "code": "002371",
         "name": "北方华创",
         "theme": "半导体设备",
         "reason": "国产设备龙头, 晶圆厂扩产受益",
-        "price": 500.05,
-        "pct": 0.96
+        "price": 498.3,
+        "pct": 0.61
       },
       {
         "code": "688981",
         "name": "中芯国际",
         "theme": "晶圆代工",
         "reason": "国产代工龙头, 稼动率与价格回升",
-        "price": 109.7,
-        "pct": 0.14
+        "price": 108.28,
+        "pct": -1.16
       },
       {
         "code": "002230",
         "name": "科大讯飞",
         "theme": "AI应用",
         "reason": "大模型应用落地, 星火迭代提速",
-        "price": 35.81,
-        "pct": 1.3
+        "price": 35.07,
+        "pct": -0.79
       },
       {
         "code": "601689",
         "name": "拓普集团",
         "theme": "人形机器人",
         "reason": "机器人执行器核心供应商",
-        "price": 48.8,
-        "pct": -0.41
+        "price": 49.78,
+        "pct": 1.59
       },
       {
         "code": "600276",
         "name": "恒瑞医药",
         "theme": "创新药",
         "reason": "创新药BD出海密集, 管线兑现",
-        "price": 43.24,
-        "pct": 0.58
+        "price": 43.0,
+        "pct": 0.02
       },
       {
         "code": "688235",
         "name": "百济神州",
         "theme": "创新药",
         "reason": "全球化创新药企, 海外收入放量",
-        "price": 277.24,
-        "pct": 2.53
+        "price": 276.35,
+        "pct": 2.2
       },
       {
         "code": "601088",
         "name": "中国神华",
         "theme": "高股息",
         "reason": "高股息煤炭龙头, 防御属性强",
-        "price": 51.73,
-        "pct": 0.0
+        "price": 51.57,
+        "pct": -0.31
       },
       {
         "code": "300059",
         "name": "东方财富",
         "theme": "金融科技",
         "reason": "市场成交活跃, 业绩弹性大",
-        "price": 17.92,
-        "pct": -0.17
+        "price": 17.9,
+        "pct": -0.28
       }
     ],
     "news": [
       {
-        "title": "投资者认为，OpenAI 必须大幅提高营收才能支撑超万亿美元潜在估值",
-        "link": "https://www.ithome.com/1/048/825.htm",
-        "time": "12-29 07:39",
+        "title": "摩尔线程创始人张建中称中美 AI 算力 1:7，差距必须通过芯片去填补",
+        "link": "https://www.ithome.com/1/049/227.htm",
+        "time": "12-29 16:43",
         "src": "IT之家"
       },
       {
-        "title": "固态电池“独角兽”卫蓝新能源完成约 20 亿元 Pre-IPO 轮融资",
-        "link": "https://www.ithome.com/1/048/809.htm",
-        "time": "12-28 23:19",
+        "title": "希腊央行行长建议民众在家中储备少量现金：网络攻击事件频发，该国多家银行接连中招",
+        "link": "https://www.ithome.com/1/049/165.htm",
+        "time": "12-29 15:47",
         "src": "IT之家"
       },
       {
-        "title": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头",
-        "link": "https://www.ithome.com/1/048/808.htm",
-        "time": "12-28 23:15",
+        "title": "京东四大全球运控中心落地宿迁，包括智能体、机器人、无人车等",
+        "link": "https://www.ithome.com/1/049/134.htm",
+        "time": "12-29 15:30",
         "src": "IT之家"
       },
       {
-        "title": "腾讯混元发布物理世界智能体 Hypa，让通用 AI 智能体也能操控机器人",
-        "link": "https://www.ithome.com/1/048/787.htm",
-        "time": "12-28 22:47",
+        "title": "韩国发布人形机器人安全指南：满足条件可不设围栏与工人同空间协作",
+        "link": "https://www.ithome.com/1/049/105.htm",
+        "time": "12-29 15:07",
         "src": "IT之家"
       },
       {
-        "title": "英伟达研究员透露公司正研发 2 万亿参数旗舰级 Nemotron 模型，预计 2027 年发布",
-        "link": "https://www.ithome.com/1/048/780.htm",
-        "time": "12-28 22:07",
+        "title": "智元超拟人高阶智能机器人 NORA 首秀：能跳舞下腰，超 30 种微表情",
+        "link": "https://www.ithome.com/1/049/102.htm",
+        "time": "12-29 15:01",
         "src": "IT之家"
       },
       {
-        "title": "12月29日央行开展1030亿元隔夜逆回购操作",
-        "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756386.shtml",
-        "time": "12-29 09:36",
+        "title": "日媒称中国 AI 向华为半导体集结：昇腾代工厂开工率达 97%，明年出货目标超 200 万颗",
+        "link": "https://www.ithome.com/1/049/101.htm",
+        "time": "12-29 14:59",
+        "src": "IT之家"
+      },
+      {
+        "title": "到2028年上海拟推动2万台具身智能机器人实景应用",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756726.shtml",
+        "time": "12-29 17:10",
         "src": "中新网"
       },
       {
-        "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
-        "link": "https://sspai.com/post/121734",
-        "time": "12-28 07:21",
-        "src": "少数派"
-      },
-      {
-        "title": "国泰海通：敏实集团维持“增持”评级 目标价51.79港元",
-        "link": "https://finance.sina.com.cn/stock/hkstock/hkgg/2026-12-29/doc-inkfuexn9830690.shtml",
-        "time": "12-29 09:13",
-        "src": "新浪港股"
+        "title": "“十五五”开局之年创新药产业一线观察",
+        "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756694.shtml",
+        "time": "12-29 16:59",
+        "src": "中新网"
       }
     ]
   },
@@ -286,10 +286,10 @@
     {
       "name": "恒生指数",
       "code": "HSI",
-      "price": 22552.16,
-      "pct": 0.75,
-      "chg": 168.61,
-      "amount": "15亿"
+      "price": 22496.09,
+      "pct": 0.5,
+      "chg": 112.54,
+      "amount": "1387亿"
     },
     {
       "name": "道琼斯",
@@ -477,90 +477,90 @@
   "ai": {
     "news_zh": [
       {
-        "title": "通过对话就能检测可疑文件，国家计算机病毒协同分析平台推出智能体技能包",
-        "link": "https://www.ithome.com/1/048/850.htm",
-        "time": "12-29 09:30",
+        "title": "惠科首个 M-LED 芯片制造基地在四川南充点亮，一期计划投资 31 亿元",
+        "link": "https://www.ithome.com/1/049/230.htm",
+        "time": "12-29 16:57",
         "src": "IT之家"
       },
       {
-        "title": "黄仁勋再向慈善机构捐赠 93.3 万股英伟达股票，价值约 1.3 亿美元",
-        "link": "https://www.ithome.com/1/048/847.htm",
-        "time": "12-29 09:21",
+        "title": "12 月第十次故障：DeepSeek 网页与 API 性能下降约 34 分钟，服务恢复后短时间内再次遇到问题",
+        "link": "https://www.ithome.com/1/049/229.htm",
+        "time": "12-29 16:50",
         "src": "IT之家"
       },
       {
-        "title": "微软更新 Copilot Cowork 模型清单：5 款 Claude 在列，自家 MAI 缺席",
-        "link": "https://www.ithome.com/1/048/844.htm",
-        "time": "12-29 09:11",
+        "title": "摩尔线程创始人张建中称中美 AI 算力 1:7，差距必须通过芯片去填补",
+        "link": "https://www.ithome.com/1/049/227.htm",
+        "time": "12-29 16:43",
         "src": "IT之家"
       },
       {
-        "title": "英国监管机构提醒消费者：别把你的银行密码交给 AI 智能体",
-        "link": "https://www.ithome.com/1/048/841.htm",
-        "time": "12-29 09:05",
+        "title": "深度 deepin 27 系统前瞻：锚定 Agent OS，计划向 ChatGPT、Claude、WorkBuddy 等智能体开放系统上下文与安全能力",
+        "link": "https://www.ithome.com/1/049/223.htm",
+        "time": "12-29 16:20",
         "src": "IT之家"
       },
       {
-        "title": "三星首款“安卓本”新线索浮出水面，Bixby 代码暗示 AI 键唤醒、文本拖放等功能",
-        "link": "https://www.ithome.com/1/048/836.htm",
-        "time": "12-29 08:36",
+        "title": "公安部刑侦局：银企直联遭 AI 攻击，请企事业单位立即排查安全风险",
+        "link": "https://www.ithome.com/1/049/169.htm",
+        "time": "12-29 15:57",
         "src": "IT之家"
       },
       {
-        "title": "《幻兽帕鲁》开发商 Pocketpair 高管认为 Steam 不应封禁 AI 游戏，交给评价机制自然淘汰即可",
-        "link": "https://www.ithome.com/1/048/827.htm",
-        "time": "12-29 07:53",
+        "title": "韩国国家情报院预计 2027 年自主黑客 AI 将扩散，家用电器都会成为目标",
+        "link": "https://www.ithome.com/1/049/156.htm",
+        "time": "12-29 15:37",
         "src": "IT之家"
       },
       {
-        "title": "投资者认为，OpenAI 必须大幅提高营收才能支撑超万亿美元潜在估值",
-        "link": "https://www.ithome.com/1/048/825.htm",
-        "time": "12-29 07:39",
+        "title": "京东四大全球运控中心落地宿迁，包括智能体、机器人、无人车等",
+        "link": "https://www.ithome.com/1/049/134.htm",
+        "time": "12-29 15:30",
         "src": "IT之家"
       },
       {
-        "title": "IT早报 1229：特朗普称拒签署芯片管制法案；王传福要求比亚迪高管只能夸同行；DeepSeek 刘胜与称 AI 明年底强到难以想象；零跑成首个年销百万辆新势力...",
-        "link": "https://www.ithome.com/1/048/822.htm",
-        "time": "12-29 07:26",
+        "title": "AI 重塑美国就业：初级程序员招聘暴跌，老员工反而更抢手",
+        "link": "https://www.ithome.com/1/049/111.htm",
+        "time": "12-29 15:17",
         "src": "IT之家"
       }
     ],
     "hf": [
       {
-        "id": "zai-org/GLM-5.4",
-        "likes": 1215,
-        "downloads": 16497,
-        "pipeline": "text-generation"
-      },
-      {
         "id": "TelegramMessenger/TinyASR",
-        "likes": 1130,
+        "likes": 1309,
         "downloads": 0,
         "pipeline": "automatic-speech-recognition"
       },
       {
+        "id": "zai-org/GLM-5.4",
+        "likes": 1255,
+        "downloads": 16497,
+        "pipeline": "text-generation"
+      },
+      {
         "id": "aimar00/OpenFrontier-10K",
-        "likes": 727,
+        "likes": 742,
         "downloads": 4957,
         "pipeline": ""
       },
       {
         "id": "OpenEvals/local-llm-leaderboard",
-        "likes": 1470,
+        "likes": 1516,
         "downloads": 0,
         "pipeline": ""
       },
       {
         "id": "meta-models/Muse-Glimmer-1.5-30B",
-        "likes": 2294,
+        "likes": 2327,
         "downloads": 90848,
         "pipeline": "image-text-to-text"
       },
       {
-        "id": "Qwen/Qwen4-35B-A3B",
-        "likes": 12151,
-        "downloads": 582664,
-        "pipeline": "image-text-to-text"
+        "id": "FermionResearch/Neutrino-2",
+        "likes": 756,
+        "downloads": 14797,
+        "pipeline": "text-generation"
       }
     ],
     "models": [
@@ -732,76 +732,76 @@
   ],
   "hw_news": [
     {
-      "title": "索尼 PS5 Pro 原生运行微软 Win11 跑分曝光，追平 RTX 3070 Ti",
-      "link": "https://www.ithome.com/1/048/853.htm",
-      "time": "12-29 09:30",
+      "title": "EPOMAKER 推出 TH108 V2 PRO MAX 全配列三模机械键盘，集成 2.0\" 屏幕",
+      "link": "https://www.ithome.com/1/049/222.htm",
+      "time": "12-29 16:19",
       "src": "IT之家"
     },
     {
-      "title": "联想拯救者推出 K7P 87 MKB 三模机械键盘，配备可插拔屏幕旋钮一体模块",
-      "link": "https://www.ithome.com/1/048/849.htm",
-      "time": "12-29 09:28",
+      "title": "雷克沙 Muse 缪斯移动固态硬盘上市：号称全球最薄，支持苹果 ProRes 4K 120 帧视频直录",
+      "link": "https://www.ithome.com/1/049/175.htm",
+      "time": "12-29 16:02",
       "src": "IT之家"
     },
     {
-      "title": "VZMORE 预告 AX9 Max (Gen 2) 迷你主机，首批采用 LPCAMM2 内存模组",
-      "link": "https://www.ithome.com/1/048/845.htm",
-      "time": "12-29 09:11",
+      "title": "LG 预告 2027 款 gram Pro 系列笔记本：17 英寸 RTX 5060 独显机型仅重 1570 克",
+      "link": "https://www.ithome.com/1/049/166.htm",
+      "time": "12-29 15:48",
       "src": "IT之家"
     },
     {
-      "title": "华为何刚预热 FreeClip 2 耳夹耳机匠心系列：充电盒变身“玲珑宝匣”，用上细木镶嵌手艺",
-      "link": "https://www.ithome.com/1/048/831.htm",
-      "time": "12-29 08:17",
+      "title": "曝英特尔计划 2028 年推出 Xe5 数据中心推理 GPU，采用 Intel 18A-P 工艺",
+      "link": "https://www.ithome.com/1/049/107.htm",
+      "time": "12-29 15:15",
       "src": "IT之家"
     },
     {
-      "title": "戴耳机也能把 iPhone 存储空间塞满？苹果 AirPods Pro 3 被曝固件更新 Bug",
-      "link": "https://www.ithome.com/1/048/830.htm",
-      "time": "12-29 08:09",
+      "title": "消息称苹果批准三星显示 M17 OLED 材料，将用于 iPhone 20 周年款",
+      "link": "https://www.ithome.com/1/049/089.htm",
+      "time": "12-29 14:41",
       "src": "IT之家"
     },
     {
-      "title": "华硕预告新一代灵耀双屏笔记本：“新一代 DUO”即将到来",
-      "link": "https://www.ithome.com/1/048/828.htm",
-      "time": "12-29 07:59",
-      "src": "IT之家"
-    },
-    {
-      "title": "独显市场难做，英特尔 Xe4 Druid 恐缺席消费级游戏显卡",
-      "link": "https://www.ithome.com/1/048/826.htm",
-      "time": "12-29 07:44",
-      "src": "IT之家"
-    },
-    {
-      "title": "民间移植 PC 版《密特罗德究极 4 穿越未知》游戏登场：支持 AMD FSR4 超分",
-      "link": "https://www.ithome.com/1/048/817.htm",
-      "time": "12-29 07:02",
-      "src": "IT之家"
-    },
-    {
-      "title": "vivo Pad FE 平板曝光：紫光展锐 T7300 芯片、4GB 内存、15W 有线充电",
-      "link": "https://www.ithome.com/1/048/816.htm",
-      "time": "12-29 06:49",
-      "src": "IT之家"
-    },
-    {
-      "title": "三星首款头戴耳机 Galaxy Studio 外观曝光，预计与 Galaxy S27 系列一同发布",
-      "link": "https://www.ithome.com/1/048/785.htm",
-      "time": "12-28 22:36",
-      "src": "IT之家"
-    },
-    {
-      "title": "TCOMAS 公布 CES 2027 展品：进一步丰富液冷阵容，进军内存模组散热",
-      "link": "https://www.ithome.com/1/048/784.htm",
+      "title": "别致舒适音质好，Bose Ultra 开放式耳机 II 值得推荐",
+      "link": "https://www.gcores.com/articles/224100",
       "time": "12-28 22:30",
-      "src": "IT之家"
+      "src": "机核"
     },
     {
-      "title": "智界郭锐回应海口马拉松计时车起跑滞留：工作人员不熟悉卡片钥匙操作方式，智界 RX 是完全没问题的！",
-      "link": "https://www.ithome.com/1/048/781.htm",
-      "time": "12-28 22:12",
-      "src": "IT之家"
+      "title": "东京零售商称2026年AMD锐龙处理器销量大幅攀升 约占七成",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593078.htm",
+      "time": "12-29 11:46",
+      "src": "cnBeta.COM"
+    },
+    {
+      "title": "英特尔Xe4“Druid”显卡或十年内难登消费级产品 两代独显接连缺席",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593076.htm",
+      "time": "12-29 11:44",
+      "src": "cnBeta.COM"
+    },
+    {
+      "title": "三星首款头戴式耳机与挂耳式耳塞外观图曝光",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593072.htm",
+      "time": "12-29 11:24",
+      "src": "cnBeta.COM"
+    },
+    {
+      "title": "Nvidia 晶片醜聞：新加坡率先起訴 Megaspeed",
+      "link": "https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/trad?at_medium=RSS&at_campaign=rss",
+      "time": "12-28 12:43",
+      "src": "BBC中文"
+    },
+    {
+      "title": "赵露思品牌爆款耳机被吐槽音质差、断线开裂，线上热销已超千万元",
+      "link": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuvve9745276.shtml",
+      "time": "12-29 15:38",
+      "src": "界面"
+    },
+    {
+      "title": "Anthropic被指未经同意采集用户键盘数据 官方回应：仅为测试内容 现已关闭",
+      "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurpq1864746.shtml",
+      "time": "12-29 14:23",
+      "src": "环球市场播报"
     }
   ],
   "kojima": {
@@ -975,10 +975,16 @@
   "anime_industry": {
     "news": [
       {
-        "title": "漫威宣布推出全新《浩克》漫画 创刊号将于2027年5月1日免费发行",
-        "link": "https://www.cnbeta.com.tw/articles/comic/1592930.htm",
-        "time": "12-28 16:13",
-        "src": "cnBeta.COM"
+        "title": "AI 讲段子拼不过人类：盲测 141 幅漫画配文，74% 回合惨败",
+        "link": "https://www.ithome.com/1/049/087.htm",
+        "time": "12-29 14:40",
+        "src": "IT之家"
+      },
+      {
+        "title": "悬疑恋爱二次元互动影游《NOIA-伊始之梦与终焉之境》首曝PV",
+        "link": "https://www.gcores.com/articles/224147",
+        "time": "12-29 11:04",
+        "src": "机核"
       },
       {
         "title": "《动画产业报告2025》: 市场规模达 3.84 万亿日元创历史新高, 海外占比约 56.5%",
@@ -1008,163 +1014,155 @@
   },
   "intl_news": [
     {
-      "title": "英国监管机构提醒消费者：别把你的银行密码交给 AI 智能体",
-      "link": "https://www.ithome.com/1/048/841.htm",
-      "time": "12-29 09:05",
+      "title": "雷克沙 Muse 缪斯移动固态硬盘上市：号称全球最薄，支持苹果 ProRes 4K 120 帧视频直录",
+      "link": "https://www.ithome.com/1/049/175.htm",
+      "time": "12-29 16:02",
       "src": "IT之家"
     },
     {
-      "title": "三星 Galaxy A18 5G 手机曝光：续航提升约 17%，国际版将支持卫星连接",
-      "link": "https://www.ithome.com/1/048/835.htm",
-      "time": "12-29 08:36",
+      "title": "京东四大全球运控中心落地宿迁，包括智能体、机器人、无人车等",
+      "link": "https://www.ithome.com/1/049/134.htm",
+      "time": "12-29 15:30",
       "src": "IT之家"
     },
     {
-      "title": "IT早报 1229：特朗普称拒签署芯片管制法案；王传福要求比亚迪高管只能夸同行；DeepSeek 刘胜与称 AI 明年底强到难以想象；零跑成首个年销百万辆新势力...",
-      "link": "https://www.ithome.com/1/048/822.htm",
-      "time": "12-29 07:26",
+      "title": "中国自主密码技术 AUTHKEY 成为 ISO / IEC 国际标准，破解身份验证两难困局",
+      "link": "https://www.ithome.com/1/049/116.htm",
+      "time": "12-29 15:21",
       "src": "IT之家"
     },
     {
-      "title": "法国经济和财政部遭黑客攻击，地籍数据被盗",
-      "link": "https://www.ithome.com/1/048/821.htm",
-      "time": "12-29 07:26",
+      "title": "特斯拉 FSD 加速全球扩张：瑞典上线推送，沙特即将成为中东首个落地国",
+      "link": "https://www.ithome.com/1/049/100.htm",
+      "time": "12-29 14:58",
       "src": "IT之家"
     },
     {
-      "title": "OpenAI 被曝计划明年对外销售自研芯片，预计广告收入将覆盖全球免费用户成本",
-      "link": "https://www.ithome.com/1/048/782.htm",
-      "time": "12-28 22:25",
-      "src": "IT之家"
-    },
-    {
-      "title": "中东部将先回暖后迎寒潮 明天南北方多地迎雨雪天气",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756364.shtml",
-      "time": "12-29 08:40",
+      "title": "全球首例 医学具身智能体在渝参与PIPAC治疗并独立“值守”",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756725.shtml",
+      "time": "12-29 17:10",
       "src": "中新网"
     },
     {
-      "title": "未来两天全国大部天气晴好 31日起寒潮影响中东部大部地区",
-      "link": "https://www.chinanews.com.cn/sh/2026/12-29/10756357.shtml",
-      "time": "12-29 08:29",
-      "src": "中新网"
+      "title": "“把钱放银行最安全”正在崩塌？圣诞3天，全球10国银行连环失守",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593102.htm",
+      "time": "12-29 17:09",
+      "src": "cnBeta.COM"
     },
     {
-      "title": "炸完古巴硬刚法国，特朗普回呛马克龙：法国和古巴毫无瓜葛，为什么要来插手？",
-      "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756361.shtml",
-      "time": "12-29 08:20",
-      "src": "中新网"
+      "title": "中国AI企业抱团华为半导体：DeepSeek训练用昇腾 中芯国际开工率97%",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593100.htm",
+      "time": "12-29 17:07",
+      "src": "cnBeta.COM"
+    },
+    {
+      "title": "图像分析削弱特朗普关于古巴无人机构成威胁的说法",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593094.htm",
+      "time": "12-29 15:31",
+      "src": "cnBeta.COM"
     }
   ],
   "econ_news": [
     {
-      "title": "黄仁勋再向慈善机构捐赠 93.3 万股英伟达股票，价值约 1.3 亿美元",
-      "link": "https://www.ithome.com/1/048/847.htm",
-      "time": "12-29 09:21",
+      "title": "希腊央行行长建议民众在家中储备少量现金：网络攻击事件频发，该国多家银行接连中招",
+      "link": "https://www.ithome.com/1/049/165.htm",
+      "time": "12-29 15:47",
       "src": "IT之家"
     },
     {
-      "title": "英国监管机构提醒消费者：别把你的银行密码交给 AI 智能体",
-      "link": "https://www.ithome.com/1/048/841.htm",
-      "time": "12-29 09:05",
+      "title": "AI 重塑美国就业：初级程序员招聘暴跌，老员工反而更抢手",
+      "link": "https://www.ithome.com/1/049/111.htm",
+      "time": "12-29 15:17",
       "src": "IT之家"
     },
     {
-      "title": "独显市场难做，英特尔 Xe4 Druid 恐缺席消费级游戏显卡",
-      "link": "https://www.ithome.com/1/048/826.htm",
-      "time": "12-29 07:44",
+      "title": "哪吒汽车关联公司等新增被执行人信息，执行标的 1.1 亿余元人民币",
+      "link": "https://www.ithome.com/1/049/103.htm",
+      "time": "12-29 15:03",
       "src": "IT之家"
     },
     {
-      "title": "投资者认为，OpenAI 必须大幅提高营收才能支撑超万亿美元潜在估值",
-      "link": "https://www.ithome.com/1/048/825.htm",
-      "time": "12-29 07:39",
-      "src": "IT之家"
-    },
-    {
-      "title": "法国经济和财政部遭黑客攻击，地籍数据被盗",
-      "link": "https://www.ithome.com/1/048/821.htm",
-      "time": "12-29 07:26",
-      "src": "IT之家"
-    },
-    {
-      "title": "12月29日央行开展1030亿元隔夜逆回购操作",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756386.shtml",
-      "time": "12-29 09:36",
+      "title": "天津新春消费嘉年华将推出超千场活动 30余家商场跨年夜延时营业",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756716.shtml",
+      "time": "12-29 16:59",
       "src": "中新网"
     },
     {
-      "title": "12月29日人民币对美元中间价报6.7002 上调15个基点",
-      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756384.shtml",
-      "time": "12-29 09:36",
+      "title": "为心动买单，当博物馆遇上体验经济",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-29/10756680.shtml",
+      "time": "12-29 16:56",
       "src": "中新网"
     },
     {
-      "title": "广西中成药首次出口文莱",
-      "link": "https://www.chinanews.com.cn/aseaninfo/2026/12-29/10756377.shtml",
-      "time": "12-29 09:23",
-      "src": "中新网"
+      "title": "美联邦法官关闭马斯克与特斯拉4000万美元和解赔偿基金",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593092.htm",
+      "time": "12-29 15:29",
+      "src": "cnBeta.COM"
+    },
+    {
+      "title": "东京零售商称2026年AMD锐龙处理器销量大幅攀升 约占七成",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593078.htm",
+      "time": "12-29 11:46",
+      "src": "cnBeta.COM"
+    },
+    {
+      "title": "英特尔Xe4“Druid”显卡或十年内难登消费级产品 两代独显接连缺席",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593076.htm",
+      "time": "12-29 11:44",
+      "src": "cnBeta.COM"
     }
   ],
   "game_news": [
     {
-      "title": "索尼 PS5 Pro 原生运行微软 Win11 跑分曝光，追平 RTX 3070 Ti",
-      "link": "https://www.ithome.com/1/048/853.htm",
-      "time": "12-29 09:30",
-      "src": "IT之家"
+      "title": "黑暗童话冒险游戏《Ever Fables》公布，将登陆 Switch 2",
+      "link": "https://www.gcores.com/articles/224092",
+      "time": "12-29 09:19",
+      "src": "机核"
     },
     {
-      "title": "VZMORE 预告 AX9 Max (Gen 2) 迷你主机，首批采用 LPCAMM2 内存模组",
-      "link": "https://www.ithome.com/1/048/845.htm",
-      "time": "12-29 09:11",
-      "src": "IT之家"
+      "title": "6人合作廉航模拟游戏《ALL PASSENGERS BUCKLE UP》试玩版同时在线近20万人",
+      "link": "https://www.gcores.com/articles/224111",
+      "time": "12-29 09:05",
+      "src": "机核"
     },
     {
-      "title": "微软更新 Copilot Cowork 模型清单：5 款 Claude 在列，自家 MAI 缺席",
-      "link": "https://www.ithome.com/1/048/844.htm",
-      "time": "12-29 09:11",
-      "src": "IT之家"
+      "title": "《GTA6》模组作者发力，将《GTA5》洛圣都搬进游戏",
+      "link": "https://www.gcores.com/articles/224088",
+      "time": "12-29 08:35",
+      "src": "机核"
     },
     {
-      "title": "腾讯首款 3D 枪战手游《全民突击》今日停服，已运营 11 年",
-      "link": "https://www.ithome.com/1/048/843.htm",
-      "time": "12-29 09:11",
-      "src": "IT之家",
-      "type": "停机维护"
+      "title": "世界末日了，得先找把螺丝刀：后院科幻美学，当下正热门的游戏母题",
+      "link": "https://www.gcores.com/radios/224004",
+      "time": "12-28 23:00",
+      "src": "机核"
     },
     {
-      "title": "微软承认 Win11 原生 WinUI 应用密度低，注册表同窗口大小行数相差一倍",
-      "link": "https://www.ithome.com/1/048/839.htm",
-      "time": "12-29 08:53",
-      "src": "IT之家"
+      "title": "《科隆在场》：变局中的游戏创作者｜下集",
+      "link": "https://www.gcores.com/videos/224117",
+      "time": "12-28 18:00",
+      "src": "机核"
     },
     {
-      "title": "《幻兽帕鲁》开发商 Pocketpair 高管认为 Steam 不应封禁 AI 游戏，交给评价机制自然淘汰即可",
-      "link": "https://www.ithome.com/1/048/827.htm",
-      "time": "12-29 07:53",
-      "src": "IT之家"
+      "title": "《科隆在场》：变局中的游戏创作者｜上集",
+      "link": "https://www.gcores.com/videos/224116",
+      "time": "12-28 18:00",
+      "src": "机核"
     },
     {
-      "title": "独显市场难做，英特尔 Xe4 Druid 恐缺席消费级游戏显卡",
-      "link": "https://www.ithome.com/1/048/826.htm",
-      "time": "12-29 07:44",
-      "src": "IT之家"
+      "title": "合作增量游戏《给地球剥皮》现已推出试玩Demo",
+      "link": "https://www.gcores.com/articles/224104",
+      "time": "12-28 13:48",
+      "src": "机核"
     },
     {
-      "title": "民间移植 PC 版《羊蹄山之魂》游戏登场，支持 DLSS、光追与帧生成",
-      "link": "https://www.ithome.com/1/048/824.htm",
-      "time": "12-29 07:35",
-      "src": "IT之家"
+      "title": "电视频道“游戏风云”将于本周二下线",
+      "link": "https://www.gcores.com/articles/224094",
+      "time": "12-28 10:39",
+      "src": "机核"
     }
   ],
   "game_update": [
-    {
-      "title": "腾讯首款 3D 枪战手游《全民突击》今日停服，已运营 11 年",
-      "link": "https://www.ithome.com/1/048/843.htm",
-      "time": "12-29 09:11",
-      "src": "IT之家",
-      "type": "停机维护"
-    },
     {
       "title": "《PUBG》42.3版本 PC 8/12 维护(08:00-16:30): 时隔两年新增轻机枪 RPD, 轻机枪换弹-25%/后坐力调整, 主流玩法轮换开启",
       "link": "https://new.qq.com/rain/a/20260811A06SHD00",
@@ -1213,6 +1211,13 @@
       "time": "8-05",
       "type": "停机维护",
       "src": "腾讯官方"
+    },
+    {
+      "title": "《大话西游》手游 8/13 每周例行停机维护(8:00-10:00): 新神兽广陵+小西天副本上线, 周星驰合作宣传片8/15公开",
+      "link": "https://dhxy.163.com/news/update/20260812/19975_1310915.html",
+      "time": "8-13",
+      "type": "停机维护",
+      "src": "网易官网"
     }
   ],
   "mil_news": [
@@ -1223,33 +1228,9 @@
       "src": "ISW"
     },
     {
-      "title": "2026世界年度账单出炉：150亿世界杯进项、483亿军费支出、1.18亿人背井离乡……还有多少“挂账”留给2027？",
-      "link": "https://www.chinanews.com.cn/gn/2026/12-29/10756362.shtml",
-      "time": "12-29 08:42",
-      "src": "中新网"
-    },
-    {
-      "title": "古巴领导人参加游行抗议美国军事袭击",
-      "link": "http://www.chinanews.com.cn/tp/hd2011/2026/12-29/1215132.shtml",
-      "time": "12-29 08:01",
-      "src": "中新网"
-    },
-    {
-      "title": "美国袭击古巴后关闭其领空 暂停商业航班通行",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1592964.htm",
-      "time": "12-28 22:54",
-      "src": "cnBeta.COM"
-    },
-    {
-      "title": "长鑫存储被移出美国防部“中国军事企业”清单",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1592962.htm",
-      "time": "12-28 22:53",
-      "src": "cnBeta.COM"
-    },
-    {
-      "title": "美国发动袭击后 FAA禁止美国商业航班进入古巴空域",
-      "link": "https://www.cnbeta.com.tw/articles/tech/1592960.htm",
-      "time": "12-28 22:43",
+      "title": "图像分析削弱特朗普关于古巴无人机构成威胁的说法",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593094.htm",
+      "time": "12-29 15:31",
       "src": "cnBeta.COM"
     },
     {
@@ -1263,6 +1244,30 @@
       "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261228-%E6%AC%A7%E6%B4%B2%E5%A4%9A%E5%9C%B0%E7%88%86%E5%8F%91%E5%A3%B0%E6%8F%B4%E5%8F%A4%E5%B7%B4%E7%A4%BA%E5%A8%81-%E6%95%B0%E5%8D%83%E4%BA%BA%E6%8A%97%E8%AE%AE%E7%BE%8E%E5%9B%BD%E5%86%9B%E4%BA%8B%E6%89%93%E5%87%BB",
       "time": "12-29 05:32",
       "src": "REUTERS - Marc"
+    },
+    {
+      "title": "法国政府和政治界方方面面纷纷谴责美国武力袭击古巴",
+      "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261228-%E6%B3%95%E5%9B%BD%E6%94%BF%E5%BA%9C%E5%92%8C%E6%94%BF%E6%B2%BB%E7%95%8C%E6%96%B9%E6%96%B9%E9%9D%A2%E9%9D%A2%E7%BA%B7%E7%BA%B7%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E6%AD%A6%E5%8A%9B%E8%A2%AD%E5%87%BB%E5%8F%A4%E5%B7%B4",
+      "time": "12-29 02:43",
+      "src": "AP Photo/Ramon"
+    },
+    {
+      "title": "俄导弹被芬兰击落：普京承认有责，并称是“技术故障”",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E4%BF%84%E5%AF%BC%E5%BC%B9%E8%A2%AB%E8%8A%AC%E5%85%B0%E5%87%BB%E8%90%BD-%E6%99%AE%E4%BA%AC%E6%89%BF%E8%AE%A4%E6%9C%89%E8%B4%A3%EF%BC%8C%E5%B9%B6%E7%A7%B0%E6%98%AF-%E6%8A%80%E6%9C%AF%E6%95%85%E9%9A%9C",
+      "time": "12-29 04:49",
+      "src": "AFP - HEIKKI S"
+    },
+    {
+      "title": "美国空袭古巴：关于美国所称的“无人机项目”知多少？",
+      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261228-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4-%E5%85%B3%E4%BA%8E%E7%BE%8E%E5%9B%BD%E6%89%80%E7%A7%B0%E7%9A%84-%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%A1%B9%E7%9B%AE-%E7%9F%A5%E5%A4%9A%E5%B0%91",
+      "time": "12-29 00:59",
+      "src": "© Compte Truth"
+    },
+    {
+      "title": "孟加拉国被罢黜的前总理谢赫·哈西娜抵印度边境试图步行过境返国",
+      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD%E8%A2%AB%E7%BD%A2%E9%BB%9C%E7%9A%84%E5%89%8D%E6%80%BB%E7%90%86%E8%B0%A2%E8%B5%AB%C2%B7%E5%93%88%E8%A5%BF%E5%A8%9C%E6%8A%B5%E5%8D%B0%E5%BA%A6%E8%BE%B9%E5%A2%83%E8%AF%95%E5%9B%BE%E6%AD%A5%E8%A1%8C%E8%BF%87%E5%A2%83%E8%BF%94%E5%9B%BD",
+      "time": "12-28 23:47",
+      "src": "REUTERS - Avij"
     }
   ]
 }
