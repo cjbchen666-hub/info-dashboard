@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02 10:32",
+  "generated_at": "2027-01-02 19:15",
   "update_note": "每 2 小时由云端定时自动更新",
   "ashare": {
     "indices": [
@@ -233,10 +233,28 @@
     ],
     "news": [
       {
-        "title": "中国联通宣布“元景算力”接入腾讯 WorkBuddy：词元包 10 元 / 月起，可选 DeepSeek-V4-Flash 等模型",
-        "link": "https://www.ithome.com/1/050/822.htm",
-        "time": "01-01 21:26",
+        "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+        "link": "https://www.ithome.com/1/050/945.htm",
+        "time": "01-02 13:49",
         "src": "IT之家"
+      },
+      {
+        "title": "砸千亿美元建数据中心还不够，印度首富阿达尼盯上 AI 模型和算力生意",
+        "link": "https://www.ithome.com/1/050/935.htm",
+        "time": "01-02 12:40",
+        "src": "IT之家"
+      },
+      {
+        "title": "实探追觅系人形机器人公司：苏州一办公地几乎搬空 无锡总部工厂尚未投产",
+        "link": "https://www.cnbeta.com.tw/articles/tech/1593792.htm",
+        "time": "01-02 15:12",
+        "src": "cnBeta.COM"
+      },
+      {
+        "title": "追觅扫地机器人元旦在欧洲多国掉线 部分用户无法通过手机操控",
+        "link": "https://www.cnbeta.com.tw/articles/tech/1593762.htm",
+        "time": "01-02 14:57",
+        "src": "cnBeta.COM"
       },
       {
         "title": "10连跌停！昔日“步行街之王”，锁定退市",
@@ -251,34 +269,16 @@
         "src": "21世纪经济报道"
       },
       {
-        "title": "华尔街标普500年度预测大考：潮水退去，看看谁在裸泳",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcxpy4118673.shtml",
-        "time": "01-01 19:59",
-        "src": "环球市场播报"
-      },
-      {
-        "title": "韩股2026年遭史无前例的抛售攻势 规模达262万亿韩元",
-        "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhcthi5458106.shtml",
-        "time": "01-01 18:14",
-        "src": "环球市场播报"
-      },
-      {
-        "title": "印度央行强化网络安全举措，保护国内银行",
-        "link": "https://finance.sina.com.cn/world/2027-01-01/doc-inkhcnye4252098.shtml",
-        "time": "01-01 15:54",
-        "src": "环球市场播报"
-      },
-      {
-        "title": "土耳其提高券商、资管机构资本要求",
-        "link": "https://finance.sina.com.cn/world/2027-01-01/doc-inkhcnyk0458068.shtml",
-        "time": "01-01 15:52",
-        "src": "环球市场播报"
-      },
-      {
         "title": "吉利将推出人形机器人Eva Bot，领克2027年推出首款换电车型",
         "link": "https://finance.sina.com.cn/tech/2027-01-01/doc-inkhchsp5552642.shtml",
         "time": "01-01 13:09",
         "src": "新浪科技"
+      },
+      {
+        "title": "特斯拉首次公开展示第三代人形机器人Optimus实际运行画面",
+        "link": "https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawas0627275.shtml",
+        "time": "01-01 09:18",
+        "src": "环球市场播报"
       }
     ]
   },
@@ -321,20 +321,20 @@
     "weekday": "土",
     "items": [
       {
+        "id": 639020,
+        "name": "ザ・ファブル 第2期",
+        "name_cn": "杀手寓言 第二季",
+        "score": 8.3,
+        "img": "http://lain.bgm.tv/pic/cover/c/ca/6e/639020_3aZdJ.jpg",
+        "air_date": "2027-01-09",
+        "rank": null
+      },
+      {
         "id": 634466,
         "name": "ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～",
         "name_cn": "游戏世界转生〈地职〉～玩家从〈New Game〉游玩【地下城就职指南】～",
         "score": 8.0,
         "img": "http://lain.bgm.tv/pic/cover/c/c2/18/634466_idp1y.jpg",
-        "air_date": "2027-01-09",
-        "rank": null
-      },
-      {
-        "id": 639020,
-        "name": "ザ・ファブル 第2期",
-        "name_cn": "杀手寓言 第二季",
-        "score": 8.0,
-        "img": "http://lain.bgm.tv/pic/cover/c/ca/6e/639020_3aZdJ.jpg",
         "air_date": "2027-01-09",
         "rank": null
       },
@@ -384,20 +384,20 @@
         "rank": null
       },
       {
-        "id": 572435,
-        "name": "ひらやすみ",
-        "name_cn": "平屋小品",
-        "score": 7.3,
-        "img": "http://lain.bgm.tv/pic/cover/c/78/26/572435_yzWGP.jpg",
-        "air_date": "2027-01-09",
-        "rank": null
-      },
-      {
         "id": 642052,
         "name": "ペンと手錠と事実婚",
         "name_cn": "笔、手铐和事实婚",
         "score": 7.1,
         "img": "http://lain.bgm.tv/pic/cover/c/a1/87/642052_ckSTv.jpg",
+        "air_date": "2027-01-09",
+        "rank": null
+      },
+      {
+        "id": 572435,
+        "name": "ひらやすみ",
+        "name_cn": "平屋小品",
+        "score": 7.0,
+        "img": "http://lain.bgm.tv/pic/cover/c/78/26/572435_yzWGP.jpg",
         "air_date": "2027-01-09",
         "rank": null
       },
@@ -447,20 +447,20 @@
         "rank": null
       },
       {
+        "id": 618527,
+        "name": "ワンパンマン 第3期 第2クール",
+        "name_cn": "一拳超人 第三季 第2部分",
+        "score": 6.1,
+        "img": "http://lain.bgm.tv/pic/cover/c/a3/8b/618527_zZ6hN.jpg",
+        "air_date": "2027-01-09",
+        "rank": null
+      },
+      {
         "id": 589104,
         "name": "真･侍伝 YAIBA 第2期",
         "name_cn": "真･武士传 剑勇传说 第二季",
         "score": 6.0,
         "img": "http://lain.bgm.tv/pic/cover/c/9d/03/589104_1mUUs.jpg",
-        "air_date": "2027-01-09",
-        "rank": null
-      },
-      {
-        "id": 618527,
-        "name": "ワンパンマン 第3期 第2クール",
-        "name_cn": "一拳超人 第三季 第2部分",
-        "score": 6.0,
-        "img": "http://lain.bgm.tv/pic/cover/c/a3/8b/618527_zZ6hN.jpg",
         "air_date": "2027-01-09",
         "rank": null
       },
@@ -549,88 +549,88 @@
   "ai": {
     "news_zh": [
       {
-        "title": "从氛围编程到人肉代理：英国《卫报》教你读懂 AI 时代 40 个英文“流行语”",
-        "link": "https://www.ithome.com/1/050/871.htm",
-        "time": "01-02 09:50",
+        "title": "欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬",
+        "link": "https://www.ithome.com/1/050/976.htm",
+        "time": "01-02 17:38",
         "src": "IT之家"
       },
       {
-        "title": "AI 越强律师越忙，美国私营律所就业人数创近 40 年新高",
-        "link": "https://www.ithome.com/1/050/866.htm",
-        "time": "01-02 09:15",
+        "title": "Anthropic 在美三州试点注册年龄核验，未满 18 岁无法使用 Claude",
+        "link": "https://www.ithome.com/1/050/973.htm",
+        "time": "01-02 17:06",
         "src": "IT之家"
       },
       {
-        "title": "Relay 发布 AI 智能体遥控器 Relay Q：主打按键式语音交互，按住说话松开直接发邮件",
-        "link": "https://www.ithome.com/1/050/864.htm",
-        "time": "01-02 09:08",
+        "title": "游戏 UI 数据库遭抓取后 AI 重绘：原作者称 6 年心血被拿走，连站名都没改",
+        "link": "https://www.ithome.com/1/050/969.htm",
+        "time": "01-02 16:54",
         "src": "IT之家"
       },
       {
-        "title": "马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发",
-        "link": "https://www.ithome.com/1/050/862.htm",
-        "time": "01-02 08:45",
+        "title": "Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠",
+        "link": "https://www.ithome.com/1/050/968.htm",
+        "time": "01-02 16:27",
         "src": "IT之家"
       },
       {
-        "title": "“全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发",
-        "link": "https://www.ithome.com/1/050/858.htm",
-        "time": "01-02 08:27",
+        "title": "美国俄亥俄州立大学大力加码 AI，校长坦言学生是时代的“小白鼠”",
+        "link": "https://www.ithome.com/1/050/962.htm",
+        "time": "01-02 15:44",
         "src": "IT之家"
       },
       {
-        "title": "纽约州 AI 安全新法生效：重大安全事件 72 小时内必须上报州政府",
-        "link": "https://www.ithome.com/1/050/853.htm",
-        "time": "01-02 07:40",
+        "title": "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼",
+        "link": "https://www.ithome.com/1/050/961.htm",
+        "time": "01-02 15:38",
         "src": "IT之家"
       },
       {
-        "title": "第三方开发者让苹果芯片 Mac 时隔多年重获外接显卡支持，M4 Mac mini + 英伟达 RTX PRO 6000 跑分逼近 M5 Ultra",
-        "link": "https://www.ithome.com/1/050/841.htm",
-        "time": "01-01 23:16",
+        "title": "英伟达 RTX 2070 Super 显卡成功开核，CUDA 核心数追平 RTX 2080 Super",
+        "link": "https://www.ithome.com/1/050/954.htm",
+        "time": "01-02 14:55",
         "src": "IT之家"
       },
       {
-        "title": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
-        "link": "https://www.ithome.com/1/050/840.htm",
-        "time": "01-01 23:15",
+        "title": "AI 录音设备厂商 Plaud 确认数据泄露，部分用户转写与摘要被访问",
+        "link": "https://www.ithome.com/1/050/952.htm",
+        "time": "01-02 14:50",
         "src": "IT之家"
       }
     ],
     "hf": [
       {
         "id": "TelegramMessenger/TinyASR",
-        "likes": 4251,
+        "likes": 4383,
         "downloads": 284439,
         "pipeline": "automatic-speech-recognition"
       },
       {
         "id": "openbmb/MiniCPM-o-5_5",
-        "likes": 1097,
+        "likes": 1132,
         "downloads": 6204,
         "pipeline": "any-to-any"
       },
       {
         "id": "nvidia/simready-assets",
-        "likes": 3436,
+        "likes": 3456,
         "downloads": 3838030,
         "pipeline": ""
       },
       {
         "id": "Qwen/Qwen4-35B-A3B",
-        "likes": 12861,
+        "likes": 12928,
         "downloads": 657885,
         "pipeline": "image-text-to-text"
       },
       {
         "id": "sand-ai/MAGI-2",
-        "likes": 760,
+        "likes": 779,
         "downloads": 3198,
         "pipeline": "text-to-video"
       },
       {
         "id": "neuphonic/neutts-mini-1",
-        "likes": 1107,
+        "likes": 1125,
         "downloads": 24637,
         "pipeline": "text-to-speech"
       }
@@ -804,52 +804,58 @@
   ],
   "hw_news": [
     {
-      "title": "CPU 直冲 1702MHz：玩家超频任天堂 Switch 2，PC 版《GTA 4》跑出 2K 60 帧",
-      "link": "https://www.ithome.com/1/050/857.htm",
-      "time": "01-02 08:15",
+      "title": "飞利浦 15.6 英寸便携显示器 16B1P3300A 开售：1080P 60Hz，549 元",
+      "link": "https://www.ithome.com/1/050/963.htm",
+      "time": "01-02 15:56",
       "src": "IT之家"
     },
     {
-      "title": "Steam 2026 年 12 月软硬件调查报告发布：Win11 占据 73.24%，RTX 3060 重回显卡榜首",
-      "link": "https://www.ithome.com/1/050/855.htm",
-      "time": "01-02 08:02",
+      "title": "旧手机再就业：数十部谷歌 Pixel 组成机架设备，整合 640GB 内存、80 颗 TPU",
+      "link": "https://www.ithome.com/1/050/956.htm",
+      "time": "01-02 15:20",
       "src": "IT之家"
     },
     {
-      "title": "消息称三星淘汰旧款 P-Die DDR5 内存产品：最后一批样品 3 月完成出货、新一代 Q-Die 接棒",
-      "link": "https://www.ithome.com/1/050/852.htm",
-      "time": "01-02 07:31",
+      "title": "英伟达 RTX 2070 Super 显卡成功开核，CUDA 核心数追平 RTX 2080 Super",
+      "link": "https://www.ithome.com/1/050/954.htm",
+      "time": "01-02 14:55",
       "src": "IT之家"
     },
     {
-      "title": "三星安卓笔记本来了：桌面版 One UI 设计图曝光，任务栏集成快捷功能、手机内容跨平台流转",
-      "link": "https://www.ithome.com/1/050/846.htm",
-      "time": "01-02 06:49",
+      "title": "达摩鲨推出旗舰超大手鼠标 M9 PRO：升级 PAW3955 传感器，459 元",
+      "link": "https://www.ithome.com/1/050/942.htm",
+      "time": "01-02 13:16",
       "src": "IT之家"
     },
     {
-      "title": "DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线",
-      "link": "https://www.ithome.com/1/050/845.htm",
-      "time": "01-01 23:44",
+      "title": "龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产",
+      "link": "https://www.ithome.com/1/050/931.htm",
+      "time": "01-02 12:05",
       "src": "IT之家"
     },
     {
-      "title": "第三方开发者让苹果芯片 Mac 时隔多年重获外接显卡支持，M4 Mac mini + 英伟达 RTX PRO 6000 跑分逼近 M5 Ultra",
-      "link": "https://www.ithome.com/1/050/841.htm",
-      "time": "01-01 23:16",
-      "src": "IT之家"
+      "title": "内存库存升至15周 笔记本需求走弱促使PC厂商削减2027年DRAM订单",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593832.htm",
+      "time": "01-02 17:21",
+      "src": "cnBeta.COM"
     },
     {
-      "title": "让手机吃上桌面显卡：小米 Poco X3 Pro 飞线外接 GTX 1650 玩电脑游戏，《反恐精英：起源》最高 180fps",
-      "link": "https://www.ithome.com/1/050/833.htm",
-      "time": "01-01 22:20",
-      "src": "IT之家"
+      "title": "龙芯称3B6600处理器可媲美英特尔与AMD 7纳米及3纳米工艺产品",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593828.htm",
+      "time": "01-02 16:47",
+      "src": "cnBeta.COM"
     },
     {
-      "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
-      "link": "https://sspai.com/post/121914",
-      "time": "12-30 07:54",
-      "src": "少数派"
+      "title": "免费工具解锁 RTX 2070 Super 隐藏核心 性能逼近 RTX 2080 Super",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593820.htm",
+      "time": "01-02 15:31",
+      "src": "cnBeta.COM"
+    },
+    {
+      "title": "华硕CES悬念拉满 神秘三风扇三槽厚显卡正式亮相预热海报",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593816.htm",
+      "time": "01-02 15:30",
+      "src": "cnBeta.COM"
     },
     {
       "title": "利空突袭！英伟达、英特尔、SK海力士、闪迪，直线跳水！美军使用GBU-43炸弹，伊朗果断回击",
@@ -866,12 +872,6 @@
     {
       "title": "Computex 2026: NVIDIA 发布 ARM 架构 PC 芯片 RTX Spark, 集成 Blackwell GPU, 对标苹果 M5",
       "link": "https://new.qq.com/rain/a/20260605A09PXY00",
-      "time": "精选",
-      "src": "资讯整理"
-    },
-    {
-      "title": "AMD 发布 Ryzen 7 7700X3D(104MB缓存,$329) 与 Radeon RX 9070 GRE(12GB,$549), 强化 1440p 游戏市场",
-      "link": "https://www.91mobiles.com/hub/computex-2026-amd-ryzen-x3d-cpus-radeon-9070-gre",
       "time": "精选",
       "src": "资讯整理"
     }
@@ -1053,12 +1053,6 @@
         "src": "机核"
       },
       {
-        "title": "美军称对伊朗发起“重大作战行动” 公布飞机行动画面",
-        "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758862.shtml",
-        "time": "01-02 10:04",
-        "src": "中新网"
-      },
-      {
         "title": "《动画产业报告2025》: 市场规模达 3.84 万亿日元创历史新高, 海外占比约 56.5%",
         "link": "https://www.info35.net/hotopics/44871.html",
         "time": "精选",
@@ -1086,15 +1080,15 @@
   },
   "intl_news": [
     {
-      "title": "从氛围编程到人肉代理：英国《卫报》教你读懂 AI 时代 40 个英文“流行语”",
-      "link": "https://www.ithome.com/1/050/871.htm",
-      "time": "01-02 09:50",
+      "title": "欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬",
+      "link": "https://www.ithome.com/1/050/976.htm",
+      "time": "01-02 17:38",
       "src": "IT之家"
     },
     {
-      "title": "抢先全球 99.99% 的人：距发售还有半个月，世嘉《异于天堂》实体版已流入玩家手中",
-      "link": "https://www.ithome.com/1/050/837.htm",
-      "time": "01-01 22:46",
+      "title": "创下五项世界第一，全球首座超 2000 米双层悬索桥狮子洋大桥开启主缆架设",
+      "link": "https://www.ithome.com/1/050/975.htm",
+      "time": "01-02 17:30",
       "src": "IT之家"
     },
     {
@@ -1110,131 +1104,145 @@
       "src": "机核"
     },
     {
-      "title": "特朗普：美国和以色列对伊朗发动的军事行动“远未结束”",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758874.shtml",
-      "time": "01-02 10:28",
+      "title": "中东媒体称伊朗最高领袖穆杰塔巴在袭击中身亡",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759046.shtml",
+      "time": "01-02 18:52",
       "src": "中新网"
     },
     {
-      "title": "特朗普：对伊朗的打击“十分成功”，将召开新闻发布会",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758872.shtml",
-      "time": "01-02 10:21",
+      "title": "英国媒体称伊朗最高领袖未在袭击中身亡",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759039.shtml",
+      "time": "01-02 18:46",
       "src": "中新网"
     },
     {
-      "title": "以官员称以方正在评估伊朗最高领袖是否在袭击中死亡",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758870.shtml",
-      "time": "01-02 10:16",
+      "title": "英媒称伊朗最高领袖未在袭击中身亡",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759035.shtml",
+      "time": "01-02 18:43",
       "src": "中新网"
     },
     {
-      "title": "伊朗媒体：伊斯兰革命领袖高级顾问赛义德·贾利利在美以袭击中死亡",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758867.shtml",
-      "time": "01-02 10:12",
+      "title": "从卖设备到建微电网 湖南新能源企业抱团闯非洲",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-02/10759027.shtml",
+      "time": "01-02 18:42",
       "src": "中新网"
     }
   ],
   "econ_news": [
     {
-      "title": "AI 越强律师越忙，美国私营律所就业人数创近 40 年新高",
-      "link": "https://www.ithome.com/1/050/866.htm",
-      "time": "01-02 09:15",
+      "title": "十万美元：Caviar 推出苹果 iPhone 18 Pro/Max《胡桃夹子》高端定制机型，18K 实金版 99570 美元起",
+      "link": "https://www.ithome.com/1/050/971.htm",
+      "time": "01-02 16:59",
       "src": "IT之家"
     },
     {
-      "title": "香港工展会消费气氛火热 醒狮舞动共贺新年",
-      "link": "https://www.chinanews.com.cn/dwq/2027/01-02/10758853.shtml",
-      "time": "01-02 09:58",
+      "title": "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼",
+      "link": "https://www.ithome.com/1/050/961.htm",
+      "time": "01-02 15:38",
+      "src": "IT之家"
+    },
+    {
+      "title": "旧手机再就业：数十部谷歌 Pixel 组成机架设备，整合 640GB 内存、80 颗 TPU",
+      "link": "https://www.ithome.com/1/050/956.htm",
+      "time": "01-02 15:20",
+      "src": "IT之家"
+    },
+    {
+      "title": "砸千亿美元建数据中心还不够，印度首富阿达尼盯上 AI 模型和算力生意",
+      "link": "https://www.ithome.com/1/050/935.htm",
+      "time": "01-02 12:40",
+      "src": "IT之家"
+    },
+    {
+      "title": "谷歌 Pixel 11 系列手机调价：最高涨 350 美元，仅两个版本维持原价",
+      "link": "https://www.ithome.com/1/050/889.htm",
+      "time": "01-02 11:26",
+      "src": "IT之家"
+    },
+    {
+      "title": "【好评中国】假日消费花样上新，中国春潮激荡向上",
+      "link": "https://www.chinanews.com.cn/ll/2027/01-02/10759030.shtml",
+      "time": "01-02 18:34",
       "src": "中新网"
     },
     {
-      "title": "特朗普提升加拿大汽车关税至35% 美车企反受影响，中、韩、欧渔人得利",
-      "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20270101-%E7%89%B9%E6%9C%97%E6%99%AE%E6%8F%90%E5%8D%87%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%B1%BD%E8%BD%A6%E5%85%B3%E7%A8%8E%E8%87%B335-%E7%BE%8E%E8%BD%A6%E4%BC%81%E5%8F%8D%E5%8F%97%E5%BD%B1%E5%93%8D%EF%BC%8C%E4%B8%AD-%E9%9F%A9-%E6%AC%A7%E6%B8%94%E4%BA%BA%E5%BE%97%E5%88%A9",
-      "time": "01-01 22:26",
-      "src": "© Adrian Wyld/"
+      "title": "元旦假期“川超”再燃战火 赛事流量化作消费增量",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-02/10759019.shtml",
+      "time": "01-02 18:21",
+      "src": "中新网"
     },
     {
-      "title": "中国法院宣告恒大地产破产",
-      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20270101-%E4%B8%AD%E5%9B%BD%E6%B3%95%E9%99%A2%E5%AE%A3%E5%91%8A%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E7%A0%B4%E4%BA%A7",
-      "time": "01-01 20:22",
-      "src": "AP - Ng Han Gu"
-    },
-    {
-      "title": "习近平2026年的年终讲话，法媒从地缘政治与宏观经济的视角解读... ...",
-      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20270101-%E4%B9%A0%E8%BF%91%E5%B9%B32026%E5%B9%B4%E7%9A%84%E5%B9%B4%E7%BB%88%E8%AE%B2%E8%AF%9D%EF%BC%8C%E6%B3%95%E5%AA%92%E4%BB%8E%E5%9C%B0%E7%BC%98%E6%94%BF%E6%B2%BB%E4%B8%8E%E5%AE%8F%E8%A7%82%E7%BB%8F%E6%B5%8E%E7%9A%84%E8%A7%86%E8%A7%92%E8%A7%A3%E8%AF%BB",
-      "time": "01-01 18:25",
-      "src": "法广RFI"
-    },
-    {
-      "title": "港府唱好经济增长 港人未见红利先迎新一年加价潮",
-      "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20270101-%E6%B8%AF%E5%BA%9C%E5%94%B1%E5%A5%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF-%E6%B8%AF%E4%BA%BA%E6%9C%AA%E8%A7%81%E7%BA%A2%E5%88%A9%E5%85%88%E8%BF%8E%E6%96%B0%E4%B8%80%E5%B9%B4%E5%8A%A0%E4%BB%B7%E6%BD%AE",
-      "time": "01-01 15:38",
-      "src": "© 麦燕庭提供"
-    },
-    {
-      "title": "特朗普稱不會簽署晶片出口管制法案「免損中美關係」",
-      "link": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad?at_medium=RSS&at_campaign=rss",
-      "time": "12-28 10:55",
-      "src": "BBC中文"
-    },
-    {
-      "title": "美國通過「史上最強」AI晶片出口管制法案  對中國意味著甚麼？",
-      "link": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
-      "time": "12-23 11:34",
-      "src": "BBC中文"
+      "title": "“生肖经济”持续升温 融入中国民众日常消费",
+      "link": "https://www.chinanews.com.cn/cj/2027/01-02/10759010.shtml",
+      "time": "01-02 18:09",
+      "src": "中新网"
     }
   ],
   "game_news": [
     {
-      "title": "酷态科 CP25 电能块（单 C 线）发售：55W 功率，2C+1A 设计，20000mAh 售 179 元",
-      "link": "https://www.ithome.com/1/050/876.htm",
-      "time": "01-02 10:05",
+      "title": "无限套娃：玩家成功在《GTA 6》里玩上《GTA 6》，用的是杰森家的电视",
+      "link": "https://www.ithome.com/1/050/984.htm",
+      "time": "01-02 18:49",
       "src": "IT之家"
     },
     {
-      "title": "Steam 喜加一：策略游戏《犯罪现场清洁工：序章》下架前免费领",
-      "link": "https://www.ithome.com/1/050/873.htm",
-      "time": "01-02 09:56",
+      "title": "时隔 24 年：动视游戏《辛普森：横冲直撞》重制版通过 ESRB 分级，登陆 PC 及主机平台",
+      "link": "https://www.ithome.com/1/050/978.htm",
+      "time": "01-02 17:39",
       "src": "IT之家"
     },
     {
-      "title": "2012 年开发至今：《上古卷轴 5》Skyblivion 大型游戏模组 3 月 20 日正式发布，用五代引擎重制四代体验",
-      "link": "https://www.ithome.com/1/050/872.htm",
-      "time": "01-02 09:51",
+      "title": "游戏 UI 数据库遭抓取后 AI 重绘：原作者称 6 年心血被拿走，连站名都没改",
+      "link": "https://www.ithome.com/1/050/969.htm",
+      "time": "01-02 16:54",
       "src": "IT之家"
     },
     {
-      "title": "GOG 喜加一：点击式冒险解谜游戏《Anna's Quest》免费领",
-      "link": "https://www.ithome.com/1/050/867.htm",
-      "time": "01-02 09:17",
+      "title": "Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠",
+      "link": "https://www.ithome.com/1/050/968.htm",
+      "time": "01-02 16:27",
       "src": "IT之家"
     },
     {
-      "title": "微软加码 Linux 开源生态：Hyper-V 与 Azure 内核维护者从 3 人扩编至 9 人",
-      "link": "https://www.ithome.com/1/050/860.htm",
-      "time": "01-02 08:42",
+      "title": "唱跳 rap 打篮球：玩家将《NBA 2K》系列运球机制移植至《GTA6》游戏中",
+      "link": "https://www.ithome.com/1/050/947.htm",
+      "time": "01-02 14:00",
       "src": "IT之家"
     },
     {
-      "title": "改名也躲不过开发商出手：《逃离塔科夫》单人游戏模组 Single Player Tarkov 宣布 1 月 14 日关站",
-      "link": "https://www.ithome.com/1/050/859.htm",
-      "time": "01-02 08:32",
+      "title": "日立、索尼等联手为日本芯片设计“补课”，力争十年培养超 6600 名人才",
+      "link": "https://www.ithome.com/1/050/939.htm",
+      "time": "01-02 13:08",
       "src": "IT之家"
     },
     {
-      "title": "CPU 直冲 1702MHz：玩家超频任天堂 Switch 2，PC 版《GTA 4》跑出 2K 60 帧",
-      "link": "https://www.ithome.com/1/050/857.htm",
-      "time": "01-02 08:15",
+      "title": "叫上 5 个好友一起闯罪城，《GTA: VCS》民间 PC 版迎来免费联机 MOD",
+      "link": "https://www.ithome.com/1/050/890.htm",
+      "time": "01-02 11:26",
       "src": "IT之家"
     },
     {
-      "title": "Steam 2026 年 12 月软硬件调查报告发布：Win11 占据 73.24%，RTX 3060 重回显卡榜首",
-      "link": "https://www.ithome.com/1/050/855.htm",
-      "time": "01-02 08:02",
+      "title": "Steam 喜加一：深海动作冒险游戏《Deep Drift Signal Below》转付费前免费领",
+      "link": "https://www.ithome.com/1/050/888.htm",
+      "time": "01-02 11:21",
       "src": "IT之家"
     }
   ],
   "game_update": [
+    {
+      "title": "直面 AI 网络攻防战：FydeOS 将浏览器与系统更新解耦，用户可快速部署安全补丁",
+      "link": "https://www.ithome.com/1/050/949.htm",
+      "time": "01-02 14:26",
+      "src": "IT之家",
+      "type": "不停机更新"
+    },
+    {
+      "title": "躲过了健身房跑路 没躲过AI应用停服",
+      "link": "https://www.cnbeta.com.tw/articles/tech/1593788.htm",
+      "time": "01-02 15:11",
+      "src": "cnBeta.COM",
+      "type": "停机维护"
+    },
     {
       "title": "《PUBG》42.3版本 PC 8/12 维护(08:00-16:30): 时隔两年新增轻机枪 RPD, 轻机枪换弹-25%/后坐力调整, 主流玩法轮换开启",
       "link": "https://new.qq.com/rain/a/20260811A06SHD00",
@@ -1276,20 +1284,6 @@
       "time": "8-13",
       "type": "停机维护",
       "src": "腾讯官方"
-    },
-    {
-      "title": "《部落冲突》8/5 6:00 停机维护(预计180分钟): 周年庆版本上线, 维护后首领可领维护礼包",
-      "link": "https://new.qq.com/rain/a/20260804A0EYI300",
-      "time": "8-05",
-      "type": "停机维护",
-      "src": "腾讯官方"
-    },
-    {
-      "title": "《大话西游》手游 8/13 每周例行停机维护(8:00-10:00): 新神兽广陵+小西天副本上线, 周星驰合作宣传片8/15公开",
-      "link": "https://dhxy.163.com/news/update/20260812/19975_1310915.html",
-      "time": "8-13",
-      "type": "停机维护",
-      "src": "网易官网"
     }
   ],
   "mil_news": [
@@ -1300,45 +1294,45 @@
       "src": "ISW"
     },
     {
-      "title": "特朗普：美国和以色列对伊朗发动的军事行动“远未结束”",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758874.shtml",
-      "time": "01-02 10:28",
+      "title": "跨年夜遭验证码短信轰炸，韩路赞华为手机自动屏蔽“真贴心”",
+      "link": "https://www.ithome.com/1/050/955.htm",
+      "time": "01-02 15:10",
+      "src": "IT之家"
+    },
+    {
+      "title": "新年停火协议结束  俄军继续打击乌军目标",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759042.shtml",
+      "time": "01-02 19:07",
       "src": "中新网"
     },
     {
-      "title": "特朗普：对伊朗的打击“十分成功”，将召开新闻发布会",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758872.shtml",
-      "time": "01-02 10:21",
+      "title": "中东媒体称伊朗最高领袖穆杰塔巴在袭击中身亡",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759046.shtml",
+      "time": "01-02 18:52",
       "src": "中新网"
     },
     {
-      "title": "以官员称以方正在评估伊朗最高领袖是否在袭击中死亡",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758870.shtml",
-      "time": "01-02 10:16",
+      "title": "英国媒体称伊朗最高领袖未在袭击中身亡",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759039.shtml",
+      "time": "01-02 18:46",
       "src": "中新网"
     },
     {
-      "title": "伊朗媒体：伊斯兰革命领袖高级顾问赛义德·贾利利在美以袭击中死亡",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758867.shtml",
-      "time": "01-02 10:12",
+      "title": "英媒称伊朗最高领袖未在袭击中身亡",
+      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10759035.shtml",
+      "time": "01-02 18:43",
       "src": "中新网"
     },
     {
-      "title": "伊朗前最高国家安全委员会秘书赛义德·贾利利在美以空袭中死亡",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758861.shtml",
-      "time": "01-02 10:04",
+      "title": "以色列拦截伊朗导弹",
+      "link": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215485.shtml",
+      "time": "01-02 18:39",
       "src": "中新网"
     },
     {
-      "title": "美军称对伊朗发起“重大作战行动” 公布飞机行动画面",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758862.shtml",
-      "time": "01-02 10:04",
-      "src": "中新网"
-    },
-    {
-      "title": "特朗普说对伊军事打击动用了B-1轰炸机 B-2轰炸机已准备就绪",
-      "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758860.shtml",
-      "time": "01-02 10:01",
+      "title": "中国外交部发言人就美国、以色列再次打击伊朗答记者问",
+      "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759013.shtml",
+      "time": "01-02 18:06",
       "src": "中新网"
     }
   ]
